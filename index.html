@@ -740,6 +740,26 @@ ruby{ruby-align:center;}
 .a-n.p{grid-template-columns:repeat(2,36cqw)!important; grid-auto-rows:36cqw!important;} .a-n.p u{font-size:24cqw; background:#eef2ff!important;} .wu-a .w b.ln{white-space:normal; font-size:13cqw; line-height:1.5; padding:0 8cqw; text-align:center; word-break:break-all;}
 .wu-a .a-mv{display:grid; justify-items:center;} .wu-a .a-mv b{grid-area:1/1; font-size:calc(62cqw/max(var(--n),3))!important;} .a-mv b:nth-child(2){opacity:.3;} .a-mv b:nth-child(3){opacity:.12;} .a-mv.rise b:nth-child(1){transform:translateY(-22cqw);} .a-mv.rise b:nth-child(3){transform:translateY(22cqw);} .a-mv.slide b:nth-child(1){transform:translate(-9cqw,-22cqw);} .a-mv.slide b:nth-child(3){transform:translate(9cqw,22cqw);}
 @media (prefers-reduced-motion:reduce){.wu-w b.mv{animation:none;}}
+/* =====================================================
+   じぶんの森
+===================================================== */
+.mo{--g1:#cfe5a6; --g2:#b8d99c; --g3:#9dc39a; --g4:#f2f6ff; --sky:#eaf4ff; --ka:#3f8f57; --sa:#f4b6c8; --na:#b5cf72; --bu:#a3cf66; --mo:#2f6e58; --da:#b9d680; --kr:#9ccc74; --ha:#3b7a50; --on:#8fbf6a; --ko:#82b36c; background:var(--sky); display:block; width:100%; height:auto;}
+.mo.sum{--g1:#abd18a; --g2:#97c481; --g3:#82b085; --g4:#b9b2a2; --sky:#dff0ff; --ka:#2f8049; --sa:#5da04c; --na:#5f9e45; --bu:#74b04c; --mo:#2a6150; --da:#86b557; --kr:#6faa58; --ha:#2f6d45; --on:#7db45a; --ko:#6fa85a;}
+.mo.aut{--g1:#ddd49b; --g2:#dac184; --g3:#adb58b; --g4:#b8ab96; --sky:#fff4e4; --ka:#357f4b; --sa:#c9573c; --na:#c48a3a; --bu:#e0a02f; --mo:#2a6150; --da:#eec043; --kr:#e3a834; --ha:#2f6d45; --on:#d98b45; --ko:#c97a55;}
+.mo.win{--g1:#f6f9ff; --g2:#eff4ff; --g3:#e8effd; --g4:#fff; --sky:#d9e4fb; --ka:#3a7a55; --mo:#2d5f55; --ha:#3b7058; --leaf:0; --snow:1;}
+.mo .mb{fill:#c9d4f4;} .mo.win .mb{fill:#b4c3ec;} .mo .ml{fill:none; stroke:#8ea0dc; stroke-width:1.500; opacity:.55;} .mo .mf path{fill:#fff; stroke:#7f8fcf; stroke-width:2; stroke-linejoin:round;} .mo .mf.on path{fill:var(--red); stroke:#a51408;}
+.mo .mc circle{fill:var(--red); stroke:#fff; stroke-width:3;} .mo .mc text{font-weight:800; fill:var(--ink); stroke:#fff; stroke-width:4; paint-order:stroke; stroke-linejoin:round;}
+.mo .nw{animation:moUp .7s calc(var(--d) + .35s) cubic-bezier(.3,1.5,.5,1) both;} @keyframes moUp{from{transform:scale(0);}to{transform:scale(1);}}
+.mori{display:grid; grid-template-columns:minmax(230px,.42fr) 1fr; align-items:center; width:100%; margin:18px 0 0; padding:0; border:none; border-radius:28px; overflow:hidden; background:#eaf4ff; color:var(--ink); text-align:left; cursor:pointer;} .mori:hover{box-shadow:0 0 0 3px #c9d3f8;} .mori:has(.sum){background:#dff0ff;} .mori:has(.aut){background:#fff4e4;} .mori:has(.win){background:#d9e4fb;}
+.mori>.mo{-webkit-mask:linear-gradient(90deg,transparent,#000 5%); mask:linear-gradient(90deg,transparent,#000 5%);} .mori .mt{padding:12px 12px 12px clamp(20px,3vw,40px);} .mori .mt>*{display:block;} .mori small{font-size:16px; font-weight:800; color:var(--ultra);} .mori b{font-size:30px; font-weight:800; line-height:1.6;} .mori em{font-style:normal; font-size:16px; font-weight:700; color:#454c73; line-height:1.8;}
+.mg{max-width:560px; margin:0 auto 22px; border-radius:22px; overflow:hidden; background:var(--tint); text-align:center;} .mg p{margin:0; padding:10px 14px 12px; display:flex; flex-wrap:wrap; gap:2px 14px; justify-content:center; align-items:baseline;} .mg b{font-size:21px; font-weight:800;} .mg span{font-size:17px; font-weight:800; color:var(--ultra);} .mg small{flex-basis:100%; font-size:15px; font-weight:700; color:var(--ink-soft);} .mg.up{background:var(--marker);} .mg.up span,.mg.up small{color:var(--ink);}
+.mh{display:flex; justify-content:space-between; align-items:end; gap:16px; margin:6px 0 12px;} .mh h2{margin:0!important; font-size:34px;} .mh h2 small{font-size:17px; margin-left:12px; color:var(--ink-soft);} .mh .n{font-size:40px; white-space:nowrap;} .mbig{border-radius:28px; overflow:hidden; margin-bottom:10px;}
+.mline{list-style:none; margin:10px 0 0; padding:0 0 8px; display:grid; grid-template-columns:repeat(10,minmax(92px,1fr)); gap:6px; overflow-x:auto;} .mline li>*{display:block; width:100%; border:none; background:none; padding:4px 0 8px; border-radius:16px; text-align:center; color:var(--ink-soft); font:inherit;} .mline button{cursor:pointer;} .mline .on{background:var(--tint);} .mline svg{width:100%; height:150px; display:block;} .mline path{fill:#d5ddf6;} .mline .ok path{fill:#7db865;} .mline .now path{fill:var(--ultra);} .mline b{display:block; font-size:16px; font-weight:800; line-height:1.9;} .mline .ok b,.mline .now b{color:var(--ink);} .mline small{font-size:14px; font-weight:700;}
+.mtree{list-style:none; margin:10px 0 0; padding:0; display:grid; grid-template-columns:repeat(2,1fr); gap:12px;} .mtree li{display:grid; grid-template-columns:104px 1fr; gap:14px; align-items:center; background:#f7f9ff; border-radius:20px; padding:10px 14px 10px 10px;} .mtree svg,.mtree i{width:104px; height:104px; border-radius:14px;} .mtree i{display:grid; place-items:center; background:#e9edfb; color:#9aa5d6; font-style:normal; font-size:40px; font-weight:800;} .mtree b{font-size:19px; font-weight:800;} .mtree em{font-style:normal; font-size:14px; font-weight:800; color:var(--ultra); margin-left:10px;} .mtree p{margin:2px 0 0; font-size:15px; font-weight:700; line-height:1.9; color:#454c73;} .mtree .no b{color:#9aa5d6;} #tab-zukan h2 small{font-size:16px; margin-left:10px; color:var(--ink-soft);}
+.msrc{margin:22px 0 0; font-size:13px; line-height:2; color:var(--ink-soft); font-weight:700;}
+@media (max-width:900px){.mori{grid-template-columns:1fr;} .mori>.mo{-webkit-mask:none; mask:none;} .mori .mt{padding:14px 18px 4px;} .mori b{font-size:25px;} .mh h2{font-size:27px;} .mh h2 small{display:block; margin:0; font-size:15px;} .mh .n{font-size:32px;} .mline{grid-template-columns:repeat(10,92px);} .mtree{grid-template-columns:1fr;} .mg b{font-size:18px;}}
+@media (prefers-reduced-motion:reduce){.mo .nw{animation:none;}}
+@media (min-width:901px){.hero2:has(.wu-a){min-height:0; padding-top:22px; padding-bottom:22px;} .hero2:has(.wu-a) h1{font-size:clamp(30px,3.5vw,44px);} .hero2:has(.wu-a) .sub{margin-bottom:16px;} .hero2 .wu-a{max-width:430px; margin-left:auto;}}
 </style>
 </head>
 <body>
@@ -1627,7 +1647,7 @@ const DEFAULT_STATE = () => ({
  daily:{day:"", quests:[], counts:{}, claimed:[]},
  fontScale:0,
  measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, plan:null, stamps:{}, ladder:{}, seen:{}, zukan:{}, cases:{n:0,day:null}, tate:true, big:false,
- know:{}, knowMs:{}, knowDeck:null, readPace:{on:false,cpm:{}}, wuMs:{}, wuN:0
+ know:{}, knowMs:{}, knowDeck:null, readPace:{on:false,cpm:{}}, wuMs:{}, wuN:0, mori:0
 });
 let S = DEFAULT_STATE();
 try{
@@ -1901,10 +1921,10 @@ function touchStreak(){
 const PLAN_KIND={step:"drill",pace:"drill",chunk:"drill",flash:"drill",game:"game",one:"read",case:"read",course:"read",dojo:"read",test:"read",review:"review",warm:"warm"};
 function ensureDaily(){ const t=todayStr(); if(!S.plan||S.plan.day!==t){ S.plan={day:t,done:[]}; save(); } }
 function questEvent(mode){
-  ensureDaily(); const k=PLAN_KIND[mode], p=S.plan; if(wuHot()) wuAt=Date.now(); // 練習が つづいている間は じゅんびを はさまない
+  ensureDaily(); const k=PLAN_KIND[mode], p=S.plan; let plus=0; if(wuHot()) wuAt=Date.now(); // 練習が つづいている間は じゅんびを はさまない
   if(k&&!p.done.includes(k)){ p.done.push(k); const main=["drill","game","read"].filter(x=>p.done.includes(x)).length;
-    if(main===3&&["drill","game","read"].includes(k)) setTimeout(()=>{ toast("きょうの れんしゅう、はなまる！ +50 XP"); addXp(50); sfx("badge"); confetti(50); },700); }
-  const m=["drill","game","read"].filter(x=>p.done.includes(x)).length; S.stamps[p.day]=Math.max(S.stamps[p.day]||0,m,1); save();
+    if(main===3&&["drill","game","read"].includes(k)) plus=3, setTimeout(()=>{ toast("きょうの れんしゅう、はなまる！ +50 XP"); addXp(50); sfx("badge"); confetti(50); },700); }
+  const m=["drill","game","read"].filter(x=>p.done.includes(x)).length; S.stamps[p.day]=Math.max(S.stamps[p.day]||0,m,1); moGrow(mode,plus); save();
 }
 
 /* ---------------- バッジ ---------------- */
@@ -3676,7 +3696,7 @@ function planSteps(){ // どのしかけ・ゲームをやっても、その段�
 const nextStep=mid=>{ ensureDaily(); const ps=planSteps(); return !mid&&!wuHot()?ps[0]:ps.find(p=>p.k!=="warm"&&!S.plan.done.includes(p.k)); }; // じゅんび運動は 開くたびに 毎回 最初。mid=練習の とちゅう（じゅんびへは もどさない）
 function heroOf(p){
   if(!p){ const c=CASES[caseNo()]; return {kick:"きょうの ぶんは おわり",t:UI("はなまる！"),s:c?`あしたの じけんは「${c.t}」。`:"また あした、なぞを ときに きてね。",b:"じゅんびから もう1回",go:"startWarm()",ghost:1,link:`<button class="link" onclick="chooseNazo()">${UI("なぞだけ とく")}</button>`,a:`<div class="hm">${hanamaru()}</div>`}; }
-  if(p.k==="warm") return {kick:"じゅんび運動　"+wuMin(),t:UI("まずは 目と<br>ことばの じゅんび"),s:!nextStep(true)?"きょうの ぶんは はなまる！ もう1回 やるなら、ここから。":S.plan.done.includes("drill")?"かるく ならしてから、つづきを しよう。":`このあとの なぞ：${nazoQ(textOf(todayNazo()))}`,b:"はじめる",go:p.go,link:`<button class="link" onclick="skipWarm()">${UI(`とばして ${(nextStep(true)||{name:"なぞ"}).name}へ`)}</button>`,a:wuArt()};
+  if(p.k==="warm") return {kick:"じゅんび運動　"+wuMin(),t:UI("目と ことばの じゅんび"),s:!nextStep(true)?"きょうの ぶんは はなまる！ もう1回 やるなら、ここから。":S.plan.done.includes("drill")?"かるく ならしてから、つづきを しよう。":`このあとの なぞ：${nazoQ(textOf(todayNazo()))}`,b:"はじめる",go:p.go,link:`<button class="link" onclick="skipWarm()">${UI(`とばして ${(nextStep(true)||{name:"なぞ"}).name}へ`)}</button>`,a:wuArt()};
   if(p.k==="drill"){ const t=textOf(todayNazo()); return {kick:"きょうの なぞ",t:nazoQ(t),s:"答えを よそうして、赤い点を 追って 読もう。",b:"読んで とく",go:p.go,link:`<button class="link" onclick="otherNazo()">${UI("ほかの なぞに する")}</button>`,a:pageArt()}; }
   if(p.k==="game"){ const g=todayGame(); return {kick:"1分ゲーム",t:UI(g.name),s:g.ask,b:"はじめる",go:p.go,a:PV[g.id]}; }
   if(p.k==="review") return {kick:"ふくしゅう",t:UI("おぼえてるかな？"),s:"前に 読んだ 文章から、少しだけ 聞きます。",b:"はじめる",go:p.go,a:pageArt()};
@@ -3690,7 +3710,7 @@ function weekHtml(){
 function renderToday(){
   const ps=planSteps(), done=S.plan.done, next=nextStep(), h=heroOf(next), L=stepState(), ms=measuresOf(), f=ms[0], l=ms[ms.length-1], len=plainText(h.t).length;
   $("tab-today").innerHTML=`<div class="hero2"><div class="hero-t"><p class="kick">${UI(h.kick)}</p><h1 class="${len>24?"s":len>14?"m":""}">${h.t}</h1><p class="sub">${h.cu?CU(h.s):UI(h.s)}</p><button class="big-btn go ${h.ghost?"ghost":""}" onclick="${h.go}">${UI(h.b)}</button>${h.link||""}${next&&next.k!=="warm"?`<button class="link" onclick="startWarm()">${UI("じゅんび運動を もう一度")}</button>`:""}</div><div class="hero-a">${h.a}</div></div>
-  <ol class="path" aria-label="きょうの ながれ">${ps.map((p,i)=>{ const ok=done.includes(p.k)&&!(next&&next.k===p.k); return `<li class="${ok?"ok":next&&p.k===next.k?"now":""}"><i>${ok?`<svg viewBox="0 0 24 24" aria-label="できた"><path d="m5 13 5 5 9-11" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`:i+1}</i><b>${UI(p.name)}</b><small>${ok?"できた":p.min}</small></li>`; }).join("")}<li class="goal ${nextStep(true)?"":"ok"}"><i>${hanamaru()}</i><b>はなまる</b></li></ol>
+  <ol class="path" aria-label="きょうの ながれ">${ps.map((p,i)=>{ const ok=done.includes(p.k)&&!(next&&next.k===p.k); return `<li class="${ok?"ok":next&&p.k===next.k?"now":""}"><i>${ok?`<svg viewBox="0 0 24 24" aria-label="できた"><path d="m5 13 5 5 9-11" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`:i+1}</i><b>${UI(p.name)}</b><small>${ok?"できた":p.min}</small></li>`; }).join("")}<li class="goal ${nextStep(true)?"":"ok"}"><i>${hanamaru()}</i><b>はなまる</b></li></ol>${moStrip()}
   <div class="grow"><div><h3>${UI("読む 速さ")}</h3>${l?`<p class="n">${l.cpm}<small>${UI("字/分")}</small></p><p class="d">${ms.length>1?UI(`さいしょは ${f.cpm}字/分`):UI("ここが スタート")}</p>`:`<p class="d">${UI("まだ はかっていません")}</p>`}${testDue()?`<button class="mini" onclick="startTest()">${UI(l?"もう一度 はかる":"はかってみる")}（5分）</button>`:""}</div>
   <div><h3>${UI("ひと目で 見る はば")}</h3><p class="n">${L.n+1}<small>/ ${STAGES.length} だん</small></p><div class="ticks">${STAGES.map((s,i)=>`<i class="${i<L.n?"ok":i===L.n?"now":""}"></i>`).join("")}</div><p class="d">${UI(STAGES[L.n].s)}</p></div>
   <div><h3>${UI("今週")}</h3>${weekHtml()}</div></div>`;
@@ -3717,9 +3737,10 @@ function renderZukan(){
   let b=""; const pool=nazoPool(), have=zukanCount();
   if(zkSeg==="nazo"){ const gs=[...new Set(pool.map(t=>t.genre||"いろいろ"))].map(g=>{ const ts=pool.filter(t=>(t.genre||"いろいろ")===g); return {g,ts,d:ts.filter(t=>S.zukan[nazoKey(t)]).length}; }).sort((a,b)=>b.d-a.d);
     b=`<div class="zk-top"><p class="n">${have}<small>/ ${pool.length} の なぞを といた</small></p><div class="meter"><i style="width:${have/pool.length*100}%"></i></div></div><div class="zukan">${gs.map(({g,ts,d},i)=>`<details ${i===0?"open":""}><summary>${UI(g)}<small>${d} / ${ts.length}</small></summary><div class="zk">${ts.map(t=>{ const x=textOf(t), got=S.zukan[nazoKey(t)], gold=got&&S.srs.some(s=>s.lv===S.level&&s.k===plainText(t.title)&&s.step>=2); return `<button class="${got?"got":""} ${gold?"gold":""}" data-k="${pool.indexOf(t)}"><span>${nazoQ(x)}</span>${got?`<b>${deco(plainText(t.quiz[nazoIdx(t)].c[0]),x)}</b>`:""}</button>`; }).join("")}</div></details>`).join("")}</div>`; }
+  else if(zkSeg==="mori") b=moriHtml();
   else { const n=caseNo(), lock=caseToday()?"あした ひらく":"なぞと ゲームの あとに ひらく";
     b=`<div class="zk-top"><p class="n">${n}<small>/ ${CASES.length} かいけつ</small></p>${slotsHtml(n)}</div><div class="cases">${CASES.map((c,i)=>i<n?`<button onclick="startCase(${i})"><i>${i+1}</i><b>${CU(c.t)}</b><small>もう一度 読む</small></button>`:i===n?`<button class="now" onclick="startCase(${i})"><i>${i+1}</i><b>${CU(c.t)}</b><small>${caseReady()?"しらべる":lock}</small></button>`:`<div><i>${i+1}</i><b>？</b></div>`).join("")}</div>`; }
-  $("tab-zukan").innerHTML=segHtml([["nazo","なぞ"],["case","じけん"]],zkSeg,"setZk")+b;
+  $("tab-zukan").innerHTML=segHtml([["nazo","なぞ"],["case","じけん"],["mori","森"]],zkSeg,"setZk")+b;
   $("tab-zukan").querySelectorAll(".zk button").forEach(x=>x.onclick=()=>{ sfx("tap"); startStep(null,pool[+x.dataset.k]); });
 }
 function renderHome(){
@@ -4584,6 +4605,122 @@ function wuArt(){
   return `<div class="wu-a n${ref.length?3:2}"><figure><div>${eye}</div><figcaption>${UI(e.n)}</figcaption></figure><figure><div class="w">${word}</div><figcaption>${UI(v.n)}</figcaption></figure>${ref.length?`<figure><div class="kv ${kDark(ref[0])?"dk":""}">${KV(ref[0],false)}</div><figcaption>おさらい</figcaption></figure>`:""}</div>`;
 }
 Object.assign(window,{startWarm,skipWarm});
+/* 山の形：国土地理院 標高タイル（基盤地図情報 数値標高モデル）から作った断面。高さ：国土地理院「日本の主な山岳標高」。q=頂上までに育てる木の数 */
+const MORI=[
+ {"id":"takao","n":"<ruby>高尾山<rt>たかおさん</rt></ruby>","p":"東京都","h":599,"q":10,"a":[361,336,291,336,382,398,405,409,412,430,448,474,504,532,546,551,563,588,599,587,571,554,530,501,489,484,466,451,430,405,376,351,352,366,404,400,391,380,378,349,323,299,269,245,248]},
+ {"id":"tsukuba","n":"<ruby>筑波山<rt>つくばさん</rt></ruby>","p":"茨城県","h":877,"q":20,"a":[25,32,46,56,74,90,108,123,166,207,235,247,251,254,272,295,323,352,386,424,457,491,523,591,656,705,745,798,841,855,807,791,806,820,835,852,877,788,761,754,733,681,641,629,620,591,539,489,463,436,414,393,366,330,304,274,243,212,178,157,123,106,99,81,72,60,60,62,62,59,53,43,40]},
+ {"id":"oyama","n":"<ruby>大山<rt>おおやま</rt></ruby>","p":"神奈川県","h":1252,"q":30,"a":[187,192,204,224,211,210,214,223,231,241,254,289,288,318,366,375,378,417,373,425,466,510,508,551,625,714,710,716,784,826,832,861,937,988,1007,1057,1094,1151,1176,1216,1252,1218,1193,1180,1164,1162,1151,1106,1098,1062,1028,969,943,993,998,1020,954,887,873,825,765,690,622,617,661,615,594,590,588,538,487,448,410]},
+ {"id":"kumotori","n":"<ruby>雲取山<rt>くもとりやま</rt></ruby>","p":"東京都・埼玉県","h":2017,"q":35,"a":[947,1014,1046,1015,1057,994,991,1016,1076,1054,1086,1129,1231,1305,1283,1304,1320,1355,1400,1463,1521,1570,1632,1717,1764,1714,1645,1665,1764,1695,1767,1844,1903,1981,2017,1943,1912,1892,1833,1805,1785,1739,1671,1722,1686,1583,1464,1473,1449,1495,1501,1580,1525,1471,1332,1283,1318,1398,1506,1451,1360,1417,1352,1262,1186,1192,1224]},
+ {"id":"nantai","n":"<ruby>男体山<rt>なんたいさん</rt></ruby>","p":"栃木県","h":2486,"q":40,"a":[1436,1408,1402,1402,1401,1400,1397,1395,1391,1387,1381,1386,1388,1388,1391,1393,1393,1394,1400,1412,1425,1451,1483,1515,1551,1598,1660,1718,1785,1845,1904,1975,2041,2125,2205,2303,2365,2409,2423,2469,2486,2470,2410,2332,2268,2199,2129,2062,2006,1944,1881,1818,1777,1740,1704,1668,1659,1644,1633,1621,1622,1613,1591,1579,1551,1536,1492,1422,1351,1295,1248,1221,1196,1171,1139,1130,1115,1092,1079]},
+ {"id":"akadake","n":"<ruby>赤岳<rt>あかだけ</rt></ruby>","p":"八ヶ岳　長野県・山梨県","h":2899,"q":45,"a":[1376,1391,1413,1434,1454,1476,1495,1522,1546,1570,1593,1606,1638,1666,1701,1730,1762,1803,1821,1852,1876,1951,2003,1991,2049,2056,2005,2056,2136,2179,2211,2319,2447,2539,2619,2767,2642,2665,2647,2729,2899,2750,2612,2536,2449,2429,2359,2239,2161,2102,2064,2028,1984,1964,1943,1937,1934,1885,1849,1807,1773,1745,1713,1690,1676,1648,1630,1606,1588,1572,1551,1531,1515,1498,1482,1473,1460,1444,1433,1423,1410]},
+ {"id":"tateyama","n":"<ruby>立山<rt>たてやま</rt></ruby>","p":"富山県","h":3015,"q":50,"a":[1898,2009,2138,2192,2117,2064,2068,2006,2012,2049,2056,2128,2251,2327,2440,2520,2625,2690,2757,2833,2916,2917,2929,2969,3015,2975,2976,2877,2807,2825,2850,2849,2793,2696,2669,2722,2823,2858,2864,2776,2670,2628,2617,2569,2496,2364,2248]},
+ {"id":"yari","n":"<ruby>槍ヶ岳<rt>やりがたけ</rt></ruby>","p":"長野県","h":3180,"q":55,"a":[1860,1812,1848,1922,2018,2108,2114,2091,2097,2099,2186,2253,2319,2359,2432,2503,2615,2718,2724,2765,2799,2832,2897,2961,3041,3087,3180,3029,2914,2812,2731,2673,2613,2562,2491,2432,2364,2313,2312,2290,2226,2204,2233,2295,2383]},
+ {"id":"kitadake","n":"<ruby>北岳<rt>きただけ</rt></ruby>","p":"山梨県","h":3193,"q":60,"a":[2014,2117,2165,2261,2339,2430,2375,2307,2227,2155,2043,2095,2225,2292,2316,2288,2272,2359,2362,2448,2446,2548,2683,2730,2705,2782,2842,2872,2968,3100,3193,3039,2833,2683,2645,2640,2661,2669,2714,2683,2647,2688,2779,2748,2669,2576,2425,2352,2261,2219,2095,1948,1864,1814,1778,1734,1579,1481,1401,1369,1399]},
+ {"id":"fuji","n":"<ruby>富士山<rt>ふじさん</rt></ruby>","p":"山梨県・静岡県","h":3776,"q":80,"a":[681,676,682,707,720,699,690,698,721,727,739,727,754,790,821,850,879,921,955,996,1040,1093,1160,1225,1283,1358,1393,1456,1527,1596,1715,1826,2010,2159,2333,2534,2758,3010,3257,3524,3776,3711,3641,3407,3191,2982,2807,2629,2468,2327,2221,2096,1984,1885,1785,1693,1605,1536,1446,1367,1298,1232,1194,1154,1113,1068,1024,980,941,909,880,850,824,803,785,774,768,760,752,770,686]}];
+/* =====================================================
+   じぶんの森：1分の練習で 木が1本。ふもとから頂上まで育てると、つぎの山がひらく
+   ・山の形と高さは 本物（mori-data.js）。生える木は 高さで変わる（垂直分布）
+   ・10の山を おえると 季節が変わって また つづく（春→夏→秋→冬→2年目の春…）
+   ・休んでも 木は へらない。点数ではなく、練習した分だけ 増える
+===================================================== */
+const MO_MIN={step:3,pace:2,chunk:2,one:3,case:3,course:10,dojo:5,test:5}, MO_SE=["春","夏","秋","冬"], MO_CL=["spr","sum","aut","win"], MO_ALL=MORI.reduce((s,m)=>s+m.q,0);
+const MO_TREE={
+ ka:["カシの なかま","常緑樹","あたたかい 低い 山に 多い。一年中 緑の 葉を つけている。"],
+ sa:["ヤマザクラ","落葉樹","春、花と いっしょに 赤っぽい 若い 葉が 出る。"],
+ na:["ナラの なかま","落葉樹","どんぐりが なる。秋に 葉の 色が 変わって 落ちる。"],
+ bu:["ブナ","落葉樹","すずしい 山に 森を つくる。みきは 灰色で なめらか。"],
+ mo:["モミの なかま","常緑樹","シラビソなど。葉は 針のように 細く、寒い 山でも 緑の まま。"],
+ da:["ダケカンバ","落葉樹","白っぽい みき。高い 山の 寒い 所に 生える。"],
+ kr:["カラマツ","落葉樹","針葉樹なのに、秋に 黄色く なって 葉を 落とす。"],
+ ha:["ハイマツ","常緑樹","高い 山で、地面を はうように 広がる マツ。富士山と 男体山には ない。"],
+ ko:["高山植物","草や 低い 木","高い 山の 上で、短い 夏に 花を さかせる。"],
+ on:["オンタデ","草","富士山などで、石だらけの 所に 生える。"]};
+const MO_RUBY=[["一年中","いちねんじゅう"],["年目","ねんめ"],["常緑樹","じょうりょくじゅ"],["落葉樹","らくようじゅ"],["針葉樹","しんようじゅ"],["男体山","なんたいさん"],["富士山","ふじさん"],["八ヶ岳","やつがたけ"],["高山植物","こうざんしょくぶつ"],["東京都","とうきょうと"],["山岳標高","さんがくひょうこう"],["本州","ほんしゅう"],["加工","かこう"],["断面","だんめん"],["強調","きょうちょう"],["灰色","はいいろ"],["主(?=な)","おも"],["生(?=え)","は"],["会(?=[っえ])","あ"],["登(?=る)","のぼ"],["方(?=は)","かた"],["緑","みどり"],["針","はり"],["所","ところ"],["草","くさ"]], MO_RE=new RegExp(MO_RUBY.map(x=>"("+x[0]+")").join("|"),"g");
+const MU=s=>UI(s.replace(MO_RE,(m,...g)=>"<ruby>"+m+"<rt>"+MO_RUBY[g.findIndex((x,k)=>k<MO_RUBY.length&&x!==undefined)][1]+"</rt></ruby>")); // 森専用の読み
+const moHash=(a,b)=>{ const x=Math.sin(a*12.9898+b*78.233)*43758.5453; return x-Math.floor(x); };
+function moriAt(n){ const r=Math.floor(n/MO_ALL); let i=0, k=n%MO_ALL; while(k>=MORI[i].q){ k-=MORI[i].q; i++; } return {r,i,k}; }
+/* 高さ e(m) に 生える木 */
+function moKind(m,e,v){
+  const f=m.id==="fuji", z=e+(moHash(v*97,e)-.5)*160;
+  if(z<750) return v<.5?"ka":v<.78?"sa":"na"; if(z<1600) return v<.55?"bu":v<.88?"na":"mo";
+  if(f) return z<2350?(v<.7?"mo":"kr"):z<2800?(v<.6?"kr":"da"):"on";
+  if(z<2500||m.id==="nantai") return v<(z>2100?.62:.85)?"mo":"da"; return v<(z>2900?.45:.75)?"ha":"ko";
+}
+const moGeoMemo={};
+function moGeo(i,w,h){
+  const key=i+"_"+w+"_"+h; if(moGeoMemo[key]) return moGeoMemo[key];
+  const m=MORI[i], a=m.a, n=a.length-1, lo=Math.min(...a), pk=a.indexOf(m.h), top=h*.2, gy=h*.97, Y=e=>gy-(e-lo)/(m.h-lo)*(gy-top), el=x=>{ const t=Math.max(0,Math.min(n,x/w*n)), j=Math.min(n-1,Math.floor(t)); return a[j]+(a[j+1]-a[j])*(t-j); };
+  const XS=[...Array(241)].map((_,j)=>j/240*w), E=XS.map(el), wid=[...Array(60)].map((_,j)=>{ const e=lo+(j+.5)/60*(m.h-lo); return E.filter(v=>v>=e).length/241; }), sum=wid.reduce((s,v)=>s+v,0), area=sum/60*w*(gy-top); let c=0; const cum=wid.map(v=>c+=v/sum);
+  const climb=q=>{ let j=0; while(j<59&&.45*cum[j]+.55*(j+1)/60<q) j++; const p0=j?.45*cum[j-1]+.55*j/60:0, p1=.45*cum[j]+.55*(j+1)/60; return Math.min(1,(j+(q-p0)/(p1-p0))/60); }; // 木の本数 → 登った高さ（広さと 高さの まんなか）
+  const cap={fuji:3350,yari:3060}[m.id]||m.h, S0=Math.max(18,Math.min(h*.36,1.6*Math.sqrt(area/m.q))), t=[];
+  for(let j=0;j<m.q;j++){ const f=climb((j+.5)/m.q), e=lo+f*(m.h-lo), pe=lo+f*(cap-lo)*.985, xs=XS.filter((x,q)=>E[q]>=pe&&x>S0*.3&&x<w-S0*.3), u=(j*.618034+moHash(i+1,3))%1, x=xs.length?xs[Math.floor(u*xs.length)]:XS[Math.round(pk/n*240)], v=moHash(j+1,i+1);
+    t.push({x,y:Math.min(gy+h*.015,Y(pe)+S0*.12),e,k:moKind(m,pe,v),s:S0*(1-.3*f)*(.88+.24*moHash(j+5,i))}); }
+  return moGeoMemo[key]={m,lo,pk:pk/n*w,Y,el,t,w,h,gy,d:`M0 ${h}`+a.map((v,j)=>`L${(j/n*w).toFixed(1)} ${Y(v).toFixed(1)}`).join("")+`L${w} ${h}Z`};
+}
+const moAlt=(i,k)=>{ const m=MORI[i], g=moGeo(i,600,200); return k<=0?Math.min(...m.a):k>=m.q?m.h:Math.round(g.t[k-1].e/10)*10; };
+let moId=0;
+function moScene(r,i,k,o){ // o={w,h,from}：from本目からが いま はえた木
+  const g=moGeo(i,o.w,o.h), m=g.m, id="mo"+(++moId), full=k>=m.q, cur=moAlt(i,k), cy=full?0:g.Y(cur), H=m.h-g.lo, from=o.from==null?1e9:o.from;
+  const z=e=>e>2550?4:e>1650?3:e>700?2:1, st=[[0,z(m.h)],...[[2650,4],[2400,3],[1750,3],[1500,2],[850,2],[600,1]].filter(([e])=>e<m.h&&e>g.lo).map(([e,c])=>[(m.h-e)/H,c]),[1,z(g.lo)]];
+  let x=g.pk; if(!full){ while(x>0&&g.el(x)>cur) x-=2; } const cx=Math.max(16,x), py=g.Y(m.h), fs=Math.max(13,o.h*.062), lab=cx>74, trees=g.t.slice(0,k).map((t,j)=>({...t,j})).sort((a,b)=>a.y-b.y);
+  return `<svg class="mo ${MO_CL[r%4]}" viewBox="0 0 ${o.w} ${o.h}" role="img" aria-label="${plainText(m.n)}の 森。木が ${k}本"><defs><linearGradient id="${id}g" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="${g.Y(m.h).toFixed(1)}" y2="${g.gy}">${st.map(([p,c])=>`<stop offset="${p.toFixed(3)}" style="stop-color:var(--g${c})"/>`).join("")}</linearGradient><clipPath id="${id}c"><path d="M0 ${o.h}V${cy.toFixed(1)}${[...Array(12)].map(()=>`q${o.w/48} ${-o.h*.018} ${o.w/24} 0t${o.w/24} 0`).join("")}V${o.h}Z"/></clipPath></defs>
+  <path d="${g.d}" class="mb"/>${k?`<path d="${g.d}" fill="url(#${id}g)" clip-path="url(#${id}c)"/>`:""}<path d="${g.d}" class="ml"/>
+  <g transform="translate(${g.pk.toFixed(1)} ${py.toFixed(1)}) scale(${(o.h/200).toFixed(2)})" class="mf ${full?"on":""}"><path d="M0 0V-24"/><path d="M0 -24L17 -18.500L0 -13Z"/></g>
+  ${trees.map(t=>`<g transform="translate(${t.x.toFixed(1)} ${t.y.toFixed(1)}) scale(${(t.s/100).toFixed(3)})">${t.j>=from?`<g class="nw" style="--d:${Math.min(1.6,(t.j-from)*.22).toFixed(2)}s"><use href="#mo-${t.k}"/></g>`:`<use href="#mo-${t.k}"/>`}</g>`).join("")}
+  ${full?"":`<g class="mc"><circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(o.h*.03).toFixed(1)}"/><text x="${(cx+(lab?-1:1)*o.h*.055).toFixed(1)}" y="${(cy+(lab?-1:-2.2)*o.h*.012).toFixed(1)}" font-size="${fs.toFixed(1)}" text-anchor="${lab?"end":"start"}">${cur}m</text></g>`}
+  </svg>`;
+}
+/* ---------- 木の絵（1回だけ 作って つかい回す）。幹もと=(0,0)、高さ およそ100 ---------- */
+(()=>{
+  const bl=(x,y,rx,ry,n,s)=>{ let d=""; const P=[...Array(n)].map((_,j)=>{ const a=j/n*6.2832+s, q=1+.1*Math.sin(j*2.4+s*7); return [x+Math.cos(a)*rx*q,y+Math.sin(a)*ry*q]; }); P.forEach((p,j)=>{ const e=P[(j+1)%n], r=Math.hypot(e[0]-p[0],e[1]-p[1])*.56; d+=(j?"":`M${p[0].toFixed(1)} ${p[1].toFixed(1)}`)+`A${r.toFixed(1)} ${r.toFixed(1)} 0 0 1 ${e[0].toFixed(1)} ${e[1].toFixed(1)}`; }); return d+"Z"; };
+  const crown=(v,A,hi,sh)=>`<g style="opacity:var(--leaf,1)"><path fill="var(--${v})" d="${A.map(a=>bl(...a)).join("")}"/><path fill="#10331f" opacity=".17" d="${sh.map(a=>bl(...a)).join("")}"/><path fill="#fff" opacity=".22" d="${hi.map(a=>bl(...a)).join("")}"/></g>`;
+  const wood=(c,d,w)=>`<path fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" d="${d}"/>`, snow=d=>`<path fill="#fff" style="opacity:var(--snow,0)" d="${d}"/>`;
+  const cone=(W,n,gap)=>{ const R=[],L=[]; for(let j=1;j<=n;j++){ const y=-100+j*(86/n), x=W*(.18+.82*j/n); R.push([x,y+4]); if(j<n) R.push([x*gap,y-1]); } R.forEach(p=>L.unshift([-p[0],p[1]])); return `M0 -102${R.map(p=>`L${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join("")}L0 -9${L.map(p=>`L${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join("")}Z`; };
+  const half=(W,n,gap)=>{ let d="M0 -102"; for(let j=1;j<=n;j++){ const y=-100+j*(86/n), x=W*(.18+.82*j/n); d+=`L${x.toFixed(1)} ${(y+4).toFixed(1)}`; if(j<n) d+=`L${(x*gap).toFixed(1)} ${(y-1).toFixed(1)}`; } return d+"L0 -9Z"; };
+  const snT=(W,n)=>[...Array(n)].map((_,j)=>{ const y=-100+(j+1)*(86/n), x=W*(.18+.82*(j+1)/n); return `M${(-x).toFixed(1)} ${(y+4).toFixed(1)}Q${(-x*.5).toFixed(1)} ${(y-11).toFixed(1)} 0 ${(y-14).toFixed(1)}Q${(-x*.3).toFixed(1)} ${(y-3).toFixed(1)} ${(-x).toFixed(1)} ${(y+4).toFixed(1)}Z`; }).join("");
+  const T={
+   ka:wood("#6f523f","M0 2V-34M0 -26L-12 -42M0 -26L12 -42",7)+crown("ka",[[0,-56,34,30,11,.2],[-15,-70,20,18,8,.6],[15,-68,20,18,8,.1]],[[-14,-76,12,9,7,.3],[12,-62,10,7,6,.2]],[[8,-38,24,10,8,.3]])+snow("M-32 -66Q-20 -92 0 -90Q22 -92 32 -66Q18 -76 4 -72Q-14 -80 -32 -66Z"),
+   sa:wood("#74544a","M0 2C-2 -14 2 -24 0 -36M0 -28L-20 -60M0 -32L18 -62M0 -34L2 -72M-12 -48L-26 -52M10 -50L26 -52",6)+crown("sa",[[0,-62,38,25,12,.1],[-10,-74,20,14,8,.5]],[[-14,-76,13,8,7,.2],[14,-64,11,7,6,.7],[-24,-58,8,5,6,.1]],[[8,-47,24,8,8,.3]]),
+   na:wood("#7a6250","M0 2V-34M0 -26L-24 -58M0 -30L22 -60M0 -34L-3 -78M-14 -46L-30 -48M12 -48L30 -50",7)+crown("na",[[0,-62,38,30,12,.4],[14,-76,20,14,8,.2]],[[-13,-74,13,9,7,.6],[17,-70,10,7,6,.1]],[[-6,-42,26,9,8,.5]]),
+   bu:wood("#b7b3a9","M0 2V-52M0 -40L-18 -72M0 -46L16 -76M0 -52L1 -90M-10 -58L-24 -64M9 -62L22 -66",7)+crown("bu",[[0,-70,30,31,11,.3],[-12,-60,20,17,8,.1],[14,-62,19,16,8,.8]],[[-9,-84,13,10,7,.4],[13,-68,9,7,6,.3]],[[4,-48,22,8,8,.2]]),
+   mo:wood("#6b5344","M0 2V-14",7)+`<path fill="var(--mo)" d="${cone(25,6,.62)}"/><path fill="#04251f" opacity=".2" d="${half(25,6,.62)}"/>`+snow(snT(25,6)),
+   kr:wood("#80604a","M0 2V-96M0 -30L-20 -24M0 -30L20 -24M0 -46L-16 -41M0 -46L16 -41M0 -62L-12 -58M0 -62L12 -58M0 -76L-8 -73M0 -76L8 -73",4)+`<g style="opacity:var(--leaf,1)"><path fill="var(--kr)" d="${cone(22,7,.5)}"/><path fill="#3a2a00" opacity=".13" d="${half(22,7,.5)}"/></g>`,
+   da:wood("#e4d8c8","M-2 2C-8 -20 -14 -34 -18 -62M0 2C4 -24 2 -44 6 -78M2 -18C12 -34 16 -44 24 -58",6)+wood("#8f7c6b","M-9 -26l4 1M1 -30l5 0M3 -50l4 0M12 -34l4 2",2)+crown("da",[[-18,-66,19,16,8,.2],[6,-80,20,17,8,.5],[24,-62,16,13,7,.1]],[[2,-88,10,7,6,.4],[-22,-72,9,6,6,.2]],[[4,-60,24,7,8,.3]]),
+   ha:`<path fill="var(--ha)" d="${bl(0,-13,46,14,14,.2)}M-36 -14l5 -20l6 18ZM-14 -20l5 -20l6 18ZM8 -18l6 -21l6 19ZM28 -15l5 -17l6 16Z"/><path fill="#04251f" opacity=".2" d="${bl(4,-6,38,6,10,.4)}"/>`+snow("M-44 -14Q-30 -32 -8 -28Q20 -36 44 -12Q20 -20 0 -18Q-22 -22 -44 -14Z"),
+   on:`<g style="opacity:var(--leaf,1)"><path fill="var(--on)" d="M0 0C-26 -2 -32 -18 -30 -26C-14 -26 -4 -14 0 0C4 -16 16 -28 32 -26C32 -14 22 -2 0 0C-6 -16 -6 -30 0 -40C6 -30 6 -14 0 0Z"/><path fill="#fdf3d3" stroke="#d9c58d" stroke-width="1.500" d="${bl(-6,-42,5,12,7,.1)}${bl(8,-46,5,13,7,.4)}"/></g>`+snow(bl(0,-4,34,9,9,.2)),
+   ko:`<g style="opacity:var(--leaf,1)"><path fill="var(--ko)" d="${bl(0,-8,34,9,11,.2)}"/><path fill="#f07fa8" d="${bl(-16,-20,7,6,5,.2)}${bl(3,-25,7,6,5,.6)}${bl(20,-18,7,6,5,.1)}"/><path fill="#ffe27a" d="M-18.500 -20a2.500 2.500 0 1 0 5 0a2.500 2.500 0 1 0 -5 0M.5 -25a2.500 2.500 0 1 0 5 0a2.500 2.500 0 1 0 -5 0M17.500 -18a2.500 2.500 0 1 0 5 0a2.500 2.500 0 1 0 -5 0"/></g>`+snow(bl(0,-4,34,9,9,.4))};
+  document.body.insertAdjacentHTML("beforeend",`<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${Object.entries(T).map(([k,v])=>`<g id="mo-${k}">${v}</g>`).join("")}</defs></svg>`);
+})();
+/* ---------- きょう の 帯・練習のあとの 1まい ---------- */
+const moSe=r=>MO_SE[r%4], moYear=r=>r<4?"":`${Math.floor(r/4)+1}年目の `;
+function moStrip(){
+  const {r,i,k}=moriAt(S.mori||0), m=MORI[i], sm=innerWidth<=900;
+  return `<button class="mori" onclick="openMori()"><span class="mt"><small>${MU("じぶんの 森")}</small><b>${m.n}</b><em>${MU(k?`あと ${m.q-k}本で ちょうじょう`:"1分の 練習で、木が 1本 はえる")}</em></span>${moScene(r,i,k,{w:sm?360:760,h:sm?140:170})}</button>`;
+}
+let moTimer=0;
+function moGrow(mode,plus){ // finishSession から よばれる
+  const from=S.mori||0, to=from+(MO_MIN[mode]||1)+plus; S.mori=to; let c=0; clearInterval(moTimer);
+  moTimer=setInterval(()=>{ const pl=document.body.classList.contains("playing"), at=pl?plBody().querySelector(".res .btns"):$("overlay").classList.contains("visible")?$("modal-box").querySelector(".xp-gain"):null; if(++c>45||at) clearInterval(moTimer); if(at) at.insertAdjacentHTML("beforebegin",moCard(from,to,plus)); },120);
+}
+function moCard(from,to,plus){
+  const A=moriAt(from), B=moriAt(to), m=MORI[A.i], up=A.i!==B.i||A.r!==B.r, k=up?m.q:B.k, nx=MORI[B.i], add=to-from; if(up) setTimeout(()=>{ sfx("badge"); confetti(60); },900);
+  return `<div class="mg ${up?"up":""}">${moScene(A.r,A.i,k,{w:560,h:170,from:A.k})}<p><b>${MU(up?"ちょうじょうに ついた！":`木が ${add}本 はえた`)}</b><span>${m.n} ${up?`${m.h}m`:`${moAlt(A.i,A.k)}m → ${moAlt(A.i,k)}m`}</span><small>${plus&&!up?MU("はなまるの おまけ 3本を ふくむ"):up?(B.r!==A.r?MU(`山が ぜんぶ 森に なった！ つぎは ${moYear(B.r)}${moSe(B.r)}`):MU("つぎの 山は ")+nx.n+` ${nx.h}m`):MU(`あと ${m.q-k}本で ちょうじょう`)}</small></p></div>`;
+}
+/* ---------- ずかん の「森」 ---------- */
+let moView=null; const openMori=()=>{ zkSeg="mori"; moView=null; go("zukan"); };
+function moSeen(){ const {r,i,k}=moriAt(S.mori||0), c={}; MORI.forEach((m,j)=>{ const n=r||j<i?m.q:j===i?k:0; moGeo(j,600,200).t.slice(0,n).forEach(t=>c[t.k]=1); }); return c; }
+function moriHtml(){
+  const st=moriAt(S.mori||0), v=moView&&moView.i<=st.i?moView.i:st.i, now=v===st.i, m=MORI[v], k=now?st.k:m.q, sm=innerWidth<=900, seen=moSeen(), scale=150/3776;
+  const line=MORI.map((x,j)=>{ const n=x.a.length-1, d=`M0 150`+x.a.map((e,q)=>`L${(q/n*100).toFixed(1)} ${(150-e*scale).toFixed(1)}`).join("")+"L100 150Z", s=j<st.i?"ok":j===st.i?"now":"", tag=s?"button":"div"; return `<li><${tag} class="${s} ${j===v?"on":""}" ${s?`onclick="moShow(${j})"`:""}><svg viewBox="0 0 100 150" aria-hidden="true"><path d="${d}"/></svg><b>${x.n}</b><small>${x.h}m</small></${tag}></li>`; }).join("");
+  return `<div class="mh"><div><p class="kick">${MU(`${moYear(st.r)}${moSe(st.r)}の 山`)}</p><h2>${m.n}<small>${m.h}m　${MU(m.p)}</small></h2></div><p class="n">${S.mori||0}<small>本 そだてた</small></p></div>
+  <div class="mbig">${moScene(st.r,v,k,{w:sm?360:1100,h:sm?260:380})}</div>
+  <p class="d">${MU(now?`いま ${moAlt(v,k)}m。あと ${m.q-k}本で ちょうじょう。1分の 練習で、木が 1本 はえます。休んでも 木は へりません。`:"この 山は、ふもとから ちょうじょうまで 森に なりました。")}</p>
+  <h2>${MU("山の 高さ くらべ")}</h2><ol class="mline">${line}</ol>
+  <h2>${MU("会った 木")}<small>${Object.keys(seen).length} / ${Object.keys(MO_TREE).length}</small></h2><p class="d">${MU("高く なるほど 気温が 下がり、生える 木が 変わります。")}</p>
+  <ul class="mtree">${Object.entries(MO_TREE).map(([id,[n,g,t]])=>seen[id]?`<li><svg class="mo ${MO_CL[st.r%4]}" viewBox="${["ha","on","ko"].includes(id)?"-55 -66 110 72":"-55 -106 110 112"}" aria-hidden="true"><use href="#mo-${id}"/></svg><div><b>${MU(n)}</b><em>${MU(g)}</em><p>${MU(t)}</p></div></li>`:`<li class="no"><i>？</i><div><b>？</b><p>${MU("もっと 登ると 会えます")}</p></div></li>`).join("")}</ul>
+  <p class="msrc">${MU("山の 形は 国土地理院の 標高タイルを 加工して 作った 断面です（高さの 向きを 強調）。高さは 国土地理院「日本の主な山岳標高」。木の 分かれ方は 本州の まんなかの 山の めやすです。")}</p>`;
+}
+window.openMori=openMori; window.moShow=i=>{ sfx("tap"); moView={i}; renderZukan(); };
 
 /* ---------------- 初期化 ---------------- */
 function init(){
