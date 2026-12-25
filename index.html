@@ -770,6 +770,66 @@ ruby{ruby-align:center;}
 .gtb{display:flex; justify-content:center;} .gtb .big-btn{width:auto; min-width:240px;} .mord{width:100%; list-style:none; display:grid; grid-template-columns:repeat(5,1fr); gap:10px; max-width:860px; margin:0 auto 26px; padding:0;} .mord li{min-height:76px; border-radius:18px; border:3px dashed #c9d3f8; display:grid; place-items:center; font-weight:800; font-size:clamp(14px,2vw,22px); line-height:1.7; text-align:center;} .mord .m{border-style:solid; background:#dff0cf; border-color:#a9d08a;} .mord .on{border-style:solid; border-color:var(--ultra); background:var(--tint);} .mch{width:100%; grid-template-columns:repeat(4,1fr); max-width:860px; margin:0 auto;} .mch .chip{border:2px solid #cfd8fa; border-radius:18px; background:#fff; min-height:72px; box-shadow:0 3px 0 #dfe5fc;} .mch .used{opacity:.3; box-shadow:none;} .mch .ng{animation:shake .3s;} #tab-zukan .mrv{margin-left:0;}
 @media (max-width:900px){.mwz{grid-template-columns:1fr;} .mnext{flex-direction:column; align-items:stretch; text-align:center;} .mnext .big-btn{width:100%;} .mord{gap:5px;} .mord li{min-height:64px; border-width:2px; border-radius:12px;} .mch{grid-template-columns:repeat(2,1fr);}}
 @media (prefers-reduced-motion:reduce){.mrv.go .rc{animation:none;}}
+/* =====================================================
+   ことばの木・小テスト・まちがいノート
+===================================================== */
+.s0{--lf:#fff; --lb:#cfe3d6; --lt:#5b6a80;} .s1{--lf:#eaf7ee; --lb:#a9d9b9; --lt:#1d5a3b;} .s2{--lf:#bfe6cb; --lb:#7cc795; --lt:#0f4a2c;} .s3{--lf:#0f8a57; --lb:#0f8a57; --lt:#fff;}
+/* 2つの 入り口 */
+.kz{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:6px 0 18px;} .kz button{border:2px solid var(--edge); background:#fff; border-radius:22px; padding:14px 22px 16px; text-align:left; color:var(--ink-soft); cursor:pointer; font-family:inherit; min-height:84px;} .kz b{display:block; font-size:24px; font-weight:800; line-height:1.7;} .kz small{font-size:15px; font-weight:700; line-height:1.7;} .kz [aria-selected=true]{background:var(--ultra); border-color:var(--ultra); color:#fff;} .kz [aria-selected=true] rt{color:inherit; opacity:.9;}
+.kh2{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:26px;} .kh{background:var(--tint); border-radius:28px; padding:22px 26px 26px; display:flex; flex-direction:column; min-width:0;} #tab-know .kh h2{margin:0 0 12px; padding:0; font-size:clamp(24px,2.5vw,34px); font-weight:800; line-height:1.6;} .kh p{margin:0; font-weight:700; line-height:1.9; color:#454c73;} .kh .kick{color:var(--ultra); margin-bottom:2px;} .kh .kh-a{margin:0 0 14px; flex:1; display:grid; align-items:center;} .kh .kdemo{max-width:none;} .kh .big-btn{margin:16px 0 0; max-width:none;} .kh .wta{aspect-ratio:auto; margin:0; padding:14px 6%; grid-template-columns:minmax(0,170px) 1fr;} .kh .wta>b{font-size:min(25cqw,104px)!important;} .kh .wta i{font-size:min(8cqw,30px); padding:4px;}
+.kz-h{font-size:22px; font-weight:800; margin:34px 0 8px; line-height:1.7;} .kz-h small{font-size:16px; color:var(--ink-soft); margin-left:14px; font-weight:700;}
+/* 木の絵 */
+.wt{max-width:640px; margin:0 auto 24px;} .wt-c{position:relative; display:grid; grid-template-columns:1fr 1fr; gap:14px 64px; padding:30px 26px 34px; background:#eef8f1; border-radius:120px 120px 60px 60px; align-items:center;} .wt-c::before{content:""; position:absolute; left:50%; top:44px; bottom:0; width:16px; margin-left:-8px; border-radius:8px 8px 0 0; background:#a5714a;}
+.wt-c span{position:relative; background:var(--lf); border:2px solid var(--lb); color:var(--lt); border-radius:18px; padding:7px 14px 9px; font-size:22px; font-weight:800; line-height:1.75; text-align:center; word-break:keep-all; overflow-wrap:anywhere;} .wt-c rt{color:inherit; opacity:.85;} .wt-c span::after{content:""; position:absolute; top:50%; width:34px; height:7px; margin-top:-3px; background:#a5714a; border-radius:4px; left:100%;} .wt-c span:nth-child(even)::after{left:auto; right:100%;} .wt-c span:last-child:nth-child(odd){margin-top:0;}
+.wt-k{position:relative; margin:-2px auto 0; width:fit-content; min-width:150px; background:#a5714a; color:#fff; border-radius:0 0 22px 22px; padding:8px 24px 14px; text-align:center;} .wt-k b{display:block; font-size:54px; line-height:1.15; font-weight:800;} .wt-k small{font-size:15px; font-weight:700; line-height:1.8;} .wt-k rt{color:inherit;}
+.wta{display:grid; grid-template-columns:1fr 1.15fr; gap:4%; align-items:center; background:#eef8f1; border-radius:18px; padding:5% 6%; aspect-ratio:8/5; margin-bottom:8px; container-type:inline-size; color:var(--ink);} .wta>b{display:grid; place-items:center; aspect-ratio:1; border-radius:22%; background:#0f8a57; color:#fff; font-size:27cqw!important; font-weight:800; line-height:1; padding:0!important;} .wta>span{display:grid; gap:2.2cqw;} .wta i{font-style:normal; font-weight:800; font-size:9.4cqw; line-height:1.2; background:var(--lf); border:.6cqw solid var(--lb); color:var(--lt); border-radius:2.6cqw; padding:1.6cqw 2cqw; text-align:center; white-space:nowrap;} .tile:hover .wta{box-shadow:0 0 0 3px #a9d9b9;} .wta .s0{color:var(--ink);} .hw{width:100%; max-width:440px;}
+/* 分けて 考える */
+.wd-in{display:grid; grid-template-columns:auto 1fr; gap:clamp(20px,5vw,64px); align-items:center;} .wd-r{display:grid; place-items:center; width:clamp(150px,24vw,280px); aspect-ratio:1; border-radius:22%; background:#0f8a57; color:#fff; font-size:clamp(96px,15vw,180px); line-height:1; font-weight:800;} .wd-in .pl-ask,.wd-in .pl-note{text-align:left;} .wd-in .big-btn{margin-left:0;}
+.wl{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(18px,4vw,60px); align-items:start;} .wps{display:flex; align-items:stretch; justify-content:center; gap:10px;} .wps u{align-self:center; text-decoration:none; font-size:30px; font-weight:800; color:var(--ink-soft);} .wps span{flex:1 1 0; max-width:230px; min-width:0; background:var(--tint); border-radius:24px; padding:16px 10px 14px; text-align:center;} .wps b{display:block; font-size:clamp(54px,7vw,92px); line-height:1.15; font-weight:800; white-space:nowrap;} .wps small{display:block; font-size:17px; font-weight:700; line-height:1.8; word-break:keep-all; overflow-wrap:anywhere;} .wps .l3 b{font-size:clamp(34px,4.4vw,58px); line-height:1.85;} .wps .r{background:#0f8a57; color:#fff;} .wps .r rt{color:inherit;} .wps span:nth-last-child(1):first-child{max-width:none;}
+.wl-i{margin:0; padding:26px 14px; text-align:center; background:var(--tint); border-radius:24px; font-weight:800; font-size:clamp(28px,3.4vw,44px); line-height:1.8; word-break:keep-all; overflow-wrap:anywhere;} .wl .pl-note{margin:0 0 8px; text-align:center;}
+.wl-w{margin:16px 0 0; text-align:center; font-size:clamp(34px,4.4vw,56px); font-weight:800; line-height:1.7;} .wl-s,.wl-y{margin:8px 0 0; font-size:20px; font-weight:700; line-height:2; text-align:center; word-break:keep-all; overflow-wrap:anywhere;} .wl-y{background:#fff8d6; border-radius:18px; padding:10px 18px; margin-top:14px; text-align:left;} mark{background:linear-gradient(transparent 58%,var(--marker) 58%); color:inherit; padding:0 .08em;}
+.wt-k .y{display:block;} #wl-n{min-height:96px; padding-top:16px;} #wl-a{min-height:196px;} .wl .big-btn{margin:0;}
+.wl .chip,.tz .chip{word-break:keep-all; overflow-wrap:anywhere;}
+.pl-body:has(.wd-p){justify-content:flex-start;} .wd-p .btns{margin-bottom:18px;} .wd-lg{display:flex; flex-wrap:wrap; gap:8px 18px; margin:12px 0; font-size:15px; font-weight:700; color:var(--ink-soft);} .wd-lg span::before{content:""; display:inline-block; width:18px; height:18px; border-radius:6px; background:var(--lf); border:2px solid var(--lb); margin-right:7px; vertical-align:-3px;}
+.wd-l{list-style:none; margin:18px 0 0; padding:0;} .wd-l li{border-top:2px solid #eef1fb; padding:14px 4px 16px; display:grid; grid-template-columns:minmax(150px,230px) 1fr; gap:0 24px; align-items:start; word-break:keep-all; overflow-wrap:anywhere;} .wd-l li>b{font-size:25px; font-weight:800; line-height:1.7; grid-row:1/4;} .wd-l p{margin:0; font-size:18px; font-weight:800; line-height:1.9;} .wd-l small{font-size:15px; font-weight:700; color:var(--ink-soft); line-height:1.9;} .wd-l em{font-style:normal; font-size:16px; font-weight:500; line-height:2; grid-column:2;}
+/* 小テスト */
+.tz-bar{flex:1; height:14px; border-radius:7px; background:#e9edfb; overflow:hidden; margin:0 14px;} .tz-bar i{display:block; height:100%; border-radius:7px; background:var(--ultra);} .tz-n{font-size:17px; font-weight:800; white-space:nowrap;}
+.tz{max-width:760px; margin:0 auto; width:100%;} .tz.two{max-width:none; display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(18px,4vw,60px); align-items:center;} .tz-k{margin:0 0 10px; font-size:15px; font-weight:700; color:var(--ink-soft); line-height:1.8;} .tz-k b{display:inline-block; background:var(--tint); color:var(--ultra); border-radius:10px; padding:2px 12px; margin-right:10px; font-weight:800;} .tz-s{margin:0 0 6px; font-size:clamp(23px,2.8vw,34px); font-weight:800; line-height:1.95; word-break:keep-all; overflow-wrap:anywhere;} .tz-h{margin:0 0 14px; font-size:18px; font-weight:700; color:var(--ink-soft); line-height:1.9;} .tz-b{font-style:normal; display:inline-block; min-width:2.6em; text-align:center; border:3px solid #b9c5f1; border-radius:12px; color:#8d99cf; line-height:1.5; margin:0 .12em;}
+.tz .kc{grid-template-columns:1fr; gap:10px; text-align:center;} .tz .kc .kv{height:clamp(200px,38vh,340px);} .tz .kq{font-size:clamp(24px,2.6vw,36px);} .tz .kq.s{font-size:clamp(19px,1.9vw,26px);} .tz .ka{display:none;}
+#tz-a .big-btn{margin:16px 0 0;} .tz-w{background:#fff8d6; border-radius:18px; padding:12px 18px; margin:14px 0 0; font-weight:700; font-size:17px; line-height:2; text-align:left; word-break:keep-all; overflow-wrap:anywhere;} .tz-w p{margin:0;} .tz-w .ex,.kl-y .ex{color:var(--ink-soft);} .tz-w .ex::before,.kl-y .ex::before{content:"れい　"; color:var(--ultra); font-weight:800;} .kl-y{font-size:14px; border-top:2px solid #eef1fb; margin-top:8px; padding-top:6px;} .kl .kl-y p{font-size:14px; line-height:1.9;}
+.tz-d{margin:14px 0 0; border:2px solid var(--edge); border-radius:18px; padding:0 18px; text-align:left;} .tz-d summary,.ms summary,.ms-m summary{cursor:pointer; min-height:48px; display:flex; align-items:center; font-weight:800; color:var(--ultra); font-size:16px;} .tz-d div{font-size:17px; line-height:2.2; padding-bottom:14px; max-height:46vh; overflow:auto;}
+.tzs{list-style:none; margin:0; padding:22px 14px 18px; background:#fff; border-radius:26px; display:grid; grid-template-columns:repeat(4,1fr); width:100%;} .tzs li{position:relative; text-align:center; line-height:1.6;} .tzs li+li::before{content:""; position:absolute; top:24px; left:calc(-50% + 30px); right:calc(50% + 30px); height:5px; border-radius:3px; background:#dfe5f8;} .tzs i{width:50px; height:50px; margin:0 auto 6px; border-radius:50%; background:var(--ultra); color:#fff; display:grid; place-items:center; font-style:normal; font-weight:800; font-size:21px;} .tzs .g i{background:none;} .tzs .hanamaru{width:54px; height:54px; margin:0;} .tzs b{display:block; font-size:16px; font-weight:800;} .tzs small{font-size:13px; font-weight:700; color:var(--ink-soft);}
+.ms{list-style:none; margin:14px 0 0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(290px,1fr)); gap:12px;} .ms li{border:2px solid var(--edge); border-radius:20px; padding:12px 18px 4px; position:relative;} .ms small{font-size:14px; font-weight:700; color:var(--ink-soft); display:block; padding-right:70px; line-height:1.8;} .tz-s.n{word-break:normal; word-break:auto-phrase;} .ms p{margin:2px 0 0; font-size:18px; font-weight:800; line-height:1.9; word-break:normal; word-break:auto-phrase; overflow-wrap:anywhere;} .ms b{display:block; font-size:18px; font-weight:800; padding-bottom:12px; line-height:1.9;} .ms-d{position:absolute; top:18px; right:16px; display:flex; gap:5px;} .ms-d i{width:13px; height:13px; border-radius:50%; background:#dde3f8;} .ms-d .ok{background:#0f8a57;} .ms-b{margin:4px 0 0;}
+.tzr{display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin-top:10px;} .tzr button{border:2px solid var(--edge); background:#fff; border-radius:20px; padding:12px 10px; min-height:92px; cursor:pointer; font-family:inherit; color:var(--ink);} .tzr button:hover{border-color:var(--ultra);} .tzr b{display:block; font-size:21px; font-weight:800; line-height:1.8;} .tzr small{font-size:14px; font-weight:700; color:var(--ink-soft); line-height:1.7;}
+.kst{list-style:none; margin:6px 0 0; padding:0;} .kst li{display:grid; grid-template-columns:84px 1fr 170px; gap:14px; align-items:center; padding:7px 0;} .kst b{font-weight:800; font-size:17px;} .kst span{display:flex; height:20px; border-radius:10px; background:#eef1fb; overflow:hidden;} .kst i{background:var(--lf); box-shadow:inset 0 0 0 1px var(--lb);} .kst .s1{--lf:#d9f0e0;} .kst small{font-size:14px; font-weight:700; color:var(--ink-soft);}
+@media (max-width:900px){
+ .kz{gap:8px; margin-bottom:14px;} .kz button{padding:10px 14px 12px; border-radius:18px; min-height:76px;} .kz b{font-size:20px;} .kz small{font-size:13px;} .kh2{grid-template-columns:1fr; gap:12px;} .kh{padding:16px 18px 20px; border-radius:24px;} .kh .wta{min-height:0;} .kz-h{font-size:19px;} .kz-h small{display:block; margin:0; font-size:15px;}
+ .wt-c{gap:10px 36px; padding:24px 10px 26px; border-radius:60px 60px 34px 34px;} .wt-c span{font-size:18px; padding:5px 8px 7px; border-radius:14px;} .wt-c span::after{width:20px;} .wt-c::before{width:12px; margin-left:-6px;} .wt-k b{font-size:44px;}
+ .wd-in{grid-template-columns:1fr; justify-items:center; gap:14px;} .wd-in .pl-ask,.wd-in .pl-note{text-align:center;} .wd-in .big-btn{margin:16px auto 0;} .pl-body:has(.wl){justify-content:flex-start;} .wl{display:flex; flex-direction:column; align-items:stretch; gap:0;} .wl>div{display:contents;} .wl .pl-note,.wl .wps,.wl .wl-i{order:1;} .wl .kq-ask{order:2; margin-top:14px;} .wl .chips{order:3;} #wl-a{order:4;} #wl-n{order:5;} .wps span{padding:10px 6px; border-radius:18px;} .wps b{font-size:46px;} .wps small{font-size:15px;} .wps .l3 b{font-size:29px;} .wps u{font-size:22px;} .wps{gap:6px;} .wl-i{padding:14px 10px; font-size:25px;} .wl-w{margin-top:14px; font-size:32px;} #wl-a{min-height:0;} #wl-n{padding-top:10px; min-height:80px;} .wl-s,.wl-y{font-size:16px;} .wl-y{padding:8px 14px;}
+ .wd-l li{grid-template-columns:1fr; gap:0;} .wd-l li>b{grid-row:auto; font-size:22px;} .wd-l em{grid-column:1;} .tz.two{grid-template-columns:1fr; gap:8px;} .tz .kc .kv{height:min(27vh,230px);} .tz-s{font-size:21px;} .tz-h{font-size:16px;} .tz-w{font-size:15px; padding:10px 14px;} .tz-bar{margin:0 8px;}
+ .tzs{padding:16px 6px 12px;} .tzs i{width:42px; height:42px; font-size:18px;} .tzs li+li::before{top:20px; left:calc(-50% + 25px); right:calc(50% + 25px);} .tzs .hanamaru{width:46px; height:46px;} .tzs b{font-size:14px;} .tzs small{font-size:12px;} .hero-a:has(.tzs){margin-top:14px;} .tzr{grid-template-columns:1fr 1fr;} .kst li{grid-template-columns:62px 1fr; gap:2px 10px;} .kst small{grid-column:2;} .ms{grid-template-columns:1fr;}
+}
+@media (max-width:560px){ .path li{font-size:12px;} .path i{width:36px; height:36px; font-size:16px;} .path li+li::before{top:16px; right:calc(50% + 21px); left:calc(-50% + 21px); height:4px;} .path small{font-size:11px;} .path .goal .hanamaru{width:38px; height:38px;} .path i svg{width:21px;} }
+.hero2 h1{word-break:auto-phrase;}
+.wu-a figcaption{word-break:keep-all;}
+@media (max-width:360px){ .path li{font-size:10px; white-space:nowrap;} }
+.kl .kwv b{font-size:inherit; margin-bottom:0; padding:0;}
+/* =====================================================
+   プレイヤー
+===================================================== */
+.ava{display:inline-grid; place-items:center; width:1.9em; height:1.9em; border-radius:50%; background:var(--c); color:#fff; font-style:normal; font-weight:800; line-height:1; flex:none;}
+.pl-chip{display:flex; align-items:center; gap:8px; border:2px solid var(--edge); background:#fff; border-radius:26px; padding:4px 14px 4px 5px; min-height:44px; font:800 16px/1.2 inherit; font-family:inherit; color:var(--ink); cursor:pointer; min-width:0;} .pl-chip[hidden]{display:none;} .pl-chip b{white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:8.4em;} .pl-chip:hover{border-color:var(--ultra);}
+.who{width:min(100%,980px); margin:0 auto; text-align:center;} .who h2{font-size:clamp(28px,3.6vw,44px); font-weight:800; margin:0 0 22px; line-height:1.6;} .who-g{display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,230px)); justify-content:center; gap:16px; margin-bottom:20px;}
+.who-c{border:3px solid var(--edge); background:#fff; border-radius:28px; padding:22px 12px 18px; font-family:inherit; color:var(--ink); display:flex; flex-direction:column; align-items:center; gap:4px; min-width:0;} button.who-c{cursor:pointer;} button.who-c:hover{border-color:var(--ultra);} .who-c.now{border-color:var(--ultra); background:var(--tint);} .who-c .ava{font-size:38px; margin-bottom:8px;} .who-c b{font-size:23px; font-weight:800; line-height:1.4; max-width:100%; overflow-wrap:anywhere;} .who-c small{font-size:15px; font-weight:700; color:var(--ink-soft); line-height:1.8;} .who-c em{font-style:normal; font-size:15px; font-weight:800; color:var(--ultra); display:flex; align-items:center; gap:6px;} .who-c em .hanamaru{width:34px; height:34px; margin:0;}
+.who-c.add{border-style:dashed; border-color:#b9c5f1;} .who-c.add .ava{background:var(--tint); color:var(--ultra);}
+.who-e{display:grid; gap:8px; width:100%; margin-top:10px;} .who-e button{border:2px solid var(--edge); background:#fff; border-radius:14px; min-height:46px; font:inherit; font-weight:800; font-size:16px; cursor:pointer; color:var(--ultra);} .who-e .del{color:#b3261e;} .big-btn.del{background:#b3261e; box-shadow:0 5px 0 #7d1712;}
+.who-t{margin:14px 0 0; font-weight:700; font-size:16px; color:var(--ink-soft); line-height:2;} .who-t .link{display:inline; margin:0 0 0 10px;}
+.who.form{max-width:560px;} .who.form h2{font-size:clamp(25px,3vw,34px); margin:8px 0 14px;} .who.form .btns{display:grid; gap:14px;} .who.form .btns .big-btn{margin:0;} .who.form>.ava{font-size:44px;} .who label,#st-who label{display:block; text-align:left; font-weight:800; font-size:17px; margin:0 0 4px;} .who-i{width:100%; box-sizing:border-box; border:3px solid #b9c5f1; border-radius:18px; padding:12px 18px; font:inherit; font-weight:800; font-size:24px; color:var(--ink); background:#fff;} .who-i:focus{outline:none; border-color:var(--ultra);} .who-i::placeholder{color:#8d95b8; font-weight:700;}
+.who-x{margin:4px 0 0; min-height:0; color:#b3261e; font-weight:800; font-size:15px; text-align:left; line-height:1.8;} .who-s{display:flex; flex-wrap:wrap; gap:10px; margin:12px 0 16px;} .who.form .who-s{justify-content:center; margin:18px 0 22px;} .who-s button{width:44px; height:44px; border-radius:50%; border:4px solid #fff; background:var(--c); box-shadow:0 0 0 2px var(--edge); cursor:pointer; padding:0;} .who-s [aria-checked=true]{box-shadow:0 0 0 4px var(--ink);}
+.who p,.who small,#st-who p{word-break:auto-phrase;} .who-w{font-size:19px; font-weight:800; margin:0 0 10px; line-height:1.9;} .who-l{list-style:none; margin:0 0 14px; padding:14px; background:var(--tint); border-radius:20px; font-weight:800; font-size:18px; line-height:2;}
+#st-who{margin-bottom:18px;} #st-who .pl-quit{margin-bottom:14px;} #st-who .pl-note{text-align:left; margin:0; font-size:14px;}
+@media (min-width:901px){.hud-row{gap:16px;} #tabs{margin-left:4px; gap:0;} #tabs button{padding:0 11px; gap:6px;} .pl-chip{margin-left:auto;} .pl-chip+.hud-avatar+.hud-mid+.hud-right{margin-left:0;}} @media (max-width:1199px){.hud-logo{display:none;}}
+@media (max-width:900px){.who h2{margin-bottom:14px;} .who-g{grid-template-columns:1fr 1fr; gap:10px;} .who-c{padding:14px 8px 12px; border-radius:22px;} .who-c .ava{font-size:30px; margin-bottom:4px;} .who-c b{font-size:19px;} .who-c small{font-size:13px;} .who-s{gap:7px;} .who-s button{width:44px; height:44px;} .pl-chip b{max-width:8.2em;}}
 </style>
 </head>
 <body>
@@ -778,6 +838,7 @@ ruby{ruby-align:center;}
   <div class="hud-row">
     <button class="hud-logo" onclick="go('today')">よむよむクエスト</button>
     <nav id="tabs" aria-label="メニュー"><button data-t="today" onclick="go('today')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z"/></svg>きょう</button><button data-t="prac" onclick="go('prac')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 20 1-5L16 4l4 4L9 19z"/></svg>れんしゅう</button><button data-t="know" onclick="go('know')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 13.500h6L10 21l9-11h-6.500z"/></svg>ちしき</button><button data-t="zukan" onclick="go('zukan')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-1.500v14c3-.5 6-.1 8 1.500 2-1.600 5-2 8-1.500v-14c-3-.5-6-.1-8 1.500zM12 6v14"/></svg>ずかん</button><button data-t="rec" onclick="go('rec')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>きろく</button></nav>
+    <button class="pl-chip" id="pl-chip" onclick="whoScreen()" hidden></button>
     <div class="hud-avatar" id="hud-avatar">🥚</div>
     <div class="hud-mid">
       <div class="hud-title"><span id="hud-title">よみのたまご</span> <small>Lv.<span id="hud-lv">1</span></small></div>
@@ -802,7 +863,8 @@ ruby{ruby-align:center;}
       <svg class="page-art moving" viewBox="0 0 320 280" aria-hidden="true"><rect x="8" y="8" width="304" height="264" rx="22" fill="#fff"/><rect class="sg" style="--k:0" x="262" y="38" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:0" cx="249" cy="86" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:1" x="262" y="144" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:1" cx="249" cy="192" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:2" x="218" y="38" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:2" cx="205" cy="86" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:3" x="218" y="144" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:3" cx="205" cy="192" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:4" x="174" y="38" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:4" cx="161" cy="86" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:5" x="174" y="144" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:5" cx="161" cy="192" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:6" x="130" y="38" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:6" cx="117" cy="86" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:7" x="130" y="144" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:7" cx="117" cy="192" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:8" x="86" y="38" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:8" cx="73" cy="86" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:9" x="86" y="144" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:9" cx="73" cy="192" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:10" x="42" y="38" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:10" cx="29" cy="86" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:11" x="42" y="144" width="16" height="54" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:11" cx="29" cy="171" r="8" fill="#ff4a2e" opacity="0"/></svg>
     </div>
     <div class="st-right">
-      <p style="font-weight:800; font-size:21px; margin:0 0 14px;">だれが よみますか？</p>
+      <div id="st-who"></div>
+      <p style="font-weight:800; font-size:19px; margin:0 0 10px;">どの レベル？</p>
       <div id="level-cards"></div>
       <div class="toggle-row">
         <span>ふりがなを つける</span>
@@ -1639,7 +1701,26 @@ const BADGES = [
  {id:"pace10",  icon:"🏃", name:"ペースランナー",   desc:"ペースよみ10回",         test:s=>(s.totals.pace||0)>=10}];
 
 /* ---------------- 状態 ---------------- */
-const SAVE_KEY = "yomuyomu_quest_v1";
+/* ---------------- プレイヤー ----------------
+   1つの端末を 何人かで 使う。記録は 人ごとに 別の場所へ 保存する。
+   ・さいしょの人（id "1"）は 今までの保存場所のまま。だから 前の記録は 消えない
+   ・けした人の記録は 7日間 のこしておき、もどせる */
+const PL_KEY="yomuyomu_players_v1", PL_ONE="yomuyomu_quest_v1", PL_MAX=10, PL_KEEP=7*864e5;
+const plKey = id => id==="1" ? PL_ONE : PL_ONE+"_"+id;
+const plGet = k => { try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } };
+const plSes = (k,v) => { try{ if(v===undefined) return sessionStorage.getItem(k); if(v===null) sessionStorage.removeItem(k); else sessionStorage.setItem(k,v); }catch(e){} return null; };
+function plRead(){
+  let p=plGet(PL_KEY);
+  if(!p||!Array.isArray(p.list)) p={cur:"1", seq:1, list:(plGet(PL_ONE)||{}).level?[{id:"1",n:"プレイヤー1",c:0}]:[], trash:[]};
+  p.trash=(p.trash||[]).filter(t=>{ if(Date.now()-t.at<PL_KEEP) return true; try{ localStorage.removeItem(plKey(t.id)); }catch(e){} return false; });
+  return p;
+}
+const plEdit = f => { const p=plRead(); f(p); try{ localStorage.setItem(PL_KEY, JSON.stringify(p)); }catch(e){} return p; }; // ほかのタブで 変わっていても、いつも 読み直してから 書く
+const PL0 = plRead(), plFresh = plSes("yomu_new"), plPicked = plSes("yomu_ok"); plSes("yomu_ok",null);
+const plAdding = !!plFresh && PL0.list.length>0; // 「ふやす」の とちゅう
+const PID = plAdding ? plFresh : PL0.list.some(x=>x.id===PL0.cur) ? PL0.cur : PL0.list.length ? PL0.list[0].id : "1";
+let plOff = !PL0.list.some(x=>x.id===PID); // まだ 登録していない人・けした人の 記録は 書かない
+const SAVE_KEY = plKey(PID);
 const DEFAULT_STATE = () => ({
  level:null, furigana:true, sound:true,
  xp:0, streak:0, lastDay:"",
@@ -1657,7 +1738,7 @@ const DEFAULT_STATE = () => ({
  daily:{day:"", quests:[], counts:{}, claimed:[]},
  fontScale:0,
  measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, plan:null, stamps:{}, ladder:{}, seen:{}, zukan:{}, cases:{n:0,day:null}, tate:true, big:false,
- know:{}, knowMs:{}, knowDeck:null, readPace:{on:false,cpm:{}}, wuMs:{}, wuN:0, mori:0, mg:null, mgDay:"", wz:{}
+ know:{}, knowMs:{}, knowDeck:null, readPace:{on:false,cpm:{}}, wuMs:{}, wuN:0, mori:0, mg:null, mgDay:"", wz:{}, miss:[], fixed:0, tz:{}
 });
 let S = DEFAULT_STATE();
 try{
@@ -1684,7 +1765,7 @@ S.numlineRank = S.numlineRank||0;
 S.numlineBest = Array.isArray(S.numlineBest)? S.numlineBest : [100,100,100];
 S.totals.calc = S.totals.calc||0; S.totals.anzan = S.totals.anzan||0; S.totals.numline = S.totals.numline||0;
 S.totals.pace = S.totals.pace||0;
-function save(){ try{ localStorage.setItem(SAVE_KEY, JSON.stringify(S)); }catch(e){} }
+function save(){ if(plOff) return; try{ localStorage.setItem(SAVE_KEY, JSON.stringify(S)); }catch(e){} }
 
 /* ---------------- ユーティリティ ---------------- */
 const $ = id => document.getElementById(id);
@@ -1928,7 +2009,7 @@ function touchStreak(){
 }
 
 /* ---------------- きょうの練習 ---------------- */
-const PLAN_KIND={step:"drill",pace:"drill",chunk:"drill",flash:"drill",game:"game",one:"read",case:"read",course:"read",dojo:"read",test:"read",review:"review",warm:"warm"};
+const PLAN_KIND={step:"drill",pace:"drill",chunk:"drill",flash:"drill",game:"game",one:"read",case:"read",course:"read",dojo:"read",test:"read",review:"review",quiz:"review",word:"word",warm:"warm"};
 function ensureDaily(){ const t=todayStr(); if(!S.plan||S.plan.day!==t){ S.plan={day:t,done:[]}; save(); } }
 function questEvent(mode){
   ensureDaily(); const k=PLAN_KIND[mode], p=S.plan; let plus=0; if(wuHot()) wuAt=Date.now(); // 練習が つづいている間は じゅんびを はさまない
@@ -2020,6 +2101,7 @@ function renderStart(){
   $("btn-start").disabled = !startSel;
 }
 $("btn-start").addEventListener("click", ()=>{
+  if(!plRegister()) return;
   S.level = startSel;
   S.furigana = $("start-furigana").checked;
   applyFurigana(); save();
@@ -2755,7 +2837,7 @@ function runPacePages(p, chunks, endRun){
   showPage();
 }
 function paceQuiz(p){
-  const qs = pick(p.quiz, 2).map(x=>({q:x.q, c:x.c, a:0}));
+  const qs = pick(p.quiz, 2).map(x=>({q:x.q, c:x.c, a:0, k:plainText(p.title)}));
   runQuiz($("pace-quiz"), qs, (correct)=>{
     const xp = 25 + correct*10;
     finishSession("pace"); addXp(xp);
@@ -3038,7 +3120,7 @@ function runQuiz(container, qs, onDone, bigChoices){
         container.querySelectorAll(".quiz-choice").forEach(b=>b.style.pointerEvents="none");
         if(isOk){ btn.classList.add("correct"); correct++; sfx("correct"); }
         else{
-          btn.classList.add("wrong"); sfx("wrong");
+          btn.classList.add("wrong"); sfx("wrong"); if(q.k) missAdd(q.q,q.c,q.k);
           container.querySelectorAll(".quiz-choice").forEach(b=>{ if(choices[+b.dataset.i]===answer) b.classList.add("correct"); });
         }
         idx++;
@@ -3085,7 +3167,8 @@ $("btn-settings").addEventListener("click", ()=>{
   }).join("");
   $("modal-box").innerHTML = `
     <div class="m-title">⚙️ せってい</div>
-    <div style="text-align:left; font-weight:800; margin-top:10px;">レベル</div>${lvBtns}
+    <button class="big-btn ghost" style="margin-top:12px;" onclick="closeModal();whoScreen()">プレイヤー<small style="display:block; font-size:14px;">かえる・ふやす・けす</small></button>
+    <div style="text-align:left; font-weight:800; margin-top:14px;">レベル</div>${lvBtns}
     <div class="toggle-row" style="margin-top:16px; box-shadow:none; border:2px solid #e3e7f5;">
       <span>ふりがな</span>
       <label class="switch"><input type="checkbox" id="set-furigana" ${S.furigana?"checked":""}><span class="knob"></span></label>
@@ -3095,7 +3178,7 @@ $("btn-settings").addEventListener("click", ()=>{
       <label class="switch"><input type="checkbox" id="set-sound" ${S.sound?"checked":""}><span class="knob"></span></label>
     </div>
     <button class="big-btn" style="margin-top:6px;" onclick="applySettings()">とじる</button>
-    <button class="back-btn" style="margin-top:8px;" onclick="resetAll()">データを ぜんぶ けす</button>`;
+    <button class="back-btn" style="margin-top:8px;" onclick="resetAll()">「${plEsc((plMe()||{n:""}).n)}」の きろくを ぜんぶ けす</button>`;
   $("overlay").classList.add("visible");
 });
 window.setLevel = k => { S.level=k; save(); $("btn-settings").click(); };
@@ -3107,7 +3190,7 @@ window.applySettings = () => {
   if(currentScreen==="screen-home") renderHome();
 };
 window.resetAll = () => {
-  if(!confirm("ほんとうに ぜんぶ けしますか？ きろくは もどせません。")) return;
+  if(!confirm("「"+(plMe()||{n:""}).n+"」の きろくを、ほんとうに ぜんぶ けしますか？ これは もどせません。")) return; plOff=true; plSes("yomu_ok","1");
   localStorage.removeItem(SAVE_KEY);
   location.reload();
 };
@@ -3254,10 +3337,10 @@ function chipRound(choices, right, html, after, col){
   const cs=shuffle(choices);
   plBody().innerHTML=`<p class="pl-ask">${UI(G.g.ask)}</p><div class="bigtext">${html}</div><div class="chips ${col?"col":""}">${cs.map((c,i)=>`<button class="chip" data-i="${i}">${UI(c)}</button>`).join("")}</div><p class="kind" id="kind" aria-live="polite"></p>`;
   const bs=[...plBody().querySelectorAll(".chip")];
-  bs.forEach(b=>b.onclick=()=>{ if(G.busy) return; const ok=cs[+b.dataset.i]===right; if(!ok) b.classList.add("bad"); const t=bs[cs.indexOf(right)]; t.classList.add("good"); t.insertAdjacentHTML("beforeend",RED_O); after(); answer(ok, ok?1000:2000); });
+  bs.forEach(b=>b.onclick=()=>{ if(G.busy) return; const ok=cs[+b.dataset.i]===right; if(!ok) b.classList.add("bad"); const t=bs[cs.indexOf(right)]; t.classList.add("good"); t.insertAdjacentHTML("beforeend",RED_O); after(ok); answer(ok, ok?1000:2000); });
 }
-function rTsunagi(){ const x=fromBank(TSUNAGI); chipRound(x.c,x.c[0],`${UI(x.a)}<span class="slot" id="slot">？</span>${UI(x.b)}`,()=>{ $("slot").innerHTML=UI(x.c[0]); $("kind").innerHTML=UI(`「${x.c[0]}」の はたらき：${x.k}`); }); }
-function rShiji(){ const x=fromBank(SHIJI); chipRound(x.c,x.c[0],UI(x.t).replace(/\[\[([\s\S]*?)\]\]/,'<span class="refw">$1</span>'),()=>{ $("kind").innerHTML=UI("入れかえて 読むと、いみが 通るか たしかめよう。"); },true); }
+function rTsunagi(){ const x=fromBank(TSUNAGI); chipRound(x.c,x.c[0],`${UI(x.a)}<span class="slot" id="slot">？</span>${UI(x.b)}`,ok=>{ if(!ok) missAdd(`${x.a}【？】${x.b}`,x.c,"つなぎことば"); $("slot").innerHTML=UI(x.c[0]); $("kind").innerHTML=UI(`「${x.c[0]}」の はたらき：${x.k}`); }); }
+function rShiji(){ const x=fromBank(SHIJI); chipRound(x.c,x.c[0],UI(x.t).replace(/\[\[([\s\S]*?)\]\]/,'<span class="refw">$1</span>'),ok=>{ if(!ok) missAdd(x.t.replace(/\[\[([\s\S]*?)\]\]/,'<span class="refw">$1</span>'),x.c,"さしている もの"); $("kind").innerHTML=UI("入れかえて 読むと、いみが 通るか たしかめよう。"); },true); }
 function rSagashi(){
   if(!G.hunt||!G.hunt.q.length){
     for(let k=0;k<80;k++){ const t=pick(TEXTS[S.level],1)[0], p=plainText(t.html).replace(/\s+/g,S.level==="low"?" ":""); if(p.length<(S.level==="low"?80:180+G.d*30)&&k<60) continue;
@@ -3325,7 +3408,7 @@ function checkStep(t, onDone, first){
     plBody().innerHTML=`<p class="pl-note">${UI(`${i} / ${qs.length}　${tf?"本文と 同じ 内容？":"本文に 書いてあった ことは？"}`)}</p><div class="bigtext">${deco(tf?q.s:plainText(q.mc.q),t)}</div><div class="${tf?"tf":"chips col"}">${cs.map((c,k)=>`<button class="chip" data-k="${k}">${tf?c:deco(plainText(q.mc.c[c]),t)}</button>`).join("")}</div><div id="why"></div>`;
     const bs=[...plBody().querySelectorAll(".chip")];
     bs.forEach((b,k)=>b.onclick=()=>{ const r=good(k); lockButtons(b.parentNode); const a=bs[cs.findIndex((c,j)=>good(j))]; a.classList.add("good"); a.insertAdjacentHTML("beforeend",RED_O); if(r){ ok++; sfx("correct"); later(next,650); }
-      else { sfx("wrong"); b.classList.add("bad"); $("why").innerHTML=`${tf?`<div class="why">${UI("本文は こうでした：")}<br>${deco(q.orig,t)}</div>`:""}<button class="big-btn" style="max-width:320px; margin:16px auto 0">${UI("つぎへ")}</button>`; $("why").querySelector("button").onclick=next; } });
+      else { sfx("wrong"); b.classList.add("bad"); if(!tf) missAdd(deco(plainText(q.mc.q),t),q.mc.c.map(c=>deco(plainText(c),t)),plainText(t.title)); $("why").innerHTML=`${tf?`<div class="why">${UI("本文は こうでした：")}<br>${deco(q.orig,t)}</div>`:""}<button class="big-btn" style="max-width:320px; margin:16px auto 0">${UI("つぎへ")}</button>`; $("why").querySelector("button").onclick=next; } });
   }; next();
 }
 function paceStep(t, cpm, onDone){
@@ -3338,7 +3421,7 @@ function paceStep(t, cpm, onDone){
     later(()=>{ if(!fin&&tk===playToken) run.play(); },700);
   };
 }
-const quizList = (qs,t)=>qs.map(x=>({q:t?deco(plainText(x.q),t):x.q, c:t?x.c.map(c=>deco(plainText(c),t)):x.c, a:0}));
+const quizList = (qs,t)=>qs.map(x=>({q:t?deco(plainText(x.q),t):x.q, c:t?x.c.map(c=>deco(plainText(c),t)):x.c, a:0, k:t?plainText(t.title):""}));
 
 /* ---------- 実力テスト：2本読んで確認問題。8割以上のときだけ速さを記録 ---------- */
 const measuresOf = lv => S.measure.filter(m=>m.lv===(lv||S.level));
@@ -3394,7 +3477,7 @@ function startReview(){ openPlay(); plTop().innerHTML=quitBtn; reviewStep(null,(
 function startDojo(id, k){
   const w=DOJO.find(x=>x.id===id), p=w.parts[k]; openPlay(); stepBar(["読む","答える"],0);
   readStep({title:`${w.title}<small>　${p.name}</small>`, html:autoRuby(p.html), src:w.src},`${w.title} ${p.name}`,x=>{ stepBar(["読む","答える"],1); plBody().innerHTML=`<div id="rv"></div>`; const tk=playToken;
-    runQuiz($("rv"),p.quiz.map(q=>({q:q.q,c:q.c,a:0})),c=>{ if(tk!==playToken) return; const key=id+"."+k, cpm=Math.round(x.chars/x.sec*60), pass=c>=2; if(pass) S.dojo[key]=Math.max(S.dojo[key]||0,c); save(); finishSession("dojo"); addXp(30+c*15); sfx("finish"); if(c===3) confetti(50);
+    runQuiz($("rv"),p.quiz.map(q=>({q:q.q,c:q.c,a:0,k:w.title})),c=>{ if(tk!==playToken) return; const key=id+"."+k, cpm=Math.round(x.chars/x.sec*60), pass=c>=2; if(pass) S.dojo[key]=Math.max(S.dojo[key]||0,c); save(); finishSession("dojo"); addXp(30+c*15); sfx("finish"); if(c===3) confetti(50);
       plTop().innerHTML=quitBtn; const nx=w.parts[k+1];
       plBody().innerHTML=`<div class="res">${c===3?hanamaru():""}<div class="num">${c}/3</div><p class="say">${UI(`${x.chars}字を ${Math.floor(x.sec/60)}分${Math.round(x.sec%60)}秒で 読みました。`)}${pass?UI(`（${cpm}字/分）`):"<br>"+UI("2問 以上で クリア。もう一度 読むと、きっと 見えてきます。")}</p><div class="btns">${pass&&nx?`<button class="big-btn" onclick="startDojo('${id}',${k+1})">${UI("つづきを 読む")}</button>`:!pass?`<button class="big-btn" onclick="startDojo('${id}',${k})">${UI("もう一度 読む")}</button>`:""}<button class="big-btn ghost" onclick="showScreen('screen-home')">ホームへ</button></div></div>`; }); });
 }
@@ -3421,7 +3504,7 @@ window.sfx=sfx;
 /* ---------------- きろく画面 ---------------- */
 function renderProgress(){
   const ms=measuresOf(), f=ms[0], l=ms[ms.length-1];
-  $("rec-top").innerHTML=`<div>${UI("さいしょの 自分")}<b>${f?f.cpm:"–"}</b>${UI("字/分")}</div><div>${UI("いまの 自分")}<b>${l?l.cpm:"–"}</b>${UI("字/分")}</div><div>${UI("読んだ 原稿用紙")}<b>${Math.floor(S.chars/400)}</b>${UI("まい（400字）")}</div><div>${UI("れんぞく")}<b>${S.streak}</b>日</div>`;
+  $("rec-top").innerHTML=`<div>${UI("さいしょの 自分")}<b>${f?f.cpm:"–"}</b>${UI("字/分")}</div><div>${UI("いまの 自分")}<b>${l?l.cpm:"–"}</b>${UI("字/分")}</div><div>${UI("読んだ 原稿用紙")}<b>${Math.floor(S.chars/400)}</b>${UI("まい（400字）")}</div><div>${UI("れんぞく")}<b>${S.streak}</b>日</div><div>${WT("身についた ことば・カード")}<b>${wdAll().concat(K_ALL).filter(x=>kStage(x.id)===3).length}</b>こ</div><div>${WT("直した まちがい")}<b>${S.fixed}</b>${WT("問")}</div>`;
   markTab(); renderCal(); { const v=levelInfo(), t=titleFor(v.lv); $("rec-lv").innerHTML=`<span>${t[2]}</span>${UI(t[1])}　Lv.${v.lv}<div class="xp-bar"><div class="xp-fill" style="width:${Math.min(100,v.rest/v.need*100)}%"></div></div>`; }
   $("rec-old").textContent=S.history.length?"まえの「速読チェック」の きろくは、はかり方が ちがうので この グラフには 入れていません。":"";
   drawChart();
@@ -3700,8 +3783,8 @@ const tile=(ic,name,sub,go)=>`<button class="tile" onclick="${go}">${PV[ic]||""}
 const todayGame=()=>GAMES[dayGap("2026-01-01",isoToday())%GAMES.length];
 function planSteps(){ // どのしかけ・ゲームをやっても、その段は「できた」になる
   const g=todayGame(), i=caseToday()?caseNo()-1:caseNo(), c=CASES[i];
-  const p=[{k:"warm",name:"じゅんび",min:wuMin(),go:"startWarm()"},{k:"drill",name:"なぞ",min:"3分",go:"openNazo()"},{k:"game",name:"ゲーム",min:"1分",go:`startGame('${g.id}')`},c?{k:"read",name:"じけん",min:"3分",go:`startCase(${i})`}:{k:"read",name:"読む",min:"3分",go:"startOne()"}];
-  if(srsDue().length||S.plan.done.includes("review")) p.push({k:"review",name:"ふくしゅう",min:"1分",go:"startReview()"});
+  const p=[{k:"warm",name:"じゅんび",min:wuMin(),go:"startWarm()"},{k:"drill",name:"なぞ",min:"3分",go:"openNazo()"},...(wdToday()||S.plan.done.includes("word")?[{k:"word",name:"ことば",min:"1分",go:"startWord()"}]:[]),{k:"game",name:"ゲーム",min:"1分",go:`startGame('${g.id}')`},c?{k:"read",name:"じけん",min:"3分",go:`startCase(${i})`}:{k:"read",name:"読む",min:"3分",go:"startOne()"}];
+  if(tzCount()||S.plan.done.includes("review")) p.push({k:"review",name:"テスト",min:"1分",go:"startTz('due')"});
   return p;
 }
 const nextStep=mid=>{ ensureDaily(); const ps=planSteps(); return !mid&&!wuHot()?ps[0]:ps.find(p=>p.k!=="warm"&&!S.plan.done.includes(p.k)); }; // じゅんび運動は 開くたびに 毎回 最初。mid=練習の とちゅう（じゅんびへは もどさない）
@@ -3710,7 +3793,8 @@ function heroOf(p){
   if(p.k==="warm") return {kick:"じゅんび運動　"+wuMin(),t:UI("目と ことばの じゅんび"),s:!nextStep(true)?"きょうの ぶんは はなまる！ もう1回 やるなら、ここから。":S.plan.done.includes("drill")?"かるく ならしてから、つづきを しよう。":`このあとの なぞ：${nazoQ(textOf(todayNazo()))}`,b:"はじめる",go:p.go,link:`<button class="link" onclick="skipWarm()">${UI(`とばして ${(nextStep(true)||{name:"なぞ"}).name}へ`)}</button>`,a:wuArt()};
   if(p.k==="drill"){ const t=textOf(todayNazo()); return {kick:"きょうの なぞ",t:nazoQ(t),s:"答えを よそうして、赤い点を 追って 読もう。",b:"読んで とく",go:p.go,link:`<button class="link" onclick="otherNazo()">${UI("ほかの なぞに する")}</button>`,a:pageArt()}; }
   if(p.k==="game"){ const g=todayGame(); return {kick:"1分ゲーム",t:UI(g.name),s:g.ask,b:"はじめる",go:p.go,a:PV[g.id]}; }
-  if(p.k==="review") return {kick:"ふくしゅう",t:UI("おぼえてるかな？"),s:"前に 読んだ 文章から、少しだけ 聞きます。",b:"はじめる",go:p.go,a:pageArt()};
+  if(p.k==="word"){ const t=wdToday(); return {kick:"きょうの ことば",t:WK("「＠」の なかま",t),s:S.plan.ww?`文章に 出てきた「${S.plan.ww}」を 分けて 考えよう。`:"漢字を 分けて、なかまの ことばを まとめて おぼえよう。",wt:1,b:"はじめる",go:p.go,a:`<div class="hw">${wdArt(t)}</div>`}; }
+  if(p.k==="review") return {kick:"小テスト",t:WT(`${tzSize()}問、おぼえてるかな？`),s:`${tzLine()}から 出ます。`,wt:1,b:"はじめる",go:p.go,a:tzArt()};
   const c=CASES[caseNo()]; if(!c) return {kick:"さいごに",t:UI("1本 読もう"),s:"自分の 速さで 読んで、思い出そう。",b:"はじめる",go:p.go,a:pageArt()};
   return {kick:`じけんファイル ${caseNo()+1}`,t:CU(c.t),s:c.in,cu:1,b:"しらべる",go:p.go,a:slotsHtml(caseNo())};
 }
@@ -3720,7 +3804,7 @@ function weekHtml(){
 }
 function renderToday(){
   const ps=planSteps(), done=S.plan.done, next=nextStep(), h=heroOf(next), L=stepState(), ms=measuresOf(), f=ms[0], l=ms[ms.length-1], len=plainText(h.t).length;
-  $("tab-today").innerHTML=`<div class="hero2"><div class="hero-t"><p class="kick">${UI(h.kick)}</p><h1 class="${len>24?"s":len>14?"m":""}">${h.t}</h1><p class="sub">${h.cu?CU(h.s):UI(h.s)}</p><button class="big-btn go ${h.ghost?"ghost":""}" onclick="${h.go}">${UI(h.b)}</button>${h.link||""}${next&&next.k!=="warm"?`<button class="link" onclick="startWarm()">${UI("じゅんび運動を もう一度")}</button>`:""}</div><div class="hero-a">${h.a}</div></div>
+  $("tab-today").innerHTML=`<div class="hero2"><div class="hero-t"><p class="kick">${h.wt?WT(h.kick):UI(h.kick)}</p><h1 class="${len>24?"s":len>14?"m":""}">${h.t}</h1><p class="sub">${h.cu?CU(h.s):h.wt?WT(h.s):UI(h.s)}</p><button class="big-btn go ${h.ghost?"ghost":""}" onclick="${h.go}">${UI(h.b)}</button>${h.link||""}${!nextStep(true)&&plRead().list.length>1?`<button class="link" onclick="whoScreen()">${WT("つぎの 人に かわる")}</button>`:""}${next&&next.k!=="warm"?`<button class="link" onclick="startWarm()">${UI("じゅんび運動を もう一度")}</button>`:""}</div><div class="hero-a">${h.a}</div></div>
   <ol class="path" aria-label="きょうの ながれ">${ps.map((p,i)=>{ const ok=done.includes(p.k)&&!(next&&next.k===p.k); return `<li class="${ok?"ok":next&&p.k===next.k?"now":""}"><i>${ok?`<svg viewBox="0 0 24 24" aria-label="できた"><path d="m5 13 5 5 9-11" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`:i+1}</i><b>${UI(p.name)}</b><small>${ok?"できた":p.min}</small></li>`; }).join("")}<li class="goal ${nextStep(true)?"":"ok"}"><i>${hanamaru()}</i><b>はなまる</b></li></ol>${moStrip()}
   <div class="grow"><div><h3>${UI("読む 速さ")}</h3>${l?`<p class="n">${l.cpm}<small>${UI("字/分")}</small></p><p class="d">${ms.length>1?UI(`さいしょは ${f.cpm}字/分`):UI("ここが スタート")}</p>`:`<p class="d">${UI("まだ はかっていません")}</p>`}${testDue()?`<button class="mini" onclick="startTest()">${UI(l?"もう一度 はかる":"はかってみる")}（5分）</button>`:""}</div>
   <div><h3>${UI("ひと目で 見る はば")}</h3><p class="n">${L.n+1}<small>/ ${STAGES.length} だん</small></p><div class="ticks">${STAGES.map((s,i)=>`<i class="${i<L.n?"ok":i===L.n?"now":""}"></i>`).join("")}</div><p class="d">${UI(STAGES[L.n].s)}</p></div>
@@ -4213,6 +4297,46 @@ const KNOW=[
  ["□が 出る（予算を こえる）","足","",{kq:1}],
  ["□を ひっぱる（じゃまを する）","足","",{kq:1}],
  ["□が 棒に なる（歩きつかれる）","足","",{kq:1}]]]]},
+{id:"koji",sub:"国語",name:"故事成語",sets:[["どんな 意味？",[
+ ["矛盾","つじつまが 合わない","",{kw:1}],
+ ["蛇足","よけいな つけ足し","",{kw:1}],
+ ["推敲","文章を 何度も 直して よく する","",{kw:1}],
+ ["杞憂","しなくて よい 心配","",{kw:1}],
+ ["漁夫の利","ふたりが 争う あいだに、ほかの 人が 得を する","",{kw:1}],
+ ["五十歩百歩","少しの ちがいだけで、ほとんど 同じ","",{kw:1}],
+ ["背水の陣","あとが ない つもりで、全力を つくす","",{kw:1}],
+ ["四面楚歌","まわりが 敵ばかりで、助けが ない","",{kw:1}],
+ ["他山の石","人の よくない 行いも、自分を みがく 役に 立つ","",{kw:1}],
+ ["呉越同舟","仲の 悪い 者が、同じ 場所に いる","",{kw:1}],
+ ["塞翁が馬","人生の 幸せや 不幸は 予想 できない","「人間万事 塞翁が馬」とも いう",{kw:1}],
+ ["画竜点睛","さいごの 大切な 仕上げ","「画竜点睛を 欠く」は 仕上げが 足りない こと",{kw:1}],
+ ["登竜門","成功する ために 通る、むずかしい 関門","",{kw:1}],
+ ["圧巻","全体の 中で いちばん すぐれた 部分","",{kw:1}]]]]},
+{id:"kumitate",sub:"国語",name:"熟語の 組み立て",sets:[["組み立ては どれ？",[
+ ["永久","似た 意味の 字を 重ねる","永い ＋ 久しい",{j:1}],
+ ["強弱","反対の 意味の 字を ならべる","強い ⇔ 弱い",{j:1}],
+ ["海水","上の 字が 下の 字を くわしく する","海の 水",{j:1}],
+ ["登山","下の 字から 上へ 読む","山に 登る",{j:1}],
+ ["不便","上の 字が 下の 字を 打ち消す","便利では ない",{j:1}],
+ ["地震","上が「何が」、下が「どうする」","地が 震える",{j:1}],
+ ["豊富","似た 意味の 字を 重ねる","豊か ＋ 富む",{j:1}],
+ ["寒暖","反対の 意味の 字を ならべる","寒い ⇔ 暖かい",{j:1}],
+ ["親友","上の 字が 下の 字を くわしく する","親しい 友",{j:1}],
+ ["読書","下の 字から 上へ 読む","書を 読む",{j:1}],
+ ["無限","上の 字が 下の 字を 打ち消す","限りが ない",{j:1}],
+ ["日没","上が「何が」、下が「どうする」","日が 没する",{j:1}],
+ ["救助","似た 意味の 字を 重ねる","救う ＋ 助ける",{j:1}],
+ ["売買","反対の 意味の 字を ならべる","売る ⇔ 買う",{j:1}],
+ ["国旗","上の 字が 下の 字を くわしく する","国の 旗",{j:1}],
+ ["着席","下の 字から 上へ 読む","席に 着く",{j:1}],
+ ["未定","上の 字が 下の 字を 打ち消す","まだ 定まらない",{j:1}],
+ ["国立","上が「何が」、下が「どうする」","国が 立てる",{j:1}],
+ ["温暖","似た 意味の 字を 重ねる","温かい ＋ 暖かい",{j:1}],
+ ["増減","反対の 意味の 字を ならべる","増える ⇔ 減る",{j:1}],
+ ["高山","上の 字が 下の 字を くわしく する","高い 山",{j:1}],
+ ["消火","下の 字から 上へ 読む","火を 消す",{j:1}],
+ ["非常","上の 字が 下の 字を 打ち消す","常では ない",{j:1}],
+ ["人造","上が「何が」、下が「どうする」","人が 造る",{j:1}]]]]},
 {id:"sakuhin",sub:"国語",name:"作品と 作者",sets:[["作者は だれ？",[
  ["走れメロス","太宰治","「人間失格」",{bk:1}],
  ["坊っちゃん","夏目漱石","「吾輩は猫である」",{bk:1}],
@@ -4299,7 +4423,7 @@ const KNOW=[
 ];
 /* 受験ちしき専用の読み。語:よみ。［ ］は「次に この字が来るとき」。推測はしない（足りない字は know-test.js が見つける） */
 const KNOW_YOMI=`
-石狩川:いしかりがわ 石狩平野:いしかりへいや 十勝川:とかちがわ 十勝平野:とかちへいや 岩木川:いわきがわ 津軽平野:つがるへいや 北上川:きたかみがわ 仙台平野:せんだいへいや 雄物川:おものがわ 秋田平野:あきたへいや 最上川:もがみがわ 庄内平野:しょうないへいや 利根川:とねがわ 関東平野:かんとうへいや 信濃川:しなのがわ 越後平野:えちごへいや 神通川:じんづうがわ 富山平野:とやまへいや 木曽川:きそがわ 濃尾平野:のうびへいや 淀川:よどがわ 大阪平野:おおさかへいや 吉野川:よしのがわ 徳島平野:とくしまへいや 太田川:おおたがわ 広島平野:ひろしまへいや 筑後川:ちくごがわ 筑紫平野:つくしへいや 球磨川:くまがわ 八代平野:やつしろへいや 大淀川:おおよどがわ 宮崎平野:みやざきへいや 千曲川:ちくまがわ
+故事成語:こじせいご 矛盾:むじゅん 蛇足:だそく 推敲:すいこう 文章:ぶんしょう 直して:なおして 杞憂:きゆう 心配:しんぱい 漁夫の利:ぎょふのり 争う:あらそう 五十歩百歩:ごじっぽひゃっぽ 背水の陣:はいすいのじん 全力:ぜんりょく 四面楚歌:しめんそか 敵ばかり:てきばかり 他山の石:たざんのいし 行いも:おこないも 呉越同舟:ごえつどうしゅう 仲の:なかの 場所:ばしょ 塞翁が馬:さいおうがうま 人生:じんせい 幸せ:しあわせ 不幸:ふこう 予想:よそう 人間万事:にんげんばんじ 画竜点睛:がりょうてんせい 仕上げ:しあげ 欠く:かく 登竜門:とうりゅうもん 成功:せいこう 関門:かんもん 圧巻:あっかん 全体:ぜんたい 熟語:じゅくご 組み立て:くみたて 永久:えいきゅう 字を:じを 字が:じが 字から:じから 重ねる:かさねる 永い:ながい 久しい:ひさしい 強弱:きょうじゃく 登山:とざん 読む:よむ 登る:のぼる 不便:ふべん 打ち消す:うちけす 便利:べんり 地震:じしん 地が:ちが 震える:ふるえる 豊富:ほうふ 豊か:ゆたか 富む:とむ 寒暖:かんだん 暖かい:あたたかい 親友:しんゆう 親しい:したしい 友:とも 読書:どくしょ 書を:しょを 無限:むげん 限り:かぎり 日没:にちぼつ 没する:ぼっする 救助:きゅうじょ 救う:すくう 売買:ばいばい 売る:うる 買う:かう 国旗:こっき 着席:ちゃくせき 席に:せきに 着く:つく 未定:みてい 定まらない:さだまらない 国立:こくりつ 国が:くにが 温暖:おんだん 温かい:あたたかい 増減:ぞうげん 増える:ふえる 減る:へる 高山:こうざん 消火:しょうか 消す:けす 非常:ひじょう 常では:つねでは 人造:じんぞう 造る:つくる 旗:はた 者が:ものが つけ足し:つけたし 足りない:たりない 海水:かいすい 石狩川:いしかりがわ 石狩平野:いしかりへいや 十勝川:とかちがわ 十勝平野:とかちへいや 岩木川:いわきがわ 津軽平野:つがるへいや 北上川:きたかみがわ 仙台平野:せんだいへいや 雄物川:おものがわ 秋田平野:あきたへいや 最上川:もがみがわ 庄内平野:しょうないへいや 利根川:とねがわ 関東平野:かんとうへいや 信濃川:しなのがわ 越後平野:えちごへいや 神通川:じんづうがわ 富山平野:とやまへいや 木曽川:きそがわ 濃尾平野:のうびへいや 淀川:よどがわ 大阪平野:おおさかへいや 吉野川:よしのがわ 徳島平野:とくしまへいや 太田川:おおたがわ 広島平野:ひろしまへいや 筑後川:ちくごがわ 筑紫平野:つくしへいや 球磨川:くまがわ 八代平野:やつしろへいや 大淀川:おおよどがわ 宮崎平野:みやざきへいや 千曲川:ちくまがわ
 奥羽山脈:おううさんみゃく 日高山脈:ひだかさんみゃく 北上高地:きたかみこうち 出羽山地:でわさんち 白神山地:しらかみさんち 越後山脈:えちごさんみゃく 飛騨山脈:ひださんみゃく 木曽山脈:きそさんみゃく 赤石山脈:あかいしさんみゃく 関東山地:かんとうさんち 紀伊山地:きいさんち 中国山地:ちゅうごくさんち 四国山地:しこくさんち 九州山地:きゅうしゅうさんち 石鎚山:いしづちさん 浅間山:あさまやま 槍ヶ岳:やりがたけ 北岳:きただけ 富士山:ふじさん 山脈:さんみゃく 山地:さんち 平野:へいや 甲府盆地:こうふぼんち 扇状地:せんじょうち 三角州:さんかくす 輪中:わじゅう 流域面積:りゅういきめんせき 流域:りゅういき 下流:かりゅう 川口:かわぐち 河口:かこう
 札幌市:さっぽろし 盛岡市:もりおかし 仙台市:せんだいし 水戸市:みとし 宇都宮市:うつのみやし 前橋市:まえばしし 高崎市:たかさきし 横浜市:よこはまし 金沢市:かなざわし 甲府市:こうふし 名古屋市:なごやし 津市:つし 大津市:おおつし 神戸市:こうべし 松江市:まつえし 高松市:たかまつし 松山市:まつやまし 那覇市:なはし 明石市:あかしし 大阪市:おおさかし さいたま市:さいたまし 県庁所在地:けんちょうしょざいち 県庁:けんちょう 道庁:どうちょう
 北海道:ほっかいどう 青森県:あおもりけん 岩手県:いわてけん 宮城県:みやぎけん 秋田県:あきたけん 山形県:やまがたけん 福島県:ふくしまけん 茨城県:いばらきけん 栃木県:とちぎけん 群馬県:ぐんまけん 埼玉県:さいたまけん 千葉県:ちばけん 東京都:とうきょうと 東京:とうきょう 神奈川県:かながわけん 新潟県:にいがたけん 富山県:とやまけん 石川県:いしかわけん 山梨県:やまなしけん 長野県:ながのけん 岐阜県:ぎふけん 静岡県:しずおかけん 愛知県:あいちけん 三重県:みえけん 滋賀県:しがけん 大阪府:おおさかふ 兵庫県:ひょうごけん 奈良県:ならけん 和歌山県:わかやまけん 鳥取県:とっとりけん 島根県:しまねけん 広島県:ひろしまけん 香川県:かがわけん 愛媛県:えひめけん 高知県:こうちけん 福岡県:ふくおかけん 熊本県:くまもとけん 宮崎県:みやざきけん 鹿児島県:かごしまけん 沖縄県:おきなわけん 沖縄:おきなわ 広島:ひろしま 長崎:ながさき 奈良:なら 都道府県:とどうふけん
@@ -4422,7 +4546,7 @@ function KV(c,show){
   if(v.g){ const n=v.g, s=170/n; return kSvg(220,215,`<rect class="s" x="38" y="8" width="170" height="170"/><path class="gr" d="${Array.from({length:n-1},(_,i)=>`M${38+s*(i+1)} 8V178M38 ${8+s*(i+1)}H208`).join("")}"/><text class="tx" x="123" y="204">${n}</text><text class="tx" x="18" y="100">${n}</text>`,"fg"); }
   if(v.u) return kSvg(220,208,K_SHAPE[v.u],"fg");
   if(v.kq){ const [h,t]=c.q.split("（")[0].split("□"); return `<span class="kt kqt">${KU(h)}<b class="${show?"on":""}">${show?KU(c.a):"？"}</b>${KU(t)}</span>`; }
-  if(v.kw){ const w=c.q.split(" "), n=w.length>3?3:w.length, L=[]; w.forEach((x,i)=>{ const j=Math.min(n-1,Math.floor(i*n/w.length)); L[j]=(L[j]||"")+x; }); return `<span class="kwv" style="font-size:${Math.min(17,Math.floor(84/Math.max(...L.map((x,i)=>x.length*1.08+i*1.6+.6))),Math.floor(88/(L.length*1.9)))}cqmin">${L.map(x=>`<b>${KU(x)}</b>`).join("")}</span>`; }
+  if(v.kw){ const w=c.q.split(" "), n=w.length>3?3:w.length, L=[]; w.forEach((x,i)=>{ const j=Math.min(n-1,Math.floor(i*n/w.length)); L[j]=(L[j]||"")+x; }); return `<span class="kwv" style="font-size:${Math.min(w.length===1?30:17,Math.floor(84/Math.max(...L.map((x,i)=>x.length*1.08+i*1.6+.6))),Math.floor(88/(L.length*1.9)))}cqmin">${L.map(x=>`<b>${KU(x)}</b>`).join("")}</span>`; }
   return big(v.n||c.q)+(v.nc?`<span class="kcap">${KU(v.nc)}</span>`:"");
 }
 const KE=n=>`<ruby>${n}<rt>${{飛鳥:"あすか",奈良:"なら",平安:"へいあん",鎌倉:"かまくら",室町:"むろまち",安土桃山:"あづちももやま",江戸:"えど",明治:"めいじ",大正:"たいしょう",昭和:"しょうわ"}[n]}</rt></ruby>`;
@@ -4443,21 +4567,21 @@ function kPickSet(d){ // ふくしゅう → 新しいカード → おぼえ方
   if(set.length<K_N) set.push(...src.filter(c=>!set.includes(c)&&S.know[c.id]).sort((a,b)=>S.know[a.id][0]-S.know[b.id][0]||(S.know[a.id][1]<S.know[b.id][1]?-1:1)).slice(0,K_N-set.length));
   return set;
 }
-function kScore(c,ok){ const s=S.know[c.id]; if(!ok) S.know[c.id]=[0,addDays(isoToday(),1)]; else if(!s||s[0]===0||s[1]<=isoToday()){ const b=Math.min((s?s[0]:0)+1,K_DAYS.length); S.know[c.id]=[b,addDays(isoToday(),K_DAYS[b-1])]; } save(); }
+function kScore(c,ok){ const s=S.know[c.id]; const n=(s&&s[2])||0; if(!ok) S.know[c.id]=[0,addDays(isoToday(),1),n+1]; else if(!s||s[0]===0||s[1]<=isoToday()){ const b=Math.min((s?s[0]:0)+1,K_DAYS.length); S.know[c.id]=[b,addDays(isoToday(),K_DAYS[b-1]),n]; } /* [段, つぎの日, まちがえた回数] */ save(); }
 const kMs=()=>S.knowMs[S.level]||(S.knowMs[S.level]={low:3000,mid:2400,adult:1800}[S.level]);
 const kSetMs=v=>{ S.knowMs[S.level]=Math.max(800,Math.min(6000,Math.round(v/200)*200)); save(); };
 const kSec=()=>`${(kMs()/1000).toFixed(1)}秒`;
 const kDur=c=>kMs()*Math.min(2,Math.max(1,(c.q.length+c.a.length)/13)); // 字の多いカードは 長く見せる
 
 /* ---------- コーナーの入り口 ---------- */
-let kSub="社会", kDemoT=null;
+let kSub="ことば", kDemoT=null;
 window.setKsub=k=>{ kSub=k; sfx("tap"); renderKnow(); };
 function renderKnow(){
-  const now=kNow(), due=kDue(K_ALL).length, got=kGotN(K_ALL), set=kPickSet();
-  $("tab-know").innerHTML=`<div class="hero2 kn-hero"><div class="hero-t"><p class="kick">受験ちしき　短期マスター</p><h1 class="m">パッと 見て、<br>パッと おぼえる</h1><p class="sub">${due?`ふくしゅう ${Math.min(due,now&&kFresh(now).length>=3?5:K_N)}まいと、`:""}${now?`「${KU(now.name)}」の ${due?"つづき":K_N+"まい"}。`:"おぼえた カードの ふくしゅう。"}<br>約1分。さいごに もんだいが 出ます。</p><button class="big-btn go" onclick="startKnow()">はじめる</button></div><div class="hero-a"><div class="kdemo" id="kdemo"></div></div></div>
-  <div class="kn-sum"><b>${got}</b><small>/ ${K_ALL.length}まい おぼえた</small><div class="meter"><i style="width:${got/K_ALL.length*100}%"></i></div></div>
-  <div class="seg2" role="tablist">${K_SUBS.map(s=>`<button role="tab" aria-selected="${s===kSub}" onclick="setKsub('${s}')">${KSUBR[s]}</button>`).join("")}</div>
-  <div class="tiles kn-tiles">${KNOW.filter(d=>d.sub===kSub).map(d=>{ const n=kGotN(d.cards), c=d.cards[0]; return `<button class="tile" onclick="openDeck('${d.id}')"><span class="kv ${kDark(c)?"dk":""}">${KV(d.id==="tsuki"?d.cards[2]:c,true)}</span><b>${kTxt(d.name)}</b><small>${n===d.cards.length?"ぜんぶ おぼえた":`${n} / ${d.cards.length}まい`}</small><span class="meter"><i style="width:${n/d.cards.length*100}%"></i></span></button>`; }).join("")}</div><button class="kcr-b" onclick="openCred()">写真・地図の 出典</button>`;
+  if(kSeg==="test"){ clearInterval(kDemoT); $("tab-know").innerHTML=kzHtml()+tzPage(); return; }
+  const now=kNow(), due=kDue(K_ALL).length, got=kGotN(K_ALL), set=kPickSet(), wa=wdAll(), wg=wa.filter(w=>kStage(w.id)>1).length;
+  $("tab-know").innerHTML=`${kzHtml()}<div class="kh2">${wdHero()}<section class="kh"><p class="kick">${WT("受験ちしき　短期マスター")}</p><h2>${WT("パッと 見て、")}<br>パッと おぼえる</h2><div class="kh-a"><div class="kdemo" id="kdemo"></div></div><p>${due?`ふくしゅう ${Math.min(due,now&&kFresh(now).length>=3?5:K_N)}まいと、`:""}${now?`「${KU(now.name)}」の ${due?"つづき":K_N+"まい"}。`:"おぼえた カードの ふくしゅう。"}${WT("約1分。")}</p><button class="big-btn" onclick="startKnow()">はじめる</button></section></div>
+  <div class="seg2" role="tablist">${["ことば",...K_SUBS].map(s=>`<button role="tab" aria-selected="${s===kSub}" onclick="setKsub('${s}')">${KSUBR[s]||s}</button>`).join("")}</div>
+  ${kSub==="ことば"?`<div class="kn-sum"><b>${wg}</b><small>/ ${wa.length}こ おぼえた</small><div class="meter"><i style="width:${wg/wa.length*100}%"></i></div></div>${wdTiles()}`:`<div class="kn-sum"><b>${got}</b><small>/ ${K_ALL.length}まい おぼえた</small><div class="meter"><i style="width:${got/K_ALL.length*100}%"></i></div></div><div class="tiles kn-tiles">${KNOW.filter(d=>d.sub===kSub).map(d=>{ const n=kGotN(d.cards), c=d.cards[0]; return `<button class="tile" onclick="openDeck('${d.id}')"><span class="kv ${kDark(c)?"dk":""}">${KV(d.id==="tsuki"?d.cards[2]:c,true)}</span><b>${kTxt(d.name)}</b><small>${n===d.cards.length?"ぜんぶ おぼえた":`${n} / ${d.cards.length}まい`}</small><span class="meter"><i style="width:${n/d.cards.length*100}%"></i></span></button>`; }).join("")}</div><button class="kcr-b" onclick="openCred()">${WT("写真・地図の 出典")}</button>`}`;
   kDemo(set.slice(0,4));
 }
 const KSUBR={社会:"<ruby>社会<rt>しゃかい</rt></ruby>",理科:"<ruby>理科<rt>りか</rt></ruby>",国語:"<ruby>国語<rt>こくご</rt></ruby>",算数:"<ruby>算数<rt>さんすう</rt></ruby>"};
@@ -4471,7 +4595,7 @@ function openDeck(id){
   const d=kDeck(id), n=kGotN(d.cards); sfx("tap"); openPlay("#fff"); plTop().innerHTML=`<button class="pl-quit" onclick="showScreen('screen-home')">もどる</button>`;
   plBody().innerHTML=`<div class="kd"><div class="kd-h"><h2>${kTxt(d.name)}</h2><p>${n} / ${d.cards.length}まい おぼえた</p><div class="meter"><i style="width:${n/d.cards.length*100}%"></i></div></div>
    <div class="speed-panel"><button class="spd-btn" id="kd-dn">おそく</button><div class="speed-value">1まい<b id="kd-v">${kSec()}</b></div><button class="spd-btn" id="kd-up">はやく</button></div><button class="big-btn" id="kd-go">スタート</button></div>
-   ${d.sets.map(([ask],si)=>`<h3 class="kl-h">${KU(ask)}</h3><div class="kl">${d.cards.filter(c=>c.si===si).map(c=>{ const m=c.q.match(/^(.+?)（(.+)）$/); return `<div class="${kGot(c)?"got":""}"><span class="kv ${kDark(c)?"dk":""}">${KV(c,true)}</span><p>${kTxt(m?m[1]:c.q)}${m?`<small>${kTxt(m[2])}</small>`:""}</p><b>${kTxt(c.a)}</b>${c.note?`<small>${kTxt(c.note)}</small>`:""}</div>`; }).join("")}</div>`).join("")}`;
+   ${d.sets.map(([ask],si)=>`<h3 class="kl-h">${KU(ask)}</h3><div class="kl">${d.cards.filter(c=>c.si===si).map(c=>{ const m=c.q.match(/^(.+?)（(.+)）$/); return `<div class="${kGot(c)?"got":""}"><span class="kv ${kDark(c)?"dk":""}">${KV(c,true)}</span><p>${kTxt(m?m[1]:c.q)}${m?`<small>${kTxt(m[2])}</small>`:""}</p><b>${kTxt(c.a)}</b>${c.note?`<small>${kTxt(c.note)}</small>`:""}${K_WHY[c.q]?`<div class="kl-y">${kWhy(c)}</div>`:""}</div>`; }).join("")}</div>`).join("")}`;
   const sp=v=>{ kSetMs(v); $("kd-v").textContent=kSec(); sfx("tap"); };
   $("kd-dn").onclick=()=>sp(kMs()+200); $("kd-up").onclick=()=>sp(kMs()-200); $("kd-go").onclick=()=>startKnow(id);
 }
@@ -4507,7 +4631,7 @@ function kQuiz(set,id){
     const bs=[...plBody().querySelectorAll(".chip")];
     bs.forEach((b,i)=>b.onclick=()=>{ const ok=cs[i]===c.a; lockButtons(b.parentNode); const g=bs[cs.indexOf(c.a)]; g.classList.add("good"); g.insertAdjacentHTML("beforeend",RED_O); $("kq-c").innerHTML=kCard(c,true);
       if(!first.has(c)){ first.set(c,ok); kScore(c,ok); }
-      if(ok){ sfx("correct"); later(next,1000); } else { sfx("wrong"); b.classList.add("bad"); q.push(c); $("kq-n").innerHTML=`<button class="big-btn">つぎへ</button>`; $("kq-n").firstChild.onclick=next; } });
+      const y=kWhy(c); if(ok) sfx("correct"); else { sfx("wrong"); b.classList.add("bad"); q.push(c); } if(ok&&!y) return later(next,1000); $("kq-n").innerHTML=`${y?`<div class="tz-w">${y}</div>`:""}<button class="big-btn">つぎへ</button>`; $("kq-n").querySelector("button").onclick=next; });
   }; next();
 }
 function kEnd(set,first,id){
@@ -4808,7 +4932,7 @@ const MO_YOMI=Object.fromEntries("すき間 すきま|せき止め湖 せきと�
 const moKana=(n,y)=>{ const P=n.match(/[ぁ-ん]+|[^ぁ-ん]+/g), m=y.match(new RegExp("^"+P.map(p=>/[ぁ-ん]/.test(p)?p:"(.+?)").join("")+"$")); let k=1; return P.map(p=>/[ぁ-ん]/.test(p)?p:`<ruby>${p}<rt>${m[k++]}</rt></ruby>`).join(""); }; // 花こう岩 → 花・岩 だけに 読みを つける
 const MO_NRE=new RegExp("\\{.+?\\}|"+Object.keys(MO_YOMI).sort((a,b)=>b.length-a.length).join("|"),"g");
 const MT=s=>s.replace(MO_NRE,m=>m[0]==="{"?moKana(...m.slice(1,-1).split("/")):moKana(m,MO_YOMI[m])).split(/(<ruby>.*?<\/ruby>)/).map((p,i)=>i%2?p:MU(p)).join(""); // 山の お話の 読み（山や川の名前と 文脈で かわる読みを 先に つける）
-function moText(i){ const x=MO_TEXT[MORI[i].id]; if(!x){ const p=nazoPool(); return textOf(p[(S.mg*7+todayStr().slice(-2)*1)%p.length]); } const t=x.t[S.level]; return {title:MT(t.h),html:t.b.split("｜").map(p=>`<p>${MT(p)}</p>`).join(""),quiz:t.q.map(([q,...c])=>({q:MT(q),c:c.map(MT),a:0}))}; }
+function moText(i){ const x=MO_TEXT[MORI[i].id]; if(!x){ const p=nazoPool(); return textOf(p[(S.mg*7+todayStr().slice(-2)*1)%p.length]); } const t=x.t[S.level]; return {title:MT(t.h),html:t.b.split("｜").map(p=>`<p>${MT(p)}</p>`).join(""),quiz:t.q.map(([q,...c])=>({q:MT(q),c:c.map(MT),a:0,k:plainText(MT(t.h))}))}; }
 const moScore=(k,ok,n,pass)=>{ const w=S.wz[k]=S.wz[k]||{o:0,n:0,g:0}; w.o+=ok; w.n+=n; if(pass) w.g++; };
 function moBest(){ const L=MO_WAZA.map(w=>({k:w.k,...(S.wz[w.k]||{o:0,n:0})})).filter(x=>x.n>=3); return L.length<2?null:L.sort((a,b)=>b.o/b.n-a.o/a.n||b.n-a.n)[0].k; }
 function moWaza(){ const best=moBest(); return `<ul class="mwz">${MO_WAZA.map(w=>{ const x=S.wz[w.k]||{o:0,n:0,g:0}; return `<li class="${best===w.k?"best":""}"><b>${MU(w.n)}</b>${best===w.k?`<em>${MU("得意技")}</em>`:""}<p>${MU(w.d)}</p><div class="meter"><i style="width:${x.n?Math.round(x.o/x.n*100):0}%"></i></div><small>${x.n?`${x.n}問中 ${x.o}問 せいかい`:"まだ ちょうせん していない"}</small><button class="mini" onclick="${w.go}">${MU(w.b)}</button></li>`; }).join("")}</ul>`; }
@@ -4835,7 +4959,7 @@ function startGate(){
 /* つなぐ技：見る → 順にならべる → 問い2つ → おさらい1つ */
 function moTie(i,next){
   const T=MO_TEXT[MORI[i].id], tk=playToken, low=S.level==="low", kd=K_ALL.filter(c=>["kawa","yama"].includes(c.d.id));
-  const old=MORI.slice(0,i).concat(S.mg>=30?MORI.slice(i+1):[]).map(m=>MO_TEXT[m.id]).filter(Boolean).flatMap(x=>low?x.t.low.q:x.link), qz=([q,...c])=>({q:MT(q),c:c.map(MT),a:0});
+  const old=MORI.slice(0,i).concat(S.mg>=30?MORI.slice(i+1):[]).map(m=>MO_TEXT[m.id]).filter(Boolean).flatMap(x=>low?x.t.low.q:x.link), qz=([q,...c])=>({q:MT(q),c:c.map(MT),a:0,k:"山と 川"});
   let hit=0; const cards=(n,f)=>{ let j=0; const cs=pick(kd,n), go=()=>{ if(tk!==playToken) return; const c=cs[j++]; if(!c) return f(); const as=kChoices(c); plBody().innerHTML=`<div class="kqz"><div id="kq-c">${kCard(c,false)}</div><div><p class="kq-ask">${KU(c.ask)}</p><div class="chips col">${as.map(a=>`<button class="chip">${kTxt(a)}</button>`).join("")}</div></div></div>`; wuPick(plBody().querySelector(".chips"),as.indexOf(c.a),ok=>{ if(ok) hit++; go(); }); }; go(); };
   const quiz=(q,f)=>{ plBody().innerHTML=`<div id="rv"></div>`; runQuiz($("rv"),q.map(qz),c=>{ if(tk!==playToken) return; hit+=c; f(); }); };
   if(!T) return low?quiz(pick(old,4),()=>next(hit)):cards(4,()=>next(hit)); // 低学年は 前に読んだ 山の お話から
@@ -4852,17 +4976,716 @@ function moEnd(p,w,ok,n,pass){
   plBody().innerHTML=`<div class="res gt">${b}</div>`; window.scrollTo(0,0);
 }
 Object.assign(window,{startGate,moStory});
+/* =====================================================
+   ことばの木：@漢字|よみ|意味|レベル
+   ことば|よみ|ほかの字=意味|意味|文（□に ことばが 入る）
+   *慣用句|よみ|成り立ち|意味|使い方
+===================================================== */
+const WD_SRC=`
+@山|やま・サン|高く もり上がった 土地|low
+火山|かざん|火=ひ|地めんの 下から とけた 岩が ふき出して できた 山|□が ふんかして、けむりが 出た。
+登山|とざん|登=のぼる|山に のぼる こと|朝 早くから □を した。
+山道|やまみち|道=みち|山の 中の 道|せまい □を 歩いた。
+雪山|ゆきやま|雪=ゆき|雪が つもった 山|まっ白な □が 見える。
+山小屋|やまごや|小屋=小さな 家|山に のぼる 人が とまる 家|□で 一ばん とまった。
+@水|みず・スイ|のんだり あらったり する みず|low
+海水|かいすい|海=うみ|海の しおからい 水|□は しょっぱい。
+雨水|あまみず|雨=あめ|ふってきた 雨の 水|□を ためて、花に やる。
+水中|すいちゅう|中=なか|水の 中|□めがねで 魚を 見た。
+水車|すいしゃ|車=くるま|水の 力で 回る 車|川の そばで □が 回る。
+大水|おおみず|大=おおきい|大雨で 川の 水が あふれる こと|□で 橋が ながされた。
+@火|ひ・カ|もえる ひ|low
+花火|はなび|花=はな|火を つけると、花の ように ひろがる もの|夏の 夜に □を 見た。
+火花|ひばな|花=はな|ぱちぱちと とびちる 小さな 火|石と 石が ぶつかって、□が とんだ。
+火事|かじ|事=できごと|家や 山が もえる できごと|□を 見たら、119{番/ばん}に 電話する。
+火口|かこう|口=あな|火山の、けむりや とけた 岩が ふき出す 大きな あな|□から けむりが 出ている。
+火力|かりょく|力=ちから|火の 強さ|□を 弱くして にる。
+@日|ひ・ニチ|太陽・1{日/にち}|low
+日光|にっこう|光=ひかり|太陽の 光|あさがおは □を あびて そだつ。
+日記|にっき|記=書く|その日の できごとを 書いた もの|ねる 前に □を 書く。
+休日|きゅうじつ|休=やすむ|休みの 日|□に 公園で あそんだ。
+朝日|あさひ|朝=あさ|朝 のぼってくる 太陽|東の 空に □が のぼる。
+日時|にちじ|時=じこく|日にちと 時こく|えん足の □を たしかめる。
+@人|ひと・ジン|ひと|low
+名人|めいじん|名=名高い|とても じょうずな 人|おじいさんは つりの □だ。
+人形|にんぎょう|形=かたち|人の 形を した おもちゃ|□に 服を きせる。
+人気|にんき|気=きもち|たくさんの 人に すかれる こと|この 本は □が ある。
+大人|おとな|大=おおきい|大きく せい長した 人|□と いっしょに 海へ 行く。
+人工|じんこう|工=つくる|しぜんの ままでなく、人が つくる こと|□の 池に 魚を はなす。
+@手|て・シュ|て・する 人|low
+手紙|てがみ|紙=かみ|つたえたい ことを 書いて おくる もの|おばあさんに □を 出す。
+右手|みぎて|右=みぎ|右がわの 手|□に えんぴつを もつ。
+手足|てあし|足=あし|手と 足|□を のばして たいそうする。
+歌手|かしゅ|歌=うた|歌う ことを しごとに する 人|□が ぶたいで 歌う。
+手本|てほん|本=もと|まねを する もとに なる もの|先生の □を 見て 字を 書く。
+@口|くち・コウ|くち・出入りする ところ|low
+入口|いりぐち|入=はいる|中に 入る ところ|どうぶつ園の □に あつまる。
+出口|でぐち|出=でる|外へ 出る ところ|めいろの □を さがす。
+人口|じんこう|人=ひと、口=人の 数|そこに すんでいる 人の 数|この 町の □は 一万人だ。
+早口|はやくち|早=はやい、口=話す こと|しゃべり方が 早い こと|□ことばを 言ってみた。
+一口|ひとくち|一=ひとつ|いちどに 口に 入れる りょう|りんごを □ たべた。
+@木|き・モク|立っている き・ざいりょうの き|low
+大木|たいぼく|大=おおきい|大きな 木|お寺の □は、とても 高い。
+草木|くさき|草=くさ|草や 木|春に □が めを 出す。
+木目|もくめ|目=すじの もよう|木を 切ると 見える すじの もよう|つくえの □が きれいだ。
+木工|もっこう|工=つくる|木で ものを つくる こと|□で 本ばこを つくる。
+木馬|もくば|馬=うま|木で つくった 馬|ゆう園地の □に のる。
+@大|おお・ダイ|おおきい|low
+大雨|おおあめ|雨=あめ|たくさん ふる 雨|□で 川の 水が ふえた。
+大声|おおごえ|声=こえ|大きな 声|□で 友だちを よぶ。
+大空|おおぞら|空=そら|広い 空|わしが □を とぶ。
+大小|だいしょう|小=ちいさい|大きい ものと 小さい もの|□の 石を ならべる。
+大地|だいち|地=とち|広い 土地|□に 草が 生える。
+@生|いきる・うまれる・セイ|いきる・うまれる|low
+先生|せんせい|先=さき|べんきょうなどを 教える 人。先に 生まれた 人と いう いみから|□に しつもん する。
+一生|いっしょう|一=ひとつ|生まれてから しぬまで|セミの □を しらべる。
+生物|せいぶつ|物=もの|生きている もの|海の □を しらべる。
+人生|じんせい|人=ひと|人が この世で 生きて いく こと|おじいさんは □の 大先ぱいだ。
+新入生|しんにゅうせい|新入=新しく 入る|新しく 学校に 入った 子ども|四月に □を むかえる。
+@花|はな・カ|草や 木の はな|low
+花見|はなみ|見=みる|さくらの 花を 見て たのしむ こと|春に 公園で □を した。
+草花|くさばな|草=くさ|花の さく 草|にわに □を うえる。
+開花|かいか|開=ひらく|花が さく こと|さくらの □を まつ。
+花束|はなたば|束=たばねる|花を たばねた もの|お母さんに □を わたす。
+花園|はなぞの|園=にわ|花が たくさん さいている ところ|ちょうが □を とぶ。
+@車|くるま・シャ|わが 回って すすむ のりもの|low
+電車|でんしゃ|電=電気|電気の 力で 線ろを 走る のりもの|えきで □を まつ。
+汽車|きしゃ|汽=ゆげ|ゆげの 力で 走る のりもの|けむりを はいて □が 走る。
+乗車|じょうしゃ|乗=のる|電車や バスに のる こと|ならんで じゅんばんに □する。
+停車|ていしゃ|停=とまる|電車や 車が とまる こと|つぎは 東京えきに □します。
+車内|しゃない|内=なか|電車や バスの 中|□では しずかに する。
+@発|ハツ|出る・外へ 出す|mid
+発見|はっけん|発=明らかに する、見=みる|まだ 知られて いない ものを 見つけ出す こと|新しい 星を □した。
+発表|はっぴょう|表=おもて・あらわす|調べた ことや 考えを、人の 前に 出す こと|自由研究を みんなの 前で □する。
+発芽|はつが|芽=め|種から 芽が 出る こと|種の □には、水と 空気と 適当な 温度が 必要だ。
+蒸発|じょうはつ|蒸=むす・湯気|水などが 気体に なって 出ていく こと|水たまりの 水が □して なくなった。
+発電|はつでん|電=電気|電気を つくり出す こと|風の 力で □する。
+@化|カ|すがたや 性質が 変わる|mid
+変化|へんか|変=かわる|ようすや 性質が 変わる こと|気温の □を グラフに する。
+進化|しんか|進=すすむ|生物が 長い 時間を かけて 変わって いく こと|鳥は 恐竜から □したと 考えられている。
+消化|しょうか|消=きえる|食べ物を、体に 取り入れられる 形に 変える こと|だ液は でんぷんを □する。
+酸化|さんか|酸=酸素|物が 酸素と 結びつく こと|鉄が □して さびた。
+温暖化|おんだんか|温暖=あたたかい|地球の 気温が 上がって いく こと|□で 海面が 上がって いる。
+@不|フ|〜ない（打ち消し）|mid
+不便|ふべん|便=つごうが よい|便利では ない こと|バスが 少なくて □だ。
+不足|ふそく|足=たりる|足りない こと|雨が 少なく、水が □した。
+不満|ふまん|満=みちる|満足 できない こと|決まり方に □を もつ。
+不安|ふあん|安=やすらか|安心 できない こと|初めての 発表で □に なる。
+不可能|ふかのう|可能=できる|できない こと|人が 空気なしで 生きるのは □だ。
+@未|ミ|まだ 〜して いない|mid
+未来|みらい|来=くる|まだ 来て いない、これから先の 時|百年後の □を 想像する。
+未知|みち|知=しる|まだ 知られて いない こと|深い 海には □の 生物が いる。
+未定|みてい|定=きめる|まだ 決まって いない こと|雨の ときの 予定は □だ。
+未満|みまん|満=みちる|その 数に とどかない こと|「10□」に、10は 入らない。
+未完成|みかんせい|完成=できあがる|まだ できあがって いない こと|絵は □の ままだ。
+@無|ム|〜が ない|mid
+無限|むげん|限=かぎり|かぎりが ない こと|数は □に つづく。
+無料|むりょう|料=代金|お金が いらない こと|子どもは 入場 □だ。
+無理|むり|理=すじみち|すじみちが 通らない こと。できそうに ない ことを、おしきって する こと|□を して 体を こわした。
+無人|むじん|人=ひと|人が いない こと|□の 島に 鳥が すむ。
+無関心|むかんしん|関心=きょうみ|関心が ない こと|ニュースに □な 人も いる。
+@非|ヒ|〜では ない|mid
+非常|ひじょう|常=いつも|いつもとは ちがう、たいへんな こと|□の ときは、この 出口を 使う。
+非公開|ひこうかい|公開=みんなに 見せる|みんなに 見せない こと|会議は □で 行われた。
+非売品|ひばいひん|売品=売りもの|売りもの では ない 品|これは □なので 買えない。
+非常識|ひじょうしき|常識=だれもが 知って いる こと|常識から はずれて いる こと|真夜中に 大声を 出すのは □だ。
+非科学的|ひかがくてき|科学的=科学に もとづく|科学に もとづいて いない こと|□な うわさを 信じない。
+@意|イ|心・考え|mid
+意見|いけん|見=見方|ある ことに ついての 考え|学級会で □を 言う。
+意外|いがい|外=そと|考えて いた ことと ちがう こと|□な 結末に おどろいた。
+注意|ちゅうい|注=そそぐ|心を そそいで、気を つける こと|車に □して わたる。
+決意|けつい|決=きめる|はっきりと 心を 決める こと|毎日 走ろうと □する。
+同意|どうい|同=おなじ|相手と 同じ 考えだと 認める こと|友だちの 提案に □した。
+@共|キョウ|いっしょに|mid
+共通|きょうつう|通=とおる|どちらにも 当てはまる こと|二つの 話に □する 点を さがす。
+共同|きょうどう|同=おなじ|何人かで いっしょに する こと|三人で 一つの 部屋を □で 使う。
+共感|きょうかん|感=かんじる|ほかの 人と 同じ ように 感じる こと|主人公の 気持ちに □した。
+共存|きょうぞん|存=いる・ある|いっしょに 生きて いく こと|人と 野生の 動物が □する。
+公共|こうきょう|公=みんなの|社会の みんなに かかわる こと|図書館は □の しせつだ。
+@観|カン|じっと 見る・見方|mid
+観察|かんさつ|察=よく 調べる|ようすを 注意深く 見て 調べる こと|アサガオの □日記を つける。
+観光|かんこう|光=けしき|よその 土地の けしきなどを 見て 回る こと|京都を □する。
+客観|きゃっかん|客=自分の 外に ある もの|自分の 考えを 入れず、だれから 見ても そうだと いう 見方|数字を 使い、□的に くらべる。
+主観|しゅかん|主=自分|自分 だけの 見方や 感じ方|「おいしい」は、人に よって ちがう □だ。
+楽観|らっかん|楽=たのしい・らく|うまく いくと 明るく 考える こと|まだ 大丈夫だと □する。
+@明|メイ|あかるい・はっきり する|mid
+明確|めいかく|確=たしか|はっきりと して、確かな こと|理由を □に 書く。
+説明|せつめい|説=とく・話す|よく 分かる ように 話す こと|使い方を □する。
+証明|しょうめい|証=あかし|正しい ことを 明らかに する こと|計算が 正しい ことを □する。
+明暗|めいあん|暗=くらい|明るい ことと 暗い こと|絵に □を つけて 立体的に 見せる。
+不明|ふめい|不=〜ない|はっきり 分からない こと|火事の 原因は まだ □だ。
+@収|シュウ|おさめる・あつめる|mid
+収穫|しゅうかく|穫=かり取る|育てた 作物を 取り入れる こと|秋に 米を □する。
+吸収|きゅうしゅう|吸=すう|外の ものを すい取る こと|根は 水を □する。
+収集|しゅうしゅう|集=あつめる|いろいろな ものを 集める こと|昆虫の 標本を □する。
+回収|かいしゅう|回=もどる|配ったり 使ったり した ものを、集めて もどす こと|アンケート用紙を □する。
+収入|しゅうにゅう|入=はいる|入ってくる お金|商品が 売れて □が ふえた。
+@産|サン|うむ・つくり出す|mid
+生産|せいさん|生=うむ|物を つくり出す こと|工場で 自動車を □する。
+産業|さんぎょう|業=しごと|物を つくったり 売ったり して、くらしを ささえる 仕事|農業や 工業などの □が さかんだ。
+産地|さんち|地=とち|その 品物が とれる 土地|レタスの □を 調べる。
+特産|とくさん|特=とくべつ|その 土地で とくに 多く つくられる こと|りんごは 青森県の □{品/ひん}だ。
+国産|こくさん|国=くに|自分の 国で つくられた こと|輸入品ではなく □の 小麦を 使う。
+@輸|ユ|物を はこぶ|mid
+輸入|ゆにゅう|入=いれる|外国から 品物を 買い入れる こと|日本は 石油を □している。
+輸出|ゆしゅつ|出=だす|外国へ 品物を 売る こと|自動車を アメリカへ □する。
+輸送|ゆそう|送=おくる|車や 船などで 物を 運ぶ こと|トラックで 荷物を □する。
+運輸|うんゆ|運=はこぶ|人や 物を 運ぶ 仕事|鉄道や 船の 会社は □業だ。
+空輸|くうゆ|空=そら|飛行機で 物を 運ぶ こと|新せんな 魚を、北海道から 東京へ □する。
+@減|ゲン|へる・へらす|mid
+減少|げんしょう|少=すくない|数や 量が へって 少なく なる こと|子どもの 人口が □している。
+増減|ぞうげん|増=ふえる|ふえる ことと へる こと|1年間の 人口の □を 調べる。
+軽減|けいげん|軽=かるい|へらして 軽く する こと|仕事の 負担を □する。
+加減|かげん|加=くわえる|ちょうど よく なる ように 調節する こと|塩の 量を □する。
+半減|はんげん|半=はんぶん|半分に へる こと|雨で お客が □した。
+@断|ダン|たち切る・きっぱり 決める|mid
+判断|はんだん|判=見分ける|よく 考えて 決める こと|雲を 見て、天気を □する。
+決断|けつだん|決=きめる|心を はっきりと 定め、きっぱり 決める こと|船長は 港へ もどると □した。
+断言|だんげん|言=いう|まちがいないと きっぱり 言う こと|「ぜったいに 勝つ」と □した。
+断水|だんすい|水=みず|水道の 水が 止まる こと|工事で □に なる。
+横断|おうだん|横=よこ|道などを 横切る こと|道路を □する。
+@連|レン|つらなる・つづく|mid
+連続|れんぞく|続=つづく|とぎれずに つづく こと|三日 □で 雨が ふった。
+関連|かんれん|関=かかわる|たがいに つながりが ある こと|この 事件に □した 記事を 読む。
+連想|れんそう|想=おもう|ある ことから、ほかの ことを 思いうかべる こと|雪から 白を □する。
+連休|れんきゅう|休=やすむ|つづいて いる 休み|五月の □に 旅行する。
+連結|れんけつ|結=むすぶ|つなぎ合わせる こと|電車の 車両を □する。
+@伝|デン|つたえる・つたわる|mid
+伝統|でんとう|統=つながり|昔から 受けつがれて きた ものごと|□の ある 祭りを 守る。
+伝言|でんごん|言=ことば|人に たのんで 用件を つたえる こと|お母さんへの □を たのまれた。
+伝記|でんき|記=書きしるす|ある 人の 一生を 書いた もの|エジソンの □を 読む。
+伝染|でんせん|染=そまる・うつる|病気などが 人から 人へ うつる こと|かぜが クラスに □した。
+遺伝|いでん|遺=のこす|親の 特ちょうが 子に つたわる こと|花の 色が 親から 子へ □する。
+@対|タイ|向かい合う・くらべる|mid
+対立|たいりつ|立=たつ|考えなどが たがいに 反対で、ゆずらない こと|二人の 意見が □した。
+対話|たいわ|話=はなす|向かい合って 話し合う こと|市長と 市民が □する。
+対策|たいさく|策=やり方・くふう|問題や 相手に 合わせて 考えた やり方|地震の □として 家具を とめる。
+反対|はんたい|反=ぎゃくに なる|向きや 考えが 逆で ある こと|「右」の □は「左」だ。
+対照|たいしょう|照=てらす|てらし合わせて くらべる こと。ちがいが はっきりして いる こと|兄と 弟は 性格が □的だ。
+@復|フク|もとに もどる・くりかえす|mid
+往復|おうふく|往=ゆく|{行/い}って もどる こと|学校まで □で 30{分/ぷん} かかる。
+復習|ふくしゅう|習=ならう|習った ことを くりかえし 学ぶ こと|今日の 授業を □する。
+回復|かいふく|回=まわって もどる|もとの よい ようすに もどる こと|かぜが なおり、体力が □した。
+復活|ふっかつ|活=いきる|いちど なくなった ものが もどる こと|とだえて いた 祭りが □した。
+復興|ふっこう|興=さかんに なる|おとろえた 町などが、ふたたび さかんに なる こと|地震の あと、町の □が 進む。
+@転|テン|まわる・ころがる・うつる|mid
+回転|かいてん|回=まわる|くるくる 回る こと|こまが 速く □する。
+運転|うんてん|運=うごかす|車や 機械を 動かす こと|父が バスを □する。
+転校|てんこう|校=学校|ほかの 学校へ うつる こと|引っこしで □する。
+転落|てんらく|落=おちる|高い 所から ころがり落ちる こと|がけからの □に 気を つける。
+逆転|ぎゃくてん|逆=さかさま|ようすが ひっくり返る こと|さいごに 点を 取って □した。
+@保|ホ|たもつ・まもる|mid
+保存|ほぞん|存=ある・のこす|そのままの 状態で とって おく こと|野菜を れいぞう庫で □する。
+保護|ほご|護=まもる|あぶなく ない ように 守る こと|けがを した 鳥を □する。
+保証|ほしょう|証=あかし|まちがいないと うけ合う こと|この 時計は 1年間の □つきだ。
+保健|ほけん|健=すこやか|健康を 守る こと|けがを したので □室へ 行く。
+確保|かくほ|確=たしか|なくならない ように、しっかり 手に 入れて おく こと|災害に そなえ、水を □する。
+@流|リュウ|ながれる|mid
+流行|りゅうこう|行=ゆく・ひろまる|世の中に 広く はやる こと|この 冬は かぜが □した。
+交流|こうりゅう|交=まじわる|たがいに 行き来 する こと|外国の 小学生と □する。
+上流|じょうりゅう|上=うえ|川の 流れ出す 所に 近い ほう|川の □には 大きな 石が 多い。
+流域|りゅういき|域=くぎった 土地|雨や 雪の 水が、その 川に 集まる 範囲の 土地|利根川の □は 日本一 広い。
+合流|ごうりゅう|合=あう|二つ以上の 流れが 一つに なる こと|二つの 川が □する。
+@地|チ|土地・場所|mid
+盆地|ぼんち|盆=おぼん|まわりを 山に 囲まれた 平らな 土地|甲府□では ぶどう作りが さかんだ。
+台地|だいち|台=だい|まわりより 高く、上が 平らな 土地|牧ノ原□では 茶作りが さかんだ。
+耕地|こうち|耕=たがやす|作物を 作る ために 耕した 土地|荒れ地を □に 変える。
+現地|げんち|現=じっさい|ものごとが 実際に おこなわれて いる 土地|工場へ 行き、□で 話を 聞いた。
+地形|ちけい|形=かたち|土地の 形|山や 谷などの □を 地図で 調べる。
+@価|カ|ねだん・ねうち|mid
+価格|かかく|格=くらい|品物の ねだん|野菜の □が 上がる。
+価値|かち|値=あたい|どれくらい 役に 立つか、大切かと いう こと|一度は 読む □が ある 本だ。
+物価|ぶっか|物=もの|いろいろな 品物の ねだんを まとめて 見た もの|□が 上がり、くらしが 苦しく なる。
+定価|ていか|定=さだめる|前もって 決めて ある ねだん|本を □で 買う。
+評価|ひょうか|評=よしあしを 決める|よしあしや ねうちを 決める こと|作品が 高く □された。
+@積|セキ|つむ・広さや 大きさ|mid
+面積|めんせき|面=たいらな ところ|平らな 所の 広さ|長方形の □は、たて×横で 求める。
+体積|たいせき|体=かたち|立体の 大きさ|立方体の □は、一辺×一辺×一辺で 求める。
+積雪|せきせつ|雪=ゆき|つもった 雪|□が 1メートルに なった。
+容積|ようせき|容=いれる|入れ物の 中に 入る 大きさ|水そうの □を 求める。
+蓄積|ちくせき|蓄=たくわえる|少しずつ たくわえて いく こと|毎日の 練習で、力を □する。
+@熱|ネツ|あつい・夢中に なる|mid
+熱帯|ねったい|帯=おび|赤道に 近い、一年中 暑い 地域|□には 雨の 多い 森が 広がる。
+加熱|かねつ|加=くわえる|熱を 加える こと|水を □すると、ふっとうする。
+断熱|だんねつ|断=たつ|熱が 伝わらない ように する こと|かべに □材を 入れると、冬も 暖かい。
+熱中|ねっちゅう|中=なか|ものごとに 夢中に なる こと|弟は 電車の 絵に □している。
+情熱|じょうねつ|情=こころ|もえる ような 強い 気持ち|研究に □を そそぐ。
+@利|リ|役に 立つ・もうけ|mid
+利用|りよう|用=つかう|役に 立つ ように 使う こと|図書館を □する。
+便利|べんり|便=つごうが よい|役に 立って、都合が よい こと|駅に 近くて □だ。
+利益|りえき|益=ために なる|もうけ。ために なる こと|店は 大きな □を 上げた。
+有利|ゆうり|有=ある|ほかより 条件が よい こと|バスケットボールは 背が 高いと □だ。
+権利|けんり|権=ちから|して よいと 認められて いる こと|だれにも 教育を 受ける □が ある。
+@気|キ|空気・ようす・心|mid
+気温|きおん|温=あたたかさ|空気の 温度|正午の □は 25{度/ど}だった。
+気候|きこう|候=季節の ようす|その 土地の、長い 間の 天気の ようす|瀬戸内の □は 雨が 少ない。
+気圧|きあつ|圧=おす 力|空気が 物を おす 力|山の 上は □が 低い。
+気体|きたい|体=かたち|空気の ように、決まった 形も 体積も なく、どこまでも 広がる もの|水蒸気は □だ。
+勇気|ゆうき|勇=いさましい|おそれずに 立ち向かう 心|□を 出して 手を 挙げた。
+*気が 置けない|きがおけない|「気が 置ける（えんりょが ある）」を 打ち消した 言い方。「油断 できない」は まちがい|えんりょが いらないほど 親しい|気が 置けない 友だちと 旅行する。
+*気を もむ|きをもむ|「もむ」には、心を いらいらさせる と いう 意味が ある ことから|あれこれ 心配する|帰りが おそい 弟に 気を もむ。
+*気が 引ける|きがひける|心が うしろへ 引く ように 感じる ことから|悪いなと 思って、えんりょしたく なる|何度も たのむのは 気が 引ける。
+@水|みず・スイ|みず|mid
+水面|すいめん|面=ひょうめん|水の 表面|□に 月が うつる。
+水平|すいへい|平=たいら|静かな 水面の ように、かたむいて いない こと|てんびんが □に つり合う。
+水準|すいじゅん|準=めやす|ものごとの 程度を 表す めやす|この 国は 教育の □が 高い。
+水産|すいさん|産=とれる|海や 川などで 魚や 貝が とれる こと|漁港の 近くで □業が さかんだ。
+水滴|すいてき|滴=しずく|水の しずく|冷たい コップに □が つく。
+*水に 流す|みずにながす|いやな ことを、川の 水に 流す ように 消して しまう ことから|前の もめごとを なかった ことに する|けんかは 水に 流して、また 遊ぼう。
+*水を 差す|みずをさす|湯などに 水を 入れて、さましたり うすめたり する ことから|うまく いって いる ことの じゃまを する|もり上がった 話に 水を 差す。
+*水を 打った よう|みずをうったよう|水を まくと、土ぼこりが しずまる ことから|多くの 人が しんと 静かに なる ようす|会場は 水を 打った ように 静かに なった。
+*水の 泡|みずのあわ|水の 泡は すぐに 消えて しまう ことから|努力が むだに なる こと|雨で 中止に なり、準備が 水の 泡に なった。
+@火|ひ・カ|ひ|mid
+消火|しょうか|消=けす|火を 消す こと|□{器/き}の 使い方を 習う。
+発火|はっか|発=おこる|火が 出て もえ始める こと|熱く なった 電池が □する おそれが ある。
+点火|てんか|点=つける|火を つける こと|ガスバーナーに □する。
+防火|ぼうか|防=ふせぐ|火事を 防ぐ こと|□シャッターが、火の 広がりを 止める。
+火災|かさい|災=わざわい|火事に よる わざわい|□の ときは、エレベーターを 使わない。
+*火に 油を 注ぐ|ひにあぶらをそそぐ|火に 油を かけると、ますます もえる ことから|勢いを さらに 強くして しまう|おこって いる 人に 言い返して、火に 油を 注いだ。
+*火の 車|ひのくるま|仏教で、悪い ことを した 人を 地獄へ 運ぶと いう、もえる 車から|お金が 足りず、とても 苦しい こと|買いすぎて、家計は 火の 車だ。
+*火花を 散らす|ひばなをちらす|刀と 刀を 強く 打ち合わせると、火花が 飛ぶ ことから|はげしく 争う|二つの チームが 火花を 散らす。
+@目|め・モク|め・見る・めあて|mid
+目標|もくひょう|標=しるし|そこまで やろうと 決めた めあて|一日 10ページ 読むのを □に する。
+目的|もくてき|的=まと|なんの ために するかと いう ねらい|旅行の □は、お城を 見る ことだ。
+注目|ちゅうもく|注=そそぐ|関心を もって よく 見る こと|新しい 発明が、世界から □される。
+科目|かもく|科=しゅるいに 分けた もの|勉強の 内容を 分けた まとまり|すきな □は 理科だ。
+目次|もくじ|次=じゅんばん|本の 内容の 見出しを、順に ならべた もの|□を 見て、読みたい 章を さがす。
+*目が 高い|めがたかい|「目」は ものを 見分ける 力。それが 高い ことから|よい ものを 見分ける 力が ある|これを 選ぶとは 目が 高い。
+*目から うろこが 落ちる|めからうろこがおちる|聖書の、目から うろこの ような ものが 落ちて 見える ように なった 話から|急に ものごとが よく 分かる ように なる|先生の 説明で、目から うろこが 落ちた。
+*目に 余る|めにあまる|だまって 見て いられる 程度を こえて いる ことから|ひどくて 見のがせない|弟の いたずらが 目に 余る。
+*目を 丸くする|めをまるくする|おどろくと、目が 大きく 開く ことから|びっくりする|大きな 魚に 目を 丸くした。
+@手|て・シュ|て・やり方・する 人|mid
+手段|しゅだん|段=やり方|目的を はたす ための やり方|バスは 大切な 交通 □だ。
+選手|せんしゅ|選=えらぶ|競技に 出る ために 選ばれた 人|リレーの □に なる。
+拍手|はくしゅ|拍=たたく|手を たたいて、ほめたり 喜んだり する こと|会場から 大きな □が おこる。
+着手|ちゃくしゅ|着=つける|仕事に 取りかかる こと|新しい 橋の 工事に □する。
+手記|しゅき|記=書きしるす|体験した ことを 自分で 書いた もの|探検家の □を 読む。
+*手を 貸す|てをかす|自分の 手を、相手の ために 使わせる ことから|手つだう|重い 荷物を 運ぶ 人に 手を 貸す。
+*手を 抜く|てをぬく|「手」は 手間。かけるべき 手間を はぶく ことから|いいかげんに する|そうじの 手を 抜く。
+*手に 余る|てにあまる|手の 中に おさまりきらない ことから|自分の 力では どうにも できない|この 問題は、ぼくの 手に 余る。
+*手も 足も 出ない|てもあしもでない|手も 足も 使えず、動けない ことから|自分の 力では どうする ことも できない|強い 相手に 手も 足も 出ない。
+@口|くち・コウ|くち・話す・出入り口|mid
+口論|こうろん|論=言い合う|言い争う こと|二人は 大声で □した。
+口調|くちょう|調=ちょうし|話す ときの 調子|やさしい □で 話す。
+河口|かこう|河=かわ|川が 海や 湖に 流れこむ 所|□に 三角州が できる。
+口語|こうご|語=ことば|ふだん 話す ときに 使う 言葉|昔の 文章を □に 直す。
+口実|こうじつ|実=なかみ・事実|言いのがれを する ための 理由|雨を □に して 休む。
+*口が かたい|くちがかたい|口を かたく とじて いる ことから|ひみつを 人に 話さない|口が かたい 人に 相談する。
+*口を はさむ|くちをはさむ|人の 話の 間に、自分の 言葉を はさむ ことから|人の 話に 横から 入る|大人の 話に 口を はさむ。
+*口が すべる|くちがすべる|すべる ように、言葉が 口から 出て しまう ことから|言っては いけない ことを うっかり 話す|口が すべって、ひみつを 話した。
+@足|あし・ソク|あし・歩く・たりる|mid
+遠足|えんそく|遠=とおい|学校などで、遠くまで 歩いたり 見学に 出かけたり する こと|バスで □に 行く。
+満足|まんぞく|満=みちる|のぞみが かなって、不満が ない こと|できばえに □する。
+補足|ほそく|補=おぎなう|足りない ところを つけ足す こと|説明に □を くわえる。
+足音|あしおと|音=おと|歩く ときの 音|ろうかから □が 聞こえる。
+発足|ほっそく|発=はじまる|会などが 新しく できて、活動を 始める こと|新しい クラブが □した。
+*足元を 見る|あしもとをみる|昔、旅人の 足元を 見て つかれ具合を 知り、高い かご代を 取った ことから|相手の 弱みに つけこむ|足元を 見られて、高く 買わされた。
+*二の足を 踏む|にのあしをふむ|一歩目は 出ても、二歩目で 足ぶみする ことから|ためらう|高い 値段に 二の足を 踏む。
+*足を 洗う|あしをあらう|はだしで 歩いた お坊さんが、寺に もどって 足の よごれを 洗い流した ことから、と いう 説が ある。ほかの 説も ある|悪い 行いや 仕事を やめる|悪い 仲間から 足を 洗う。
+*揚げ足を 取る|あげあしをとる|すもうなどで、相手の 上がった 足を 取って たおす ことから|人の 言いまちがいなどを とらえて 責める|人の 発言の 揚げ足を 取る。
+@心|こころ・シン|こころ・まん中|mid
+中心|ちゅうしん|中=なか|まん中|円の □から 円周までの 長さが 半径だ。
+熱心|ねっしん|熱=あつい|一つの ことに 心を こめて 打ちこむ こと|□に 練習する。
+感心|かんしん|感=かんじる|りっぱだと 心に 深く 感じる こと|ていねいな 字に □した。
+関心|かんしん|関=かかわる|心を ひかれ、もっと 知りたいと 思う こと|宇宙に □が ある。
+決心|けっしん|決=きめる|こうしようと 心に 決める こと|毎朝 走る □を した。
+*心を 打つ|こころをうつ|心を 強く たたかれた ように 感じる ことから|人を 感動させる|スピーチが、聞く 人の 心を 打った。
+*心を 鬼に する|こころをおににする|やさしい 気持ちを おさえ、心を 鬼の ように きびしく する ことから|相手の ために、わざと きびしく する|心を 鬼に して しかる。
+@馬|うま・バ|うま|mid
+乗馬|じょうば|乗=のる|馬に 乗る こと|牧場で □を 体験した。
+竹馬|たけうま|竹=たけ|2{本/ほん}の 棒に 足を のせて 歩く 遊び道具|校庭で □に 乗って 歩く。
+馬車|ばしゃ|車=くるま|馬が 引く 車|昔は □で 荷物を 運んだ。
+馬力|ばりき|力=ちから|仕事を する 力の 大きさ。がんばる 力|最後に □を 出す。
+出馬|しゅつば|出=でる|選挙に 立つ こと。昔、馬に 乗って 戦いに 出た ことから|市長選挙に □する。
+*馬が 合う|うまがあう|馬と 乗る 人の 息が、ぴったり 合う ことから|気が 合う|あの 二人は 馬が 合う。
+*竹馬の 友|ちくばのとも|おさない ころ、竹を 馬に 見立てて またがり、いっしょに 遊んだ ことから。今の {竹馬/たけうま}とは ちがう 遊び|おさない ころからの 友だち|父と 町長は {竹馬/ちくば}の 友だ。
+*馬の 耳に 念仏|うまのみみにねんぶつ|馬に ありがたい 念仏を 聞かせても、意味が 分からない ことから|いくら 言っても ききめが ない|弟に 注意しても、馬の 耳に 念仏だ。
+@猫|ねこ|ねこ|mid
+猫舌|ねこじた|舌=した|熱い ものを 飲んだり 食べたり するのが 苦手な こと|□なので、スープを さます。
+猫背|ねこぜ|背=せなか|背中が 丸く 曲がって いる こと|□を 直して まっすぐ すわる。
+子猫|こねこ|子=こども|猫の 子ども|□が ミルクを 飲む。
+山猫|やまねこ|山=やま|野山に すむ 野生の 猫|西表島には 野生の □が いる。
+*猫の 手も 借りたい|ねこのてもかりたい|役に 立ちそうも ない 猫の 手でも 借りたいほどだ、と いう ことから|とても いそがしい|年末は 猫の 手も 借りたい いそがしさだ。
+*猫の 額|ねこのひたい|猫の 額は とても せまい ことから|場所が とても せまい こと|猫の 額ほどの 庭に 花を 植える。
+*猫を かぶる|ねこをかぶる|猫が ふだんは おとなしく 見える ことから。ほかの 説も ある|本当の 性格を かくして、おとなしく する|お客の 前では 猫を かぶる。
+*猫に 小判|ねこにこばん|小判の ねうちは、猫には 分からない ことから|ねうちの 分からない 人に あたえても むだだ|本を 読まない 弟に この 図かんは、猫に 小判だ。
+@虫|むし・チュウ|むし・心を 動かす もの|mid
+昆虫|こんちゅう|昆=たくさんの|体が 頭・胸・腹に 分かれ、足が 6{本/ぽん} ある 虫|チョウは □の なかまだ。
+害虫|がいちゅう|害=わるい えいきょう|作物などに 害を あたえる 虫|稲に つく □を 防ぐ。
+幼虫|ようちゅう|幼=おさない|卵から かえって、さなぎや 成虫に なる 前の 虫|チョウの □は 葉を 食べる。
+弱虫|よわむし|弱=よわい|いくじの ない 人|すぐ 泣いて、□と からかわれた。
+虫歯|むしば|歯=は|細菌が 出す 酸で、とけて いたんだ 歯|歯を みがいて □を 防ぐ。
+*虫が いい|むしがいい|昔、体の 中に 虫が いて、気持ちを 動かすと 考えられて いた ことから|自分に 都合の よいように ばかり 考える|手つだわずに もらおうとは 虫が いい。
+*虫の 知らせ|むしのしらせ|体の 中の 虫が、前もって 教えて くれると 考えられた ことから|よくない ことが 起こりそうだと、なんとなく 感じる こと|虫の 知らせか、胸さわぎが した。
+*虫の 息|むしのいき|虫の 息の ように、とても 弱い ことから|今にも 止まりそうな 弱い 息|けがを した 鳥は 虫の 息だった。
+@象|ショウ|かたち・すがた|adult
+抽象|ちゅうしょう|抽=引き出す|いくつもの ものから、共通する 性質を 引き出して とらえる こと|「美しさ」は □的な 言葉だ。
+対象|たいしょう|対=向かい合う|働きかける 相手や 目標に なる もの|小学生を □に した 調査を 行う。
+印象|いんしょう|印=しるしを つける|見聞きした ときに、心に 残る 感じ|第一 □が よい。
+現象|げんしょう|現=あらわれる|形や 出来事として あらわれた もの|虹は、光が おこす □だ。
+象徴|しょうちょう|徴=しるし|形の ない ものを、形の ある もので 表す こと|ハトは 平和の □と される。
+@概|ガイ|おおよそ・あらまし|adult
+概念|がいねん|念=考え|共通する 点を まとめて とらえた、大まかな 考え|「自由」と いう □を 定義する。
+概要|がいよう|要=かなめ|大切な 点を まとめた あらまし|計画の □を 一枚に まとめる。
+概算|がいさん|算=かぞえる|おおよその 計算|費用を □で 見積もる。
+概観|がいかん|観=見る|全体を ざっと 見わたす こと|日本の 歴史を □する。
+大概|たいがい|大=おおきい|だいたい。ほとんど|日曜日は □ 家に いる。
+@念|ネン|心に とどめる 思い|adult
+信念|しんねん|信=信じる|正しいと 信じて、ゆるがない 考え|自分の □を つらぬく。
+専念|せんねん|専=もっぱら|一つの ことだけに 心を 向ける こと|けがの 治療に □する。
+断念|だんねん|断=たち切る|希望や 計画を、きっぱり あきらめる こと|悪天候の ため、登頂を □した。
+念願|ねんがん|願=ねがう|ずっと 願い続けて きた こと|□の 自分の 店を 開いた。
+懸念|けねん|懸=気に かける|先の ことが 気に かかり、不安に 思う こと|水不足が □される。
+@推|スイ|おしはかる・おし進める|adult
+推測|すいそく|測=はかる|分かっている ことから、見当を つける こと|足あとから 動物の 大きさを □する。
+推論|すいろん|論=すじみちを 立てて 述べる|事実を もとに、すじみちを 立てて 結論を 導く こと|前提から 正しく □を 進める。
+推移|すいい|移=うつる|時間と ともに うつり変わる こと|人口の □を グラフで 示す。
+推薦|すいせん|薦=すすめる|よいと 思う 人や ものを、ほかの 人に すすめる こと|委員長に 友人を □する。
+類推|るいすい|類=にている なかま|似た 点を もとに、ほかの ことを おしはかる こと|知らない 語の 意味を、似た 語から □する。
+@還|カン|もとへ かえる|adult
+還元|かんげん|元=もと|もとの 状態に もどす こと|利益を 社会に □する。
+返還|へんかん|返=かえす|手に 入れた ものを、もとの 持ち主に かえす こと|1972年、沖縄が 日本に □された。
+生還|せいかん|生=いきる|危険な 所から、生きて 帰る こと|遭難した 全員が □した。
+帰還|きかん|帰=かえる|遠い 所や 戦地から 帰って くる こと|宇宙船が 地球に □した。
+還暦|かんれき|暦=こよみ|満60{歳/さい}の こと。60年で 干支が 一回りして、もとに もどる ことから|祖父の □を 祝う。
+@喚|カン|さけぶ・よびおこす|adult
+喚起|かんき|起=おこす|注意や 意識を よびおこす こと|注意を □する 放送が 流れる。
+召喚|しょうかん|召=よびよせる|裁判所などが、人を よび出す こと|証人を 裁判所に □する。
+喚問|かんもん|問=問う|公の 場に よび出して、問いただす こと|国会で 証人 □が 行われた。
+喚声|かんせい|声=こえ|興奮して さけぶ 声|どっと □が 上がる。
+@抑|ヨク|おさえる|adult
+抑制|よくせい|制=おさえ止める|勢いや 感情を おさえて 止める こと|むだな 支出を □する。
+抑圧|よくあつ|圧=おしつける|自由な 行動を、力で むりに おさえつける こと|言論の 自由が □される。
+抑揚|よくよう|揚=あげる|声や 文章の 調子を、上げたり 下げたり する こと|□を つけて 朗読する。
+抑留|よくりゅう|留=とどめる|むりに その 場に とどめて おく こと|戦後、多くの 人が シベリアに □された。
+@促|ソク|うながす・つまる|adult
+促進|そくしん|進=すすめる|ものごとが 早く 進む ように する こと|省エネルギーを □する。
+催促|さいそく|催=もよおす・せきたてる|早く する ように せきたてる こと|返事を □する。
+促成|そくせい|成=そだつ|人の 手を 加えて、早く 育てる こと|高知平野では 野菜の □栽培が さかんだ。
+促音|そくおん|音=おと|「っ」で 書き表す、つまる 音|「きって」の「っ」は □だ。
+@潜|セン|もぐる・ひそむ|adult
+潜在|せんざい|在=ある|表に 出ず、内に かくれて ある こと|□能力を 引き出す。
+潜入|せんにゅう|入=はいる|こっそり 入りこむ こと|記者が 組織に □する。
+潜水|せんすい|水=みず|水の 中に もぐる こと|調査船が 深海へ □する。
+潜伏|せんぷく|伏=ふせる・かくれる|見つからない ように、かくれて いる こと|犯人が 市内に □している。
+@顕|ケン|はっきり あらわれる|adult
+顕著|けんちょ|著=いちじるしい|きわだって、だれの 目にも つく こと|薬の 効果が □に あらわれた。
+顕在|けんざい|在=ある|かくれず、形に あらわれて ある こと|かくれて いた 問題が □化した。
+顕微鏡|けんびきょう|微=ごく 小さい、鏡=レンズ|ごく 小さな ものを、大きく して 見る 道具|□で 細胞を 観察する。
+顕彰|けんしょう|彰=あきらかに する|よい 行いを 広く 知らせて、たたえる こと|町の 発展に つくした 人を □する。
+@是|ゼ|正しい・よい|adult
+是非|ぜひ|非=正しく ない|よいか 悪いか と いう こと|計画の □を 議論する。
+是正|ぜせい|正=ただす|悪い 点を 改めて、正しく する こと|不公平を □する。
+是認|ぜにん|認=みとめる|よいと 認める こと|暴力は 決して □できない。
+国是|こくぜ|国=くに|国として 正しいと 決めた 方針|平和を □と する。
+@普|フ|広く ゆきわたる|adult
+普遍|ふへん|遍=すみずみまで|いつでも どこでも、すべてに 当てはまる こと|□的な 真理を 求める。
+普及|ふきゅう|及=およぶ|広く 行きわたる こと|スマートフォンが 広く □した。
+普通|ふつう|通=とおる|どこにでも あり、めずらしく ない こと|□の 暮らしを 大切に する。
+普請|ふしん|請=たのむ|家を 建てたり 直したり する こと。もとは、寺が 広く 人々に 協力を たのんだ こと|家の □が 始まる。
+@享|キョウ|受ける・受けて 楽しむ|adult
+享受|きょうじゅ|受=うける|受け入れて、自分の ものとして 味わう こと|自然の めぐみを □する。
+享楽|きょうらく|楽=たのしむ|楽しみに ふける こと|□的な 生活を 改める。
+享有|きょうゆう|有=もつ|権利や 能力を、生まれながらに もっている こと|国民は 基本的人権を □する。
+享年|きょうねん|年=とし|亡くなった ときの 年齢。天から 受けた 年数と いう 意味から|祖父は □八十で 亡くなった。
+@緩|カン|ゆるい・ゆるめる|adult
+緩和|かんわ|和=やわらぐ|きびしさや はげしさを ゆるめる こと|規制を □する。
+緩急|かんきゅう|急=いそぐ|ゆるやかな ことと 急な こと|□を つけて ボールを 投げる。
+緩慢|かんまん|慢=おそい|動きが ゆっくりで おそい こと|寒さで ヘビの 動きが □に なる。
+緩衝|かんしょう|衝=つきあたる|ぶつかる 力を、間で やわらげる こと|箱に □材を つめる。
+弛緩|しかん|弛=たるむ|ゆるんで、しまりが なくなる こと|筋肉が □する。
+@逸|イツ|それる・すぐれる|adult
+逸脱|いつだつ|脱=ぬけ出す|決められた 範囲から はずれる こと|本来の 目的から □する。
+逸話|いつわ|逸=世に 知られて いない、話=はなし|世に あまり 知られて いない、おもしろい 話|偉人の □を 集めた 本を 読む。
+逸材|いつざい|材=才能の ある 人|とびぬけた 才能を もつ 人|十年に 一人の □と いわれる。
+秀逸|しゅういつ|秀=ひいでる|ほかより とびぬけて すぐれて いる こと|□な 作品が 賞を とる。
+散逸|さんいつ|散=ちる|まとまって いた ものが、ばらばらに なって なくなる こと|貴重な 資料が □した。
+@併|ヘイ|あわせる・ならべる|adult
+併用|へいよう|用=もちいる|二つ以上の ものを、いっしょに 使う こと|二種類の 薬を □する。
+合併|がっぺい|合=あわせる|二つ以上の 組織などが、一つに なる こと|二つの 町が □して 市に なった。
+併記|へいき|記=書きしるす|ならべて 書く こと|両方の 意見を □する。
+併発|へいはつ|発=おこる|同時に いくつかの ことが 起こる こと|かぜに 肺炎を □した。
+@偏|ヘン|かたよる|adult
+偏見|へんけん|見=見方|かたよった 見方|□を もたずに 人と 接する。
+偏食|へんしょく|食=たべる|好きな ものばかり 食べる こと|□を 直して、野菜も 食べる。
+偏在|へんざい|在=ある|ある 所に かたよって ある こと|富が 一部の 人に □する。
+不偏|ふへん|不=〜ない|かたよらない こと|□不党の 立場で 報道する。
+@懸|ケン|かける・つり下げる|adult
+懸命|けんめい|命=いのち|命を かける ほど、力の かぎり がんばる こと|□に 走って {間/ま}に 合った。
+懸賞|けんしょう|賞=ほうび|賞品や 賞金を かけて、応募を つのる こと|雑誌の □に 応募する。
+懸案|けんあん|案=考える ことがら|前から 問題に なり、まだ 解決して いない こと|長年の □が 解決した。
+懸垂|けんすい|垂=たれる|鉄棒などに ぶら下がり、体を 引き上げる 運動|鉄棒で □を 10{回/かい} する。
+@義|ギ|正しい すじみち・意味|adult
+意義|いぎ|意=意味|その ことが もつ 価値や 大切さ|参加する ことに □が ある。
+定義|ていぎ|定=さだめる|言葉の 意味を はっきり 定める こと|「直径」と いう 言葉を □する。
+義務|ぎむ|務=つとめ|しなければ ならない つとめ|納税は 国民の □だ。
+主義|しゅぎ|主=中心の|いつも 守って いる、考え方や 立場|「うそは つかない」が 父の □だ。
+同義|どうぎ|同=おなじ|意味が 同じで ある こと|「永遠」と「永久」は □語だ。
+@因|イン|もと・原因|adult
+要因|よういん|要=おもな|ものごとを 引き起こした、おもな 原因|成功の □を 分析する。
+因果|いんが|果=結果|原因と 結果|二つの 出来事の □関係を 調べる。
+起因|きいん|起=おこる|ある ことが もとに なって 起こる こと|事故は 操作の ミスに □する。
+勝因|しょういん|勝=かつ|勝った 原因|チームの □は、守りの 強さだ。
+誘因|ゆういん|誘=さそう|ある ことを さそい出す きっかけ|睡眠不足が 病気の □に なる。
+@相|ソウ|たがいに・すがた|adult
+相互|そうご|互=たがい|どちらの 側からも、たがいに 働きかける こと|□に 助け合う。
+相対|そうたい|対=くらべる|ほかの ものと くらべる ことで 成り立つ こと。反対は 絶対|「大きい」は □的な 言い方だ。
+真相|しんそう|真=まこと|ほんとうの 事情|事件の □を 明らかに する。
+様相|ようそう|様=ありさま|外に あらわれた ようす|争いは 複雑な □を 見せた。
+世相|せそう|世=よのなか|世の中の ありさま|流行語は □を 映す。
+`;
+/* ことわざ・四字熟語・慣用句・故事成語の 成り立ちと 使い方（ちしきカードの 表の言葉 → [成り立ち, 使い方]） */
+const K_WHY={
+"猿も 木から 落ちる":["木のぼりの 得意な 猿でも、落ちる ことが ある ことから","計算の 得意な 兄が たし算を まちがえるなんて、猿も 木から 落ちるだね。"],
+"石の上にも 三年":["冷たい 石でも、三年 すわり続ければ 温まる ことから","石の上にも 三年と 思って、ピアノを つづける。"],
+"馬の耳に 念仏":["馬に ありがたい 念仏を 聞かせても、意味が 分からない ことから","弟に いくら 注意しても、馬の耳に 念仏だ。"],
+"善は 急げ":["よいと 思った ことは、まよわず すぐに 始めようと いう 教え","善は 急げだ。今日から 早起きを しよう。"],
+"花より だんご":["花見で、花を 見るより だんごを 食べる ほうを 選ぶ ことから","きれいな 景色より 弁当とは、花より だんごだね。"],
+"灯台もと 暗し":["昔の 明かりの 台は、すぐ {下/した}が かげに なって 暗い ことから","さがして いた めがねが 頭の 上に あった。灯台もと 暗しだ。"],
+"急がば 回れ":["急ぐ ときほど、危ない 近道より、遠くても 安全な 道の ほうが 早く 着く ことから","急がば 回れで、まず 説明書を 読んだ。"],
+"ちりも 積もれば 山と なる":["とても 小さな ちりでも、積もり続ければ 山の ように なる ことから","毎日 10{円/えん}の 貯金でも、ちりも 積もれば 山と なる。"],
+"どんぐりの 背くらべ":["どんぐりは どれも 同じくらいの 大きさで、くらべても 差が ない ことから","どの 案も どんぐりの 背くらべで、決め手が ない。"],
+"情けは 人の ためならず":["人に 親切に すると、めぐりめぐって 自分に よい ことが 返ってくる、と いう 考えから","情けは 人の ためならずと いうから、進んで 手つだおう。"],
+"転ばぬ 先の つえ":["転んでからでは なく、転ぶ 前に つえを ついて おく ことから","転ばぬ 先の つえで、かさを 持って いこう。"],
+"泣きっ面に はち":["泣いて いる 顔を、さらに はちが さす ことから","転んだ うえに 雨まで 降って、泣きっ面に はちだ。"],
+"たなから ぼたもち":["たなから 落ちてきた ぼたもちが、ちょうど 口に 入る ような 幸運から","代わりに もらった 券が 当たるとは、たなから ぼたもちだ。"],
+"井の中の かわず 大海を 知らず":["井戸の 中に すむ かえるは、外に 広い 海が ある ことを 知らない ことから","全国大会に 出て、井の中の かわずだったと 気づいた。"],
+"能ある たかは つめを かくす":["えものを とるのが 上手な たかは、ふだん つめを かくして いる ことから","英語が 話せる ことを だまって いたとは、能ある たかは つめを かくすだね。"],
+"立つ鳥 あとを にごさず":["水鳥が 飛び立った あとの 水が、にごらず きれいな ことから","立つ鳥 あとを にごさずで、教室を そうじして 卒業した。"],
+"出る くいは 打たれる":["ならんだ くいの 中で、高く 出た ものは 打たれて そろえられる ことから","出る くいは 打たれると いうが、意見は はっきり 言おう。"],
+"焼け石に 水":["火で 熱く なった 石に、少しの 水を かけても 冷めない ことから","今から 1時間だけ 勉強しても、焼け石に 水だ。"],
+"百聞は 一見に しかず":["百回 聞くよりも、一回 見る ほうが まさる、と いう 意味。「しかず」は「およばない」","百聞は 一見に しかずだから、工場を 見学しよう。"],
+"えびで たいを つる":["小さな えびを えさに して、りっぱな たいを つる ことから","あめの お礼に ケーキを もらった。えびで たいを つったね。"],
+"一石二鳥":["一つの 石を 投げて、二羽の 鳥を 落とす ことから","歩いて 通えば、運動と 節約で 一石二鳥だ。"],
+"以心伝心":["「心を 以て 心に 伝える」と 読む。もとは 仏教の 言葉","ふたごは 以心伝心で、同時に 話し出した。"],
+"十人十色":["十人 いれば、十の 色が ある ように、みな ちがう ことから","好きな 食べ物は 十人十色だ。"],
+"一期一会":["「一期」は 一生、「一会」は 一度の 出会い","一期一会の 気持ちで お客を むかえる。"],
+"温故知新":["「故きを 温ねて 新しきを 知る」と 読む。故き＝昔の こと","昔の 道具から 新しい 製品を 考えた。温故知新だ。"],
+"自業自得":["自分の「{業/ごう}（行い）」の 結果を、自分で「得る」こと","ゲームばかりして テストが 悪かったのは 自業自得だ。"],
+"臨機応変":["その 時（機）に 臨んで、変化に 応じる こと","雨が 降ったので、臨機応変に 予定を 変えた。"],
+"弱肉強食":["弱い ものの 肉を、強い ものが 食べる こと","野生の 世界は 弱肉強食だ。"],
+"試行錯誤":["「試行」は ためして みる こと、「錯誤」は まちがい","試行錯誤して、よく 飛ぶ 紙飛行機を 作った。"],
+"起死回生":["死にそうな ものを 起こして、生き返らせる こと","起死回生の ホームランを 打った。"],
+"五里霧中":["五里四方に 広がる 深い 霧の 中に いる ことから。「五里霧」＋「{中/ちゅう}」","手がかりが なく、調査は 五里霧中だ。"],
+"半信半疑":["「半ば 信じ、半ば 疑う」と 読む","宝くじが 当たったと 聞いても、半信半疑だった。"],
+"大器晩成":["大きな 器は、できあがるまでに 長い 時間が かかる ことから","40{歳/さい}で 名を 上げた 大器晩成の 画家だ。"],
+"馬耳東風":["あたたかい 東風が ふいても、馬は 何も 感じない ことから。東風は 春の 風","何を 言っても、兄は 馬耳東風だ。"],
+"本末転倒":["木の 根もと（{本/もと}）と 枝の 先（末）が、逆さまに なる こと","勉強の ために 体を こわしては、本末転倒だ。"],
+"単刀直入":["一本の 刀を 持ち、一人で まっすぐ 敵の 中へ 切りこむ ことから","単刀直入に、理由を 聞いた。"],
+"針小棒大":["針ほどの 小さな ことを、棒の ように 大きく 言う ことから","うわさは 針小棒大に 伝わりやすい。"],
+"我田引水":["自分（我）の 田に だけ、水を 引き入れる ことから","自分の 係だけ 楽を する 案は、我田引水だ。"],
+"一朝一夕":["一つの 朝と 一つの 夕方。それほど 短い 時間の こと","外国語は 一朝一夕には 身に つかない。"],
+"異口同音":["異なる 口から、同じ 音（言葉）が 出る こと","みんなが 異口同音に「おいしい」と 言った。"],
+"□が 広い（知り合いが 多い）":["「顔」は 世間に 知られて いる こと。それが 広い 範囲に およぶ ことから","おじは 町で 顔が 広い。"],
+"□から 火が 出る（とても はずかしい）":["はずかしくて 顔が まっ赤に なり、火が 出る ように 熱く 感じる ことから","名前を まちがえて、顔から 火が 出る 思いを した。"],
+"□が 高い（じまんに 思う）":["得意な とき、顔を 上げて 鼻が 高く なるような ようすから","妹が 賞を もらい、わたしも 鼻が 高い。"],
+"□が 痛い（弱点を 言われて 聞くのが つらい）":["聞くと 耳が 痛く なる ように、つらく 感じる ことから","「早く ねなさい」と 言われると 耳が 痛い。"],
+"□に たこが できる（同じ 話を 何度も 聞かされる）":["「たこ」は、何度も こすれて かたく なった 皮ふ。耳に それが できるほど 聞く ことから","その 話は、耳に たこが できるほど 聞いた。"],
+"□が ない（とても 好きだ）":["よい 悪いを 見分ける「目」を なくすほど、夢中に なる ことから","母は あまい ものに 目が ない。"],
+"□が 軽い（ひみつを すぐ 話す）":["口が 軽く 動いて、言葉が すぐに 出て しまう ことから","口が 軽い 人には、ひみつを 話せない。"],
+"□を まく（すばらしさに おどろく）":["おどろいて 舌が 丸まり、声も 出ない ようすから","一年生の みごとな 演奏に 舌を まいた。"],
+"□が 立たない（強くて かなわない）":["かたくて、歯で かむ ことが できない ことから","あの チームは 強くて、歯が 立たない。"],
+"□を 長く する（今か 今かと 待つ）":["遠くを 見ようと、首を のばして 待つ ようすから","夏休みを 首を 長く して 待つ。"],
+"□を 落とす（がっかりする）":["力が ぬけて、肩が 下がる ようすから","試合に 負けて 肩を 落とした。"],
+"□を なでおろす（ほっと 安心する）":["安心して、手で 胸を なでる ようすから","さいふが 見つかり、胸を なでおろした。"],
+"□を 割る（本心を 打ち明ける）":["「腹」は 本心の ある 所。それを 開いて 見せる ことから","腹を 割って 話し合った。"],
+"□に あせを にぎる（はらはらする）":["きんちょうして、にぎった 手に あせが 出る ことから","手に あせを にぎる 接戦だった。"],
+"□が 下がる（心から 感心する）":["心から うやまうと、自然に 頭が 低く なる ことから","毎朝の そうじを 続ける 姿に 頭が 下がる。"],
+"□が 出る（予算を こえる）":["着物の すそから 足が はみ出る ようすから、と いう 説が ある。ほかの 説も ある","おみやげを 買いすぎて 足が 出た。"],
+"□を ひっぱる（じゃまを する）":["前に 進もうと する 人の 足を 引いて、進めなく する ことから","みんなの 足を ひっぱらない ように 練習する。"],
+"□が 棒に なる（歩きつかれる）":["つかれて、足が 棒の ように かたく なる ことから","一日中 歩いて 足が 棒に なった。"],
+"矛盾":["どんな 盾も つき通す 矛と、どんな 矛も 防ぐ 盾を 売る 商人が、「その 矛で その 盾を ついたら？」と 聞かれ、答えられなかった 話から","さっきの 話と 今の 話は 矛盾して いる。"],
+"蛇足":["蛇の 絵を かく 競争で、先に かけた 人が 足まで かき足して、負けて しまった 話から","最後の 一文は 蛇足だ。"],
+"推敲":["詩人が、「門を 推す」と「門を 敲く」の どちらに するか、何度も 考えた 話から","作文を 推敲して 仕上げる。"],
+"杞憂":["昔の 中国の「杞」と いう 国の 人が、天が 落ちて こないかと 心配した 話から","心配は 杞憂に 終わった。"],
+"漁夫の利":["シギと ハマグリが 争って 動けなく なり、通りかかった 漁師が 両方を つかまえた 話から","兄と 姉が 争う 間に、弟が 漁夫の利を 得た。"],
+"五十歩百歩":["戦いで 五十歩 にげた 者が、百歩 にげた 者を 笑った。しかし、にげた ことは 同じだ、と いう 話から","5{分/ふん}の ちこくも 10{分/ぷん}の ちこくも 五十歩百歩だ。"],
+"背水の陣":["川を うしろに して 陣を しき、にげ場の ない 兵が 必死に 戦って 勝った 話から","もう 負けられない。背水の陣で いどむ。"],
+"四面楚歌":["敵に 囲まれた 楚の 項羽が、四方から 楚の 歌を 聞き、味方まで 敵に ついたと おどろいた 話から","だれも 賛成して くれず、四面楚歌だ。"],
+"他山の石":["よその 山の つまらない 石でも、自分の 玉を みがくのに 使える、と いう 言葉から","友だちの 失敗を 他山の石と する。"],
+"呉越同舟":["敵どうしの 呉と 越の 人でも、同じ 舟で 嵐に あえば 助け合うだろう、と いう 話から","ライバルどうしが 同じ 組とは、呉越同舟だ。"],
+"塞翁が馬":["にげた 馬が よい 馬を つれて もどり、その 馬から 落ちた 息子は、けがの おかげで 戦争に 行かずに すんだ 話から","落ちこまないで。人生は 塞翁が馬だよ。"],
+"画竜点睛":["かべに かいた 竜に ひとみを かき入れると、竜が 天に のぼって いった 話から。「睛」は ひとみ","題名が ないとは、画竜点睛を 欠く。"],
+"登竜門":["流れの 急な「竜門」を のぼりきった こいは 竜に なる、と いう 言い伝えから","この 賞は 若い 作家の 登竜門だ。"],
+"圧巻":["昔の 中国の 試験で、いちばん よい 答案を、ほかの 答案の 上に のせた ことから","最後の 合唱は 圧巻だった。"]
+};
+/* ことばの木 専用の読み。語 よみ|語 よみ（1字だけの漢字は、となりが 漢字の時は 使わない） */
+const WD_YOMI="受験 じゅけん|短期 たんき|漢字 かんじ|広げ ひろげ|写真 しゃしん|地図 ちず|出典 しゅってん|出ます でます|慣用句 かんようく|身に みに|卒業 そつぎょう|前回 ぜんかい|直す なおす|直した なおした|正しく ただしく|1分 いっぷん|り方 りかた|い方 いかた|じ方 じかた|え方 えかた|数字 すうじ|お金 おかね|足りず たりず|つけ足す つけたす|かき足し かきたし|話し はなし|話さ はなさ|話せ はなせ|上げ あげ|下げ さげ|上がった あがった|上がって あがって|上がる あがる|上がり あがり|親しい したしい|変え かえ|水不足 みずぶそく|楽しむ たのしむ|楽しみ たのしみ|時こく じこく|えん足 えんそく|せい長 せいちょう|転ぶ ころぶ|得る える|得た えた|外国語 がいこくご|十人十色 じゅうにんといろ|一期一会 いちごいちえ|馬耳東風 ばじとうふう|背水の陣 はいすいのじん|登竜門 とうりゅうもん|五十歩百歩 ごじっぽひゃっぽ|五里霧中 ごりむちゅう|試行錯誤 しこうさくご|地めん じめん|荒れ地 あれち|一ばん いちばん|橋 はし|電話 でんわ|名高い なだかい|服 ふく|池 いけ|出入りする でいりする|出入り口 でいりぐち|ぶつ園 ぶつえん|ゆう園地 ゆうえんち|外 そと|一万人 いちまんにん|寺 てら|草 くさ|生える はえる|一年生 いちねんせい|大先ぱい だいせんぱい|四月 しがつ|明らか あきらか|芽 め|海面 かいめん|時 とき|百年後 ひゃくねんご|代金 だいきん|入場 にゅうじょう|会議 かいぎ|輸入品 ゆにゅうひん|品 しな|常識 じょうしき|見方 みかた|学級会 がっきゅうかい|結末 けつまつ|提案 ていあん|当てはまる あてはまる|何人 なんにん|三人 さんにん|主人公 しゅじんこう|野生 やせい|的 てき|大丈夫 だいじょうぶ|立体的 りったいてき|作物 さくもつ|標本 ひょうほん|配ったり くばったり|用紙 ようし|商品 しょうひん|自動車 じどうしゃ|品物 しなもの|鉄道 てつどう|会社 かいしゃ|業 ぎょう|紙飛行機 かみひこうき|飛行機 ひこうき|新せん しんせん|年間 ねんかん|調節 ちょうせつ|船長 せんちょう|港 みなと|勝つ かつ|水道 すいどう|横切る よこぎる|道路 どうろ|三日 みっか|記事 きじ|五月 ごがつ|車両 しゃりょう|祭り まつり|用件 ようけん|親 おや|特ちょう とくちょう|二人 ふたり|市長 しちょう|家具 かぐ|性格 せいかく|習う ならう|習った ならった|体力 たいりょく|引っこし ひっこし|所 ところ|ぞう庫 ぞうこ|室 しつ|災害 さいがい|行き来 いきき|小学生 しょうがくせい|牧ノ原 まきのはら|茶作り ちゃづくり|耕した たがやした|谷 たに|長方形 ちょうほうけい|立方体 りっぽうたい|立体 りったい|一辺 いっぺん|赤道 せきどう|一年中 いちねんじゅう|暑い あつい|地域 ちいき|材 ざい|駅 えき|背が せが|教育 きょういく|油断 ゆだん|程度 ていど|漁港 ぎょこう|会場 かいじょう|泡 あわ|中止 ちゅうし|器 うつわ|油 あぶら|勢い いきおい|注いだ そそいだ|家計 かけい|刀 かたな|火花 ひばな|散らす ちらす|一日中 いちにちじゅう|一日 いちにち|理科 りか|見出し みだし|章 しょう|聖書 せいしょ|見のがせ みのがせ|見積もる みつもる|見わたす みわたす|余る あまる|競技 きょうぎ|体験 たいけん|探検家 たんけんか|手間 てま|抜く ぬく|調子 ちょうし|見学 けんがく|出かけ でかけ|出ず でず|会 かい|活動 かつどう|足元 あしもと|具合 ぐあい|かご代 かごだい|代わり かわり|弱み よわみ|一歩目 いっぽめ|二歩目 にほめ|二の足 にのあし|二種類 にしゅるい|踏む ふむ|お坊さん おぼうさん|洗う あらう|洗い流した あらいながした|説 せつ|責める せめる|発言 はつげん|揚げ足 あげあし|鬼 おに|牧場 ぼくじょう|校庭 こうてい|竹 たけ|見立てて みたてて|町長 ちょうちょう|背中 せなか|野山 のやま|借りたい かりたい|年末 ねんまつ|額 ひたい|庭 にわ|植える うえる|小判 こばん|読まない よまない|害 がい|稲 いね|酸 さん|見聞き みきき|第一 だいいち|出来事 できごと|虹 にじ|大まか おおまか|一枚 いちまい|日曜日 にちようび|治療 ちりょう|希望 きぼう|悪天候 あくてんこう|登頂 とうちょう|見当 けんとう|導く みちびく|委員長 いいんちょう|友人 ゆうじん|流行語 りゅうこうご|語 ご|持ち主 もちぬし|遭難 そうなん|全員 ぜんいん|戦地 せんち|宇宙船 うちゅうせん|調査船 ちょうさせん|満 まん|干支 えと|一回り ひとまわり|一回 いっかい|祝う いわう|意識 いしき|放送 ほうそう|証人 しょうにん|公の おおやけの|場 ば|興奮 こうふん|言論 げんろん|朗読 ろうどく|戦後 せんご|省 しょう|返事 へんじ|高知 こうち|内 うち|記者 きしゃ|組織 そしき|犯人 はんにん|市内 しない|薬 くすり|化 か|改める あらためる|改めて あらためて|不公平 ふこうへい|暴力 ぼうりょく|決して けっして|方針 ほうしん|真理 しんり|人々 ひとびと|生活 せいかつ|年齢 ねんれい|年数 ねんすう|八十 はちじゅう|規制 きせい|本来 ほんらい|偉人 いじん|才能 さいのう|十年 じゅうねん|賞 しょう|貴重 きちょう|両方 りょうほう|接する せっする|富が とみが|一部 いちぶ|不党 ふとう|立場 たちば|報道 ほうどう|賞品 しょうひん|賞金 しょうきん|応募 おうぼ|雑誌 ざっし|長年 ながねん|鉄棒 てつぼう|参加 さんか|納税 のうぜい|事故 じこ|操作 そうさ|睡眠不足 すいみんぶそく|側 がわ|事情 じじょう|温まる あたたまる|早起き はやおき|景色 けしき|弁当 べんとう|近道 ちかみち|貯金 ちょきん|返って かえって|転んで ころんで|転んだ ころんだ|券 けん|大会 たいかい|上手 じょうず|英語 えいご|水鳥 みずとり|卒業 そつぎょう|冷めない さめない|百回 ひゃっかい|お礼 おれい|二羽 にわ|通えば かよえば|節約 せつやく|以て もって|十人 じゅうにん|十 じゅう|一期 いちご|一会 いちえ|故き ふるき|温ねて たずねて|製品 せいひん|機 き|臨んで のぞんで|肉 にく|試行 しこう|錯誤 さくご|五里四方 ごりしほう|霧 きり|五里霧 ごりむ|半ば なかば|宝くじ たからくじ|名を なを|東風 とうふう|枝 えだ|末 すえ|一本 いっぽん|敵 てき|針 はり|我 われ|田 た|係 かかり|楽 らく|世間 せけん|痛く いたく|皮ふ ひふ|丸まり まるまり|演奏 えんそう|夏休み なつやすみ|割って わって|接戦 せっせん|着物 きもの|盾 たて|矛 ほこ|商人 しょうにん|蛇 へび|競争 きょうそう|一文 いちぶん|詩人 しじん|門 もん|推す おす|敲く たたく|作文 さくぶん|杞 き|漁師 りょうし|五十歩 ごじっぽ|百歩 ひゃっぽ|者 もの|陣 じん|兵 へい|必死 ひっし|楚 そ|項羽 こうう|四方 しほう|味方 みかた|玉 たま|呉 ご|越 えつ|舟 ふね|嵐 あらし|組 くみ|息子 むすこ|行かず いかず|竜門 りゅうもん|竜 りゅう|睛 せい|題名 だいめい|作家 さっか|試験 しけん|答案 とうあん";
+/* となりの字で 読みが きまるもの：小テスト、3問、3回 */
+const WD_CTX=[["小(?=テ)","小","しょう"],["(?<=[0-9])問(?![一-鿿々])","問","もん"],["(?<=[0-9])回(?![一-鿿々り])","回","かい"]];
+const WD_DAY={2:"ふつか",3:"みっか",4:"よっか",5:"いつか",6:"むいか",7:"なのか",8:"ようか",9:"ここのか",10:"とおか",14:"じゅうよっか",20:"はつか",24:"にじゅうよっか"}, wdDay=n=>n===1?"あした":WD_DAY[n]?`{${n}日後/${WD_DAY[n]}ご}`:`${n}{日後/にちご}`;
+/* =====================================================
+   ことばの木・小テスト・まちがいノート
+   ・おぼえる：1つの漢字を 分けて考え、なかまの ことばへ 広げる（答えを 見る前に、まず 意味を よそうする）
+   ・小テスト：おぼえた ことば、読んだ文章、ちしきカード、まちがえた問題を、わすれかけたころに まぜて出す
+   ・まちがいノート：まちがえた問題を ためておき、日を あけて 3回 正しく答えたら 卒業
+===================================================== */
+const WD=[]; { let t; WD_SRC.trim().split("\n").forEach(L=>{ const f=L.split("|"); if(L[0]==="@"){ t={k:f[0].slice(1),y:f[1],m:f[2],lv:f[3],id:f[3]+"-"+f[0].slice(1),w:[]}; WD.push(t); return; }
+  const idm=L[0]==="*", w={t,idm,w:idm?f[0].slice(1):f[0],y:f[1],g:f[2],m:f[3],s:f[4]}; w.id="w."+t.id+"."+w.w.replace(/ /g,""); t.w.push(w); }); }
+const wdTrees=()=>({low:["low"],mid:["mid","low"],adult:["adult","mid"]})[S.level].flatMap(l=>WD.filter(t=>t.lv===l)), wdAll=()=>wdTrees().flatMap(t=>t.w);
+/* 読み：専用の読み → ちしきの読み → 本文の読み の順に つける */
+const wOut=(s,f)=>s.split(/(<ruby>.*?<\/ruby>)/).map((p,i)=>i%2?p:f(p)).join("");
+const W_YOMI=Object.fromEntries((WD_YOMI+"|"+WD.flatMap(t=>t.w).filter(w=>!w.idm&&w.w.length>1).map(w=>w.w+" "+w.y).join("|")).split("|").filter(Boolean).map(x=>x.split(" ")));
+WD_CTX.forEach(x=>{ W_YOMI[x[1]]=x[2]; });
+const W_NRE=new RegExp(["\\{.+?\\}",...WD_CTX.map(x=>x[0]),...Object.keys(W_YOMI).filter(k=>!WD_CTX.some(x=>x[1]===k)).sort((a,b)=>b.length-a.length).map(k=>(/^[一-鿿](?![一-鿿々])/.test(k)?"(?<![一-鿿々])":"")+k+(/(^|[^一-鿿々])[一-鿿]$/.test(k)?"(?![一-鿿々])":""))].join("|"),"g"), WT_C=new Map();
+const WT=s=>{ if(!WT_C.has(s)) WT_C.set(s,wOut(wOut(s.replace(W_NRE,m=>m[0]==="{"?moKana(...m.slice(1,-1).split("/")):moKana(m,W_YOMI[m])),KU),UI)); return WT_C.get(s); };
+const WK=(s,t)=>WT(s).replaceAll("＠",t.k); // もとの漢字には 読みを つけない（音も 訓も あるため）
+function wdRuby(w){ if(!w.idm) return `<ruby>${w.w}<rt>${w.y}</rt></ruby>`; const P=w.w.match(/[ぁ-ん ]+|[^ぁ-ん ]+/g), kana=p=>/[ぁ-ん]/.test(p), m=w.y.match(new RegExp("^"+P.map(p=>kana(p)?p.replace(/ /g,""):"(.+?)").join("")+"$")); let k=1; return P.map(p=>kana(p)?p:`<ruby>${p}<rt>${m[k++]}</rt></ruby>`).join(""); }
+function wdParts(w){ const g=w.g.split("、").map(x=>x.split("=")), o=[]; let r=w.w; while(r){ const h=g.find(x=>r.startsWith(x[0])); if(h) o.push({c:h[0],m:h[1],r:h[0]===w.t.k?1:0}), r=r.slice(h[0].length); else o.push({c:r[0],m:w.t.m,r:1}), r=r.slice(1); } return o; }
+const wdSum=w=>wdParts(w).map(p=>`<b>${p.c}</b>（${WT(p.m)}）`).join("＋"), wdFill=w=>WT(w.s).replace("□",`<mark>${wdRuby(w)}</mark>`);
+const kStage=id=>{ const s=S.know[id]; return !s?0:s[0]===0?1:s[0]<3?2:3; }, K_ST=["まだ","見た","おぼえかけ","身についた"]; // 3回 日を あけて 思い出せたら 身についた
+const WD_NG=["運輸 輸送","空輸 輸送","手に余る 手も足も出ない"].map(x=>x.split(" ")), wdNg=(a,b)=>{ const p=[a,b].map(x=>x.w.replace(/ /g,"")); return WD_NG.some(n=>n.includes(p[0])&&n.includes(p[1])); }; // どちらも 正解に なりうる組は いっしょに 出さない
+const wdSeen=t=>t.w.every(w=>S.know[w.id]);
+/* きょうの 木：きょうの なぞの 文章に 出てくる ことばが あれば、その木から */
+function wdToday(){
+  ensureDaily(); const has=S.plan.wd&&S.plan.wl===S.level&&WD.find(t=>t.id===S.plan.wd); if(has&&(S.plan.done.includes("drill")||S.plan.done.includes("word"))) return has;
+  const fresh=wdTrees().filter(t=>!wdSeen(t)); if(!fresh.length) return null; const x=todayNazo(), p=x?plainText(x.html).replace(/\s/g,""):"", hit=fresh.map(t=>[t,t.w.find(w=>!w.idm&&w.w.length>1&&p.includes(w.w))]).find(a=>a[1]), t=hit?hit[0]:fresh[0];
+  if(S.plan.wd!==t.id||S.plan.wl!==S.level){ S.plan.wd=t.id; S.plan.wl=S.level; S.plan.ww=hit?hit[1].w:null; save(); } return t;
+}
+/* ---------- 木の絵：下に もとの漢字、枝に なかまの ことば ---------- */
+const wdTree=t=>`<div class="wt"><div class="wt-c">${t.w.map(w=>`<span class="s${kStage(w.id)}">${wdRuby(w)}</span>`).join("")}</div><div class="wt-k"><b>${t.k}</b><small>${WT(t.m)}</small><small class="y">${WT("読み")}：${t.y}</small></div></div>`;
+const wdArt=t=>`<span class="wta"><b>${t.k}</b><span>${t.w.filter(w=>!w.idm).slice(0,4).map(w=>`<i class="s${kStage(w.id)}">${w.w}</i>`).join("")}</span></span>`;
+/* ---------- おぼえる：分けて → よそう → なかまの木 ---------- */
+function startWord(id){
+  const t=WD.find(x=>x.id===id)||wdToday(); if(!t) return go("know"); sfx("tap"); openPlay("#fff"); const tk=playToken, names=["分けて 考える","なかまの 木"], n=t.w.length, nw=t.w.filter(w=>!w.idm).length; let i=0; stepBar(names,0);
+  plBody().innerHTML=`<div class="wd-in"><b class="wd-r">${t.k}</b><div><p class="pl-ask">${WK(`「＠」は、「${t.m.replace(/（.*）/,"")}」と いう 字。`,t)}</p><p class="pl-note">${WT(`この 字の なかまを ${nw}つ${n>nw?`と、慣用句を ${n-nw}つ`:""}、分けて 考えます。`)}</p><p class="pl-note">${WT("読み")}：${t.y}</p><button class="big-btn" id="wd-go">はじめる</button></div></div>`;
+  const next=()=>{ if(tk!==playToken) return; const w=t.w[i++]; if(!w) return end(); const cs=shuffle([w,pick(t.w.filter(x=>x!==w&&x.idm===w.idm&&!wdNg(x,w)),1)[0]]);
+    plBody().innerHTML=`<div class="wl"><div class="wl-p"><p class="pl-note">${i} / ${n}</p>${w.idm?`<p class="wl-i">${wdRuby(w)}</p>`:`<div class="wps">${wdParts(w).map(p=>`<span class="${p.r?"r":""} ${p.c.length>2?"l3":""}"><b>${p.c}</b><small>${WT(p.m)}</small></span>`).join("<u>＋</u>")}</div>`}<div id="wl-a" aria-live="polite"></div></div><div><p class="kq-ask">${WT(w.idm?"どんな 意味？":"あわせると、どんな 意味？")}</p><div class="chips col">${cs.map(x=>`<button class="chip">${WT(x.m)}</button>`).join("")}</div><div id="wl-n"></div></div></div>`; window.scrollTo(0,0);
+    const bs=[...plBody().querySelectorAll(".chip")], good=bs[cs.indexOf(w)]; bs.forEach(b=>b.onclick=()=>{ lockButtons(b.parentNode); good.classList.add("good"); good.insertAdjacentHTML("beforeend",RED_O); if(b===good) sfx("correct"); else { sfx("wrong"); b.classList.add("bad"); }
+      $("wl-a").innerHTML=w.idm?`<p class="wl-y">${WT(w.g)}</p><p class="wl-s">${WT(w.s)}</p>`:`<p class="wl-w">${wdRuby(w)}</p><p class="wl-s">${wdFill(w)}</p>`; $("wl-n").innerHTML=`<button class="big-btn">${i<n?UI("つぎへ"):"木を 見る"}</button>`; $("wl-n").firstChild.onclick=()=>{ sfx("tap"); next(); }; $("wl-n").scrollIntoView({block:"nearest"}); });
+  };
+  const end=()=>{ const add=t.w.filter(w=>!S.know[w.id]).length; t.w.forEach(w=>{ if(!S.know[w.id]) S.know[w.id]=[0,isoToday()]; }); save(); stepBar(names,1); finishSession("word"); addXp(20); sfx("finish"); const td=homeTab==="today", nx=nextStep(true);
+    plBody().innerHTML=`<div class="res"><p class="kick">${WT(add?`なかまが ${add}こ ふえた`:"もう一度 たしかめた")}</p>${wdTree(t)}<div class="btns">${td&&nx?`<button class="big-btn" onclick="${nx.go}">${UI(`つぎは ${nx.name}`)}</button><button class="big-btn ghost" onclick="startTz('wd:${t.id}')">${WT("この ことばの 小テスト")}</button>`:`<button class="big-btn" onclick="startTz('wd:${t.id}')">${WT("小テストを する")}</button><button class="big-btn ghost" onclick="showScreen('screen-home')">もどる</button>`}</div></div>`; window.scrollTo(0,0); };
+  $("wd-go").onclick=()=>{ sfx("tap"); next(); };
+}
+/* 木の ページ：中身を ぜんぶ見せる */
+function openTree(id){
+  const t=WD.find(x=>x.id===id); sfx("tap"); openPlay("#fff"); plTop().innerHTML=`<button class="pl-quit" onclick="showScreen('screen-home')">もどる</button>`; const has=t.w.some(w=>S.know[w.id]);
+  plBody().innerHTML=`<div class="wd-p">${wdTree(t)}<div class="btns"><button class="big-btn" onclick="startWord('${id}')">${WT(has?"もう一度 分けて 考える":"分けて 考える")}</button>${has?`<button class="big-btn ghost" onclick="startTz('wd:${id}')">${WT("小テスト")}</button>`:""}</div><p class="wd-lg">${K_ST.map((n,i)=>`<span class="s${i}">${WT(n)}</span>`).join("")}</p>
+   <ul class="wd-l">${t.w.map(w=>`<li><b>${wdRuby(w)}</b><p>${WT(w.m)}</p><small>${w.idm?WT(w.g):wdSum(w)}</small><em>${w.idm?WT(w.s):wdFill(w)}</em></li>`).join("")}</ul></div>`; window.scrollTo(0,0);
+}
+/* ---------- まちがいノート ---------- */
+const MS_DAYS=[1,7]; // その日に 直す → あした → 7日後 → 卒業
+function missAdd(q,c,k){ if(!q||!c||c.length<3) return; const p=plainText(q), o=S.miss.find(m=>m.lv===S.level&&plainText(m.q)===p); if(o){ o.s=0; o.due=isoToday(); o.n++; } else S.miss.push({q,c:c.slice(0,3),k:k||"",lv:S.level,s:0,due:isoToday(),n:1}); if(S.miss.length>150) S.miss=S.miss.slice(-150); save(); }
+function missScore(m,ok){ if(!ok){ m.s=0; m.n++; m.due=addDays(isoToday(),1); } else if(m.due<=isoToday()){ m.s++; if(m.s>MS_DAYS.length){ S.miss=S.miss.filter(x=>x!==m); S.fixed++; } else m.due=addDays(isoToday(),MS_DAYS[m.s-1]); } save(); }
+const msAll=()=>S.miss.filter(m=>m.lv===S.level), msDue=()=>msAll().filter(m=>m.due<=isoToday());
+const kWeak=id=>{ const s=S.know[id]; return !!s&&s[0]<3&&((s[2]||0)>0||(s[0]===0&&id[0]+id[1]!=="w.")); }; // 1回でも まちがえて、まだ 身についていないもの
+const weakCards=()=>K_ALL.filter(c=>kWeak(c.id)), weakWords=()=>wdAll().filter(w=>kWeak(w.id)), wdDue=()=>wdAll().filter(w=>S.know[w.id]&&S.know[w.id][1]<=isoToday()).sort((a,b)=>S.know[a.id][1]<S.know[b.id][1]?-1:1);
+const missN=()=>msAll().length+weakCards().length+weakWords().length;
+function missBody(m){ const t=TEXTS[m.lv].find(x=>plainText(x.title)===m.k); if(t) return textOf(t).html; const i=MORI.findIndex(x=>MO_TEXT[x.id]&&plainText(MT(MO_TEXT[x.id].t[m.lv].h))===m.k); return i<0?"":MO_TEXT[MORI[i].id].t[m.lv].b.split("｜").map(p=>`<p>${MT(p)}</p>`).join(""); }
+/* ---------- 小テストの 問題 ---------- k=種類 t=出どころ h=問題 ask=聞き方 c=選択肢（先頭が正解） why=解説 on=記録 ln=[問い,答え] */
+const kWhy=c=>{ const y=K_WHY[c.q]; return y?`<p>${WT(y[0])}</p><p class="ex">${WT(y[1])}</p>`:""; };
+function qWord(w){
+  const same=t=>t.w.filter(x=>x.idm===w.idm&&x!==w&&!wdNg(x,w)), a=same(w.t), ds=a.length>1?pick(a,2):a.concat(pick(wdAll().filter(x=>x.idm&&x.t!==w.t&&x.m!==w.m),2-a.length));
+  return {k:"ことば",h:w.idm?`<p class="tz-s">${WT(w.m)}</p>`:`<p class="tz-s">${WT(w.s).replace("□",'<i class="tz-b">？</i>')}</p><p class="tz-h">${WT(w.m)}</p>`,ask:WT(w.idm?"この 意味の 言い方は？":"？に 入る ことばは？"),c:[w,...ds].map(wdRuby),why:w.idm?`<p>${WT(w.g)}</p><p class="ex">${WT(w.s)}</p>`:`<p>${wdSum(w)}</p>`,stay:w.idm&&kStage(w.id)<2,on:ok=>kScore(w,ok),ln:[WT(w.m),wdRuby(w)]};
+}
+const qCard=c=>{ const cs=kChoices(c); return {k:WT(c.d.sub),t:KU(c.d.name),h:`<div id="kq-c">${kCard(c,false)}</div>`,show:()=>{ $("kq-c").innerHTML=kCard(c,true); },two:1,ask:KU(c.ask),c:[c.a,...cs.filter(x=>x!==c.a)].map(kTxt),why:kWhy(c),stay:!!K_WHY[c.q]&&kStage(c.id)<2,on:ok=>kScore(c,ok),ln:[kTxt(c.q),kTxt(c.a)]}; };
+const qMiss=m=>({k:WT("まちがい直し"),t:UI(m.k),h:`<p class="tz-s n">${autoRuby(m.q)}</p>`,ask:"",c:m.c.map(x=>autoRuby(x)),src:()=>missBody(m),on:ok=>missScore(m,ok),ln:[autoRuby(m.q),autoRuby(m.c[0])]});
+function qText(e){ const t=TEXTS[e.lv].find(x=>plainText(x.title)===e.k), r=[], b=()=>textOf(t).html; return pick(t.quiz,2).map(q=>{ const Q=deco(plainText(q.q),t), C=q.c.map(c=>deco(plainText(c),t)); return {k:UI("読んだ 文章"),t:deco(e.k,t),h:`<p class="tz-s n">${autoRuby(Q)}</p>`,ask:"",c:C.map(x=>autoRuby(x)),src:b,on:ok=>{ if(!ok) missAdd(Q,C,e.k); r.push(ok); if(r.length===2){ e.step=r.every(Boolean)?Math.min(e.step+1,SRS_DAYS.length-1):0; e.due=addDays(isoToday(),SRS_DAYS[e.step]); save(); } },ln:[autoRuby(Q),autoRuby(C[0])]}; }); }
+const TZ_N=8, tzCount=()=>msDue().length+wdDue().length+srsDue().length*2+kDue(K_ALL).length;
+const tzSize=()=>{ const a=Math.min(msDue().length,3)+(srsDue().length?2:0); return a+Math.min(TZ_N-a,wdDue().length+kDue(K_ALL).length); }; // きょう 1回で 出る 問題の 数
+function tzDue(){ // まちがい → 読んだ文章 → ことばと カード。まぜて出す
+  const L=shuffle(msDue()).slice(0,3).map(qMiss); pick(srsDue(),1).forEach(e=>L.push(...qText(e))); const c=wdDue(), d=kDue(K_ALL).sort((a,b)=>S.know[a.id][1]<S.know[b.id][1]?-1:1), r=TZ_N-L.length, nw=Math.min(c.length,Math.max(Math.ceil(r*.6),r-d.length));
+  return shuffle(L.concat(c.slice(0,nw).map(qWord),d.slice(0,r-nw).map(qCard)));
+}
+const TZ_R=["ことば","社会","理科","国語","算数"], tzPool=k=>k==="ことば"?wdAll().filter(w=>S.know[w.id]):K_ALL.filter(c=>c.d.sub===k);
+function startTz(key){
+  let L; if(key==="due") L=tzDue(); else if(key==="miss") L=shuffle(shuffle(msAll()).sort((a,b)=>a.due<b.due?-1:1).slice(0,5).map(qMiss).concat(shuffle(weakWords()).slice(0,4).map(qWord),shuffle(weakCards()).slice(0,4).map(qCard))).slice(0,TZ_N);
+  else if(key.startsWith("wd:")) L=shuffle(WD.find(t=>t.id===key.slice(3)).w).map(qWord); else { const p=tzPool(key), a=shuffle(p.filter(c=>S.know[c.id])), b=shuffle(p.filter(c=>!S.know[c.id])); L=shuffle(a.concat(b).slice(0,10)).map(key==="ことば"?qWord:qCard); }
+  if(!L.length) return showScreen("screen-home"); sfx("tap"); openPlay("#fff"); kPre(key==="ことば"||key.startsWith("wd:")?[]:kDue(K_ALL).slice(0,8)); tzRun(L,key);
+}
+function tzRun(L,key){
+  const tk=playToken, q=L.slice(), first=new Map(), n=L.length;
+  const next=()=>{ if(tk!==playToken) return; const x=q.shift(); if(!x) return tzEnd(L,first,key); const again=first.has(x), cs=shuffle(x.c.map((h,i)=>({h,ok:i===0})));
+    plTop().innerHTML=`${quitBtn}<div class="tz-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${first.size}"><i style="width:${first.size/n*100}%"></i></div><b class="tz-n">${again?UI("もう一度"):`${first.size+1} / ${n}`}</b>`;
+    plBody().innerHTML=`<div class="tz ${x.two?"two":""}"><div><p class="tz-k"><b>${x.k}</b>${x.t||""}</p>${x.h}</div><div>${x.ask?`<p class="kq-ask">${x.ask}</p>`:""}<div class="chips col">${cs.map(c=>`<button class="chip">${c.h}</button>`).join("")}</div><div id="tz-a" aria-live="polite"></div></div></div>`; window.scrollTo(0,0);
+    const bs=[...plBody().querySelectorAll(".chip")]; bs.forEach((b,i)=>b.onclick=()=>{ const ok=cs[i].ok, g=bs[cs.findIndex(c=>c.ok)]; lockButtons(b.parentNode); g.classList.add("good"); g.insertAdjacentHTML("beforeend",RED_O); if(x.show) x.show(); if(!again){ first.set(x,ok); x.on(ok); }
+      if(ok) sfx("correct"); else { sfx("wrong"); b.classList.add("bad"); x.r=(x.r||0)+1; if(x.r<3) q.push(x); } const src=!ok&&x.src?x.src():"";
+      $("tz-a").innerHTML=(x.why?`<div class="tz-w">${x.why}</div>`:"")+(src?`<details class="tz-d"><summary>${UI("本文で たしかめる")}</summary><div>${src}</div></details>`:"")+(ok&&!x.stay?"":`<button class="big-btn">${UI("つぎへ")}</button>`); const nb=$("tz-a").querySelector(".big-btn"); if(nb){ nb.onclick=()=>{ sfx("tap"); next(); }; nb.scrollIntoView({block:"nearest"}); } else later(next,x.why?1500:900); });
+  }; next();
+}
+function tzEnd(L,first,key){
+  const ok=L.filter(x=>first.get(x)).length, n=L.length, all=ok===n; if(key!=="due"&&key!=="miss") S.tz[S.level+key]={o:ok,n,d:isoToday()}; save(); finishSession("quiz"); addXp(10+ok*3); sfx("finish"); if(all) confetti(50); plTop().innerHTML=quitBtn; const left=key==="due"?tzCount():0;
+  plBody().innerHTML=`<div class="res">${all?hanamaru():""}<div class="num">${ok}<small> / ${n}<ruby>問<rt>もん</rt></ruby></small></div><p class="say">${WT(all?"ぜんぶ 1回で 答えられました。":"まちがえた ものは、あした もう一度 出ます。")}${left?`<br>${WT(`きょうの ぶんは、あと ${left}問。`)}`:""}</p>${afterBtns(left?"startTz('due')":key==="due"?"go('know')":`startTz('${key}')`,left?"つづける":key==="due"?"ちしきを 見る":"もう1回")}
+   <ul class="kend">${L.map(x=>`<li class="${first.get(x)?"ok":""}"><i>${first.get(x)?"○":UI("もう一度")}</i><span>${x.ln[0]}</span><b>${x.ln[1]}</b></li>`).join("")}</ul></div>`; window.scrollTo(0,0);
+}
+/* ---------- ちしきの ページ：おぼえる／小テスト ---------- */
+let kSeg="learn"; const setKseg=k=>{ kSeg=k; sfx("tap"); renderKnow(); };
+const tzLine=()=>{ const a=[[msDue().length,"まちがえた 問題"],[wdDue().length,"ことば"],[srsDue().length,"読んだ 文章"],[kDue(K_ALL).length,"ちしきカード"]].filter(x=>x[0]); return a.map(x=>x[1]).join("・"); };
+const tzArt=()=>`<ol class="tzs">${[["きょう","直す"],["あした","もう一度"],[wdDay(7),"もう一度"]].map(([d,s],i)=>`<li><i>${i+1}</i><b>${WT(d)}</b><small>${WT(s)}</small></li>`).join("")}<li class="g"><i>${hanamaru()}</i><b>${WT("卒業")}</b><small>${WT("身についた")}</small></li></ol>`;
+const kzHtml=()=>{ const n=tzCount(); return `<div class="kz" role="tablist">${[["learn","おぼえる","分けて・見て、なかまを 知る"],["test","小テスト",n?`きょうは ${tzSize()}問`:"はんいを えらんで 10問"]].map(([k,a,b])=>`<button role="tab" aria-selected="${kSeg===k}" onclick="setKseg('${k}')"><b>${WT(a)}</b><small>${WT(b)}</small></button>`).join("")}</div>`; };
+const wdTiles=()=>`<div class="tiles kn-tiles">${wdTrees().map(t=>{ const n=t.w.filter(w=>kStage(w.id)>1).length; return `<button class="tile" onclick="openTree('${t.id}')">${wdArt(t)}<b>${WK("「＠」の なかま",t)}</b><small>${WT(t.m)}</small><span class="meter"><i style="width:${n/t.w.length*100}%"></i></span></button>`; }).join("")}</div>`;
+const wdHero=()=>{ const t=wdToday(); return `<section class="kh"><p class="kick">${WT("ことばの 木")}</p><h2>${t?WK(`「＠」が 分かると、<br>${t.w.length}つ 分かる`,t):WT("ぜんぶの 木を 見た")}</h2><div class="kh-a">${wdArt(t||wdTrees()[0])}</div><p>${WT("漢字を 分けて 考えて、なかまの ことばや 慣用句へ 広げます。")}</p><button class="big-btn" onclick="${t?"startWord()":"setKseg('test')"}">${t?"はじめる":WT("小テストへ")}</button></section>`; };
+function tzPage(){
+  const n=tzCount(), ms=msAll(), wk=[...weakWords().map(qWord),...weakCards().map(qCard)], N=ms.length+wk.length, dots=k=>`<span class="ms-d" role="img" aria-label="あと ${3-k}回で 卒業">${[0,1,2].map(i=>`<i class="${i<k?"ok":""}"></i>`).join("")}</span>`, row=(k,q,a,d)=>`<li><small>${k}</small><p>${q}</p>${dots(d)}<details><summary>${WT("答えを 見る")}</summary><b>${a}</b></details></li>`;
+  const rows=ms.map(m=>row(UI(m.k),autoRuby(m.q),autoRuby(m.c[0]),m.s)).concat([...weakWords().map(w=>row("ことば",WT(w.m),wdRuby(w),S.know[w.id][0])),...weakCards().map(c=>row(KU(c.d.name),kTxt(c.q),kTxt(c.a),S.know[c.id][0]))]);
+  const cnt=L=>[1,2,3].map(s=>L.filter(x=>kStage(x.id)===s).length), nx=[...S.miss.filter(m=>m.lv===S.level).map(m=>m.due),...wdAll().concat(K_ALL).map(x=>(S.know[x.id]||[])[1]),...S.srs.filter(x=>x.lv===S.level).map(x=>x.due)].filter(d=>d>isoToday()).sort()[0];
+  return `<div class="hero2"><div class="hero-t"><p class="kick">${WT("きょうの 小テスト")}</p><h1 class="m">${n?WT(`${tzSize()}問、おぼえてるかな？`):WT("きょうの ぶんは おわり")}</h1><p class="sub">${n?WT(`${tzLine()}から 出ます。わすれかけた ころに 思い出すと、長く おぼえて いられます。`):nx?WT(`つぎの 小テストは ${wdDay(dayGap(isoToday(),nx))}。はんいを えらべば、いまも できます。`):WT("文章を 読んだり ことばを おぼえたり すると、ここに 問題が 出ます。")}</p>${n?`<button class="big-btn go" onclick="startTz('due')">はじめる</button>`:""}</div><div class="hero-a">${tzArt()}</div></div>
+  <h2 class="kz-h">${WT("まちがいノート")}<small>${WT(`のこり ${N}問　卒業 ${S.fixed}問`)}</small></h2>${N?`<p class="d">${WT("日を あけて 3回 正しく 答えると、卒業です。")}</p><button class="big-btn ms-b" onclick="startTz('miss')">${WT("いま 直す")}</button><ul class="ms">${rows.slice(0,6).join("")}</ul>${rows.length>6?`<details class="ms-m"><summary>${WT(`のこりの ${rows.length-6}問も 見る`)}</summary><ul class="ms">${rows.slice(6,60).join("")}</ul></details>`:""}`:`<p class="d">${WT("まちがえた 問題が、ここに たまります。いまは 0問です。")}</p>`}
+  <h2 class="kz-h">${WT("はんいを えらんで 10問")}</h2><div class="tzr">${TZ_R.map(k=>{ const p=tzPool(k), r=S.tz[S.level+k], ok=p.length>=3; return `<button ${ok?`onclick="startTz('${k}')"`:`onclick="setKseg('learn')"`}><b>${k==="ことば"?k:KSUBR[k]}</b><small>${ok?r?WT(`前回 ${r.o} / ${r.n}問`):WT("まだ やって いない"):WT("さきに おぼえよう")}</small></button>`; }).join("")}</div>
+  <h2 class="kz-h">${WT("おぼえぐあい")}</h2><p class="wd-lg">${[1,2,3].map(i=>`<span class="s${i}">${WT(K_ST[i])}</span>`).join("")}</p><ul class="kst">${TZ_R.map(k=>{ const L=k==="ことば"?wdAll():K_ALL.filter(c=>c.d.sub===k), c=cnt(L); return `<li><b>${k==="ことば"?k:KSUBR[k]}</b><span>${[3,2,1].map(s=>`<i class="s${s}" style="width:${c[s-1]/L.length*100}%"></i>`).join("")}</span><small>${WT("身についた")} ${c[2]} / ${L.length}</small></li>`; }).join("")}</ul>`;
+}
+Object.assign(window,{startWord,openTree,startTz,setKseg});
+/* =====================================================
+   プレイヤーの 画面：えらぶ・ふやす・名前を 直す・けす
+===================================================== */
+const PL_C=["#1b2ae8","#0f8a57","#c2410c","#b4237a","#6d3fc4","#0b7285","#8a5a00","#475569"], plEsc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const plMe=()=>plRead().list.find(x=>x.id===PID), plAva=x=>`<i class="ava" style="--c:${PL_C[x.c%PL_C.length]}" aria-hidden="true">${plEsc((/^プレイヤー(\d+)$/.exec(x.n)||[])[1]||[...x.n][0]||"？")}</i>`;
+const plLeft=x=>{ const n=Math.min(7,Math.max(1,Math.ceil((PL_KEEP-(Date.now()-x.at))/864e5))); return `<ruby>${n}日<rt>${["いちにち","ふつか","みっか","よっか","いつか","むいか","なのか"][n-1]}</rt></ruby>`; };
+const plNext=()=>{ const p=plRead(); let k=p.list.length+1; while(p.list.some(x=>x.n==="プレイヤー"+k)) k++; return "プレイヤー"+k; };
+function plChip(){ const m=plMe(); $("pl-chip").hidden=!m; if(m) $("pl-chip").innerHTML=`${plAva(m)}<b>${plEsc(m.n)}</b>`, $("pl-chip").setAttribute("aria-label",m.n+"。プレイヤーを かえる"); }
+const plData=id=>id===PID&&!plOff?S:plGet(plKey(id))||{};
+const plTree=d=>{ const g=typeof d.mg==="number"?d.mg:0; return `${MORI[Math.floor(g/3)%MORI.length].n}　${WT("木")} ${d.mori||0}本`; };
+const plToday=d=>!!(d.plan&&d.plan.day===todayStr()&&["drill","game","read"].every(k=>(d.plan.done||[]).includes(k)));
+/* 人を かえる：ページを 読み直して、前の人の とちゅうの画面や 時計が 残らないようにする */
+function plSwitch(id){ sfx("tap"); if(id===PID&&!plOff) return S.level?showScreen("screen-home"):plStart(); save(); plOff=true; plSes("yomu_new",null); plEdit(p=>{ p.cur=id; }); plSes("yomu_ok","1"); location.reload(); }
+function plAdd(){ sfx("tap"); save(); plOff=true; const p=plEdit(p=>{ p.seq=Math.max(p.seq||1,...p.list.concat(p.trash).map(x=>+x.id))+1; }); plSes("yomu_new",String(p.seq)); location.reload(); }
+function plBack(){ plSes("yomu_new",null); location.reload(); }
+function whoScreen(edit,launch){ // launch：ひらいた ときは、かならず だれかを えらぶ
+  const p=plRead(), back=!plOff&&S.level&&!launch; openPlay("#fff"); plTop().innerHTML=edit?`<button class="pl-quit" onclick="whoScreen()">もどる</button>`:back?`<button class="pl-quit" onclick="showScreen('screen-home')">もどる</button>`:"";
+  const t=p.trash.slice().sort((a,b)=>b.at-a.at);
+  plBody().innerHTML=`<div class="who"><h2>${WT(edit?"だれを 直す？":"だれが やる？")}</h2><div class="who-g">${p.list.map(x=>{ const d=plData(x.id), in1=`${plAva(x)}<b>${plEsc(x.n)}</b><small>${d.level?LEVELS[d.level].name:"はじめて"}</small><small>${plTree(d)}</small>`;
+    return edit?`<div class="who-c">${in1}<span class="who-e"><button onclick="plForm('${x.id}')">${WT("名前を 直す")}</button>${p.list.length>1?`<button class="del" onclick="plAsk('${x.id}')">けす</button>`:""}</span></div>`
+      :`<button class="who-c ${x.id===PID&&!plOff?"now":""}" onclick="plSwitch('${x.id}')">${in1}${plToday(d)?`<em>${hanamaru()}きょう できた</em>`:""}</button>`; }).join("")}${!edit&&p.list.length<PL_MAX?`<button class="who-c add" onclick="plAdd()"><i class="ava">＋</i><b>ふやす</b><small>${WT("新しい 人の きろくを つくる")}</small></button>`:""}</div>
+   ${edit?`${p.list.length<2?`<p class="pl-note">${WT("ひとりだけの ときは、けせません。")}</p>`:""}`:`<button class="link" onclick="whoScreen(true)">${WT("名前を 直す・けす")}</button>`}
+   ${t.map(x=>`<p class="who-t">${WT("けした")}「${plEsc(x.n)}」は、${WT("あと")} ${plLeft(x)} ${WT("もどせます。")}<button class="link" onclick="plUndo('${x.id}')">もどす</button></p>`).join("")}</div>`; window.scrollTo(0,0);
+}
+const plCols=c=>`<div class="who-s" role="radiogroup" aria-label="いろ">${PL_C.map((x,i)=>`<button type="button" role="radio" aria-checked="${i===c}" aria-label="いろ ${i+1}" style="--c:${x}" data-c="${i}"></button>`).join("")}</div>`;
+const plWire=root=>root.querySelectorAll(".who-s button").forEach(b=>b.onclick=()=>{ root.querySelectorAll(".who-s button").forEach(x=>x.setAttribute("aria-checked",x===b)); sfx("tap"); });
+const plCol=root=>+(root.querySelector('.who-s [aria-checked="true"]')||{dataset:{c:0}}).dataset.c;
+/* 名前を 読みとる。おなじ名前が いたら 知らせて、すすまない */
+function plName(el,err,id,def){ const n=[...el.value.replace(/\s+/g," ").trim()].slice(0,8).join("")||def; if(plRead().list.some(x=>x.id!==id&&x.n===n)){ err.innerHTML=WT("おなじ 名前の 人が います。ほかの 名前に してね。"); el.focus(); return null; } return n; }
+function plForm(id){
+  const x=plRead().list.find(x=>x.id===id); if(!x) return whoScreen(); sfx("tap"); plTop().innerHTML=`<button class="pl-quit" onclick="whoScreen(true)">もどる</button>`;
+  plBody().innerHTML=`<div class="who form"><h2>${WT("名前と いろ")}</h2><label for="pl-n">${WT("名前")}</label><input id="pl-n" class="who-i" maxlength="8" autocomplete="off" value="${plEsc(x.n)}"><p class="who-x" id="pl-x" role="alert"></p>${plCols(x.c)}<button class="big-btn" id="pl-ok">これに する</button></div>`; plWire(plBody());
+  $("pl-ok").onclick=()=>{ const n=plName($("pl-n"),$("pl-x"),id,x.n); if(!n) return; const c=plCol(plBody()); plEdit(p=>{ const y=p.list.find(y=>y.id===id); if(y) y.n=n, y.c=c; }); plChip(); whoScreen(); };
+}
+function plAsk(id){
+  const x=plRead().list.find(x=>x.id===id), d=plData(id), k=Object.values(d.know||{}).filter(v=>v[0]>=3).length; sfx("tap"); plTop().innerHTML="";
+  plBody().innerHTML=`<div class="who form">${plAva(x)}<h2>「${plEsc(x.n)}」${WT("を")}<br>${WT("けしますか？")}</h2><p class="who-w">${WT("この 人の きろくも、いっしょに 消えます。")}</p><ul class="who-l"><li>れんぞく ${d.streak||0}日</li><li>${plTree(d)}</li><li>${WT("身についた ことば・カード")} ${k}こ</li></ul><p class="pl-note">${WT("まちがえて けしても、{7日/なのか}の あいだは もどせます。")}</p><div class="btns"><button class="big-btn ghost" onclick="whoScreen(true)">けさない</button><button class="big-btn del" id="pl-del">けす</button></div></div>`; window.scrollTo(0,0);
+  $("pl-del").onclick=()=>{ if(plRead().list.length<2) return whoScreen(); if(id===PID) plOff=true; plEdit(p=>{ const y=p.list.find(y=>y.id===id); p.list=p.list.filter(y=>y.id!==id); if(y) p.trash.push({...y,at:Date.now()}); if(p.cur===id) p.cur=p.list[0].id; }); plChip(); whoScreen(); };
+}
+function plUndo(id){ plEdit(p=>{ const y=p.trash.find(y=>y.id===id); if(!y||p.list.length>=PL_MAX) return; p.trash=p.trash.filter(z=>z.id!==id); let n=y.n,k=2; while(p.list.some(z=>z.n===n)) n=[...y.n].slice(0,7).join("")+k++; p.list.push({id,n,c:y.c}); }); if(id===PID) plOff=false; plChip(); sfx("tap"); whoScreen(); }
+/* はじめの画面：名前・いろ・レベルを きめる */
+function plStart(){
+  const m=plMe(), n=m?m.n:plNext(), c=m?m.c:plRead().list.length%PL_C.length;
+  $("st-who").innerHTML=`${plAdding?`<button class="pl-quit" onclick="plBack()">もどる</button>`:""}<label for="st-n">${WT("名前")}</label><input id="st-n" class="who-i" maxlength="8" autocomplete="off" placeholder="${plEsc(n)}" value="${m&&!/^プレイヤー/.test(m.n)?plEsc(m.n):""}"><p class="who-x" id="st-x" role="alert"></p>${plCols(c)}<p class="pl-note">${WT("名前と きろくは、この パソコンや タブレットの 中だけに のこります。")}</p>`; plWire($("st-who")); renderStart(); showScreen("screen-start");
+}
+function plRegister(){ const m=plMe(), n=plName($("st-n"),$("st-x"),PID,m?m.n:plNext()); if(!n) return false; const c=plCol($("st-who")); plEdit(p=>{ const y=p.list.find(y=>y.id===PID); if(y) y.n=n, y.c=c; else p.list.push({id:PID,n,c}); p.cur=PID; p.seq=Math.max(p.seq||1,+PID); }); plSes("yomu_new",null); plOff=false; plChip(); return true; }
+/* しばらく はなれて もどったら、だれが やるかを もう一度 きく（まちがえて ほかの 人の きろくに 入れないように） */
+let plAway=0; document.addEventListener("visibilitychange",()=>{ if(document.hidden) plAway=Date.now(); else if(plAway&&Date.now()-plAway>20*6e4&&currentScreen==="screen-home"&&plRead().list.length>1) whoScreen(); });
+Object.assign(window,{whoScreen,plSwitch,plAdd,plBack,plForm,plAsk,plUndo});
 
 /* ---------------- 初期化 ---------------- */
 function init(){
   applyFurigana();
-  renderHud();
-  if(S.level){
+  renderHud(); plChip();
+  if(plRead().list.length>1&&!plAdding&&!plPicked){ startSel=S.level; whoScreen(false,true); }
+  else if(S.level){
     startSel = S.level;
     showScreen("screen-home");
   }else{
-    renderStart();
-    showScreen("screen-start");
+    plStart();
   }
 }
 init();
