@@ -728,6 +728,10 @@ ruby{ruby-align:center;}
 .wu-a u{text-decoration:none;} .wu-a .a-st{display:grid; grid-template-columns:repeat(3,26cqw); grid-auto-rows:26cqw; place-items:center;} .a-st u{width:6cqw; height:6cqw; border-radius:50%; background:#b9c5f2;} .a-st u.on{width:24cqw; height:24cqw; background:var(--marker); display:grid; place-content:center; font-size:14cqw; line-height:1;} .wu-a .a-n{display:grid; grid-template-columns:repeat(3,25cqw); grid-auto-rows:25cqw; gap:4cqw;} .a-n u{display:grid; place-content:center; background:#eef2ff; border-radius:5cqw; font-weight:800; font-size:14cqw;} .a-n:not(.o) u:nth-child(2){background:var(--marker);} .wu-a .w b{font-weight:800; white-space:nowrap; font-size:calc(82cqw/max(var(--n),3));}
 @media (max-width:900px){ .wu-f{height:44vh;} .wu-w{height:27vh;} .wu-g{gap:8px;} .wu-g.n12{grid-template-columns:repeat(4,minmax(0,20vw));} .wu-ch{gap:8px; grid-template-columns:repeat(3,minmax(0,1fr));} .wu-ch.long{grid-template-columns:1fr;} .wu-ch.long .chip{min-height:58px;} .wu-q:has(.long){min-height:190px;} .wu-ch .chip{min-height:78px; padding:8px 2px; font-size:clamp(15px,4.6vw,22px);} .wu-a,.wu-a.n3{max-width:300px; margin:0 auto;} .wu-a.n2{max-width:230px;} .wu-a figure>div{border-radius:16px;} .wu-a figcaption{font-size:14px; margin-top:4px;} .wu-ws li{font-size:18px; padding:6px 14px;} .path small{white-space:nowrap;} }
 .pl-ask:has(+ .wu-f,+ .wu-g,+ .wu-w){word-break:keep-all; overflow-wrap:anywhere; text-wrap:balance;} @media (max-width:900px){.pl-ask:has(+ .wu-f,+ .wu-g,+ .wu-w){font-size:22px; margin-bottom:16px;}}
+/* 横901〜1120pxでは 上のメニューを少しつめて、1行におさめる */
+#tabs button{white-space:nowrap;} @media (min-width:901px) and (max-width:1120px){#tabs{margin-left:4px; gap:0;} #tabs button{padding:0 11px; gap:6px; font-size:16px;}}
+@media (min-width:901px) and (max-width:980px){#tabs button svg{display:none;}} @media (max-width:900px){.hud-logo{min-width:0; white-space:nowrap;} .streak-chip{white-space:nowrap;}}
+@media (max-width:420px){.hud-logo{font-size:17px;}}
 </style>
 </head>
 <body>
