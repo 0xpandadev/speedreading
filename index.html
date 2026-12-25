@@ -440,23 +440,6 @@ button:focus-visible,a:focus-visible,input:focus-visible+.knob{outline:4px solid
 .st-right{padding:clamp(24px,5vw,72px); display:flex; flex-direction:column; justify-content:center; max-width:620px;}
 .level-card{border:2px solid var(--ink); box-shadow:0 4px 0 var(--ink);} .level-card.selected{background:var(--marker); border-color:var(--ink);}
 .toggle-row{border:2px solid #cfd5ec; box-shadow:none;}
-/* ホーム：競走ヒーロー */
-.hero{position:relative; background:var(--ultra); color:#fff; min-height:min(680px,calc(100vh - 60px)); overflow:hidden; display:flex; align-items:flex-end;}
-#race{position:absolute; inset:0; width:100%; height:100%;}
-.hero-copy{position:relative; width:min(640px,100%); padding:clamp(20px,4vw,56px); background:var(--ultra);}
-.hero h1{font:400 clamp(38px,5.4vw,78px)/1.16 var(--disp); margin:0 0 14px;}
-.hero h1 rt{color:#c9cfff; font-family:"BIZ UDPGothic",sans-serif; font-size:.24em;}
-.hero-sub{font-weight:700; font-size:17px; margin:0 0 18px; max-width:30em;}
-.hero-sub rt,.hero .legend rt{color:#c9cfff;}
-.legend{display:flex; gap:20px; flex-wrap:wrap; font-weight:700; margin:0 0 20px; font-size:15px;}
-.legend b{font:400 26px/1 var(--disp); margin-left:6px;}
-.legend i{display:inline-block; width:16px; height:16px; background:var(--marker); vertical-align:-2px; margin-right:6px;}
-.legend i.old{background:transparent; border:3px solid #ff9a87;}
-.hero-cta{display:flex; gap:14px; flex-wrap:wrap;}
-.cta{border:none; cursor:pointer; font:400 clamp(19px,1.8vw,24px)/1.3 var(--disp); padding:16px 26px 18px; border-radius:12px; background:var(--marker); color:var(--ink); box-shadow:0 6px 0 #a89400; transition:transform .08s;}
-.cta:active{transform:translateY(5px); box-shadow:0 1px 0 #a89400;}
-.cta small{display:block; font:700 14px/1.4 "BIZ UDPGothic",sans-serif;}
-.cta.line{background:transparent; color:#fff; box-shadow:inset 0 0 0 3px #fff;} .cta.line:active{transform:none;}
 /* 帯 */
 .band{padding:clamp(36px,5vw,72px) clamp(16px,4vw,56px);}
 .band h2{font:400 clamp(26px,3vw,42px)/1.25 var(--disp); margin:0 0 6px;}
@@ -530,18 +513,51 @@ body.playing #hud{display:none;}
 @media (max-width:900px){
   #screen-start.active{grid-template-columns:1fr; min-height:0;} .st-left{padding:36px 20px;}
   .games{grid-template-columns:1fr 1fr; gap:10px;} .gtile{min-height:250px;} .demo{font-size:14px; padding:14px 10px 4px;} .demo span{padding:0 3px;} .gt-foot{padding:8px 12px 14px;} .gt-foot b{font-size:19px;}
-  .hero{flex-direction:column; min-height:0; align-items:stretch;} #race{position:relative; inset:auto; height:36vh; min-height:230px;} .hero-copy{padding-top:16px;}
   .two{grid-template-columns:1fr;} .work{grid-template-columns:1fr;} .rec-top{grid-template-columns:1fr 1fr;} .rec-top div:nth-child(3){border-left:none;}
   .hud-mid{display:none;} .hud-right{margin-left:auto;} .hud-avatar{display:none;} .steps span{font-size:0;} .chips{gap:8px;} .chip{padding:10px 6px;}
 }
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important; animation-iteration-count:1!important; transition:none!important;}}
 .demo{font-size:clamp(17px,1.75vw,24px);} .demo span{padding:0 .12em;}
 .band h2 rt,.gt-foot b rt,.cta rt{font-family:"BIZ UDPGothic",sans-serif; font-size:.36em; font-weight:700; letter-spacing:0;}
-.hero h1 mark{display:inline-block; line-height:1.3; padding:.12em .14em 0;} .hero h1 mark rt{color:var(--ink);}
-.cta rt{color:inherit; font-size:.45em;} .big-btn rt{color:inherit;} .gtile rt,.gt-foot rt,.refw rt,.chip rt,.tf rt,.part.done rt{color:inherit;}
 @media (max-width:900px){.demo{font-size:15px;}}
 #toast-zone{top:auto; bottom:18px; flex-direction:column-reverse;}
-@media (max-width:900px){.hero-cta{flex-wrap:nowrap; gap:10px;} .hero-cta .cta{flex:1; padding:14px 8px 16px; font-size:18px;} .hero-cta .cta small{font-size:13px;} .legend{flex-wrap:nowrap; white-space:nowrap;} #race{height:32vh;} .rtools button{padding:0 10px; font-size:14px;} .rtools .sp{white-space:nowrap;}}
+@media (max-width:900px){.rtools button{padding:0 10px; font-size:14px;} .rtools .sp{white-space:nowrap;}}
+/* ===== ホーム（毎日使う画面なので静かに） ===== */
+#screen-home{max-width:1240px; margin:0 auto; padding:24px clamp(14px,3vw,40px) 60px;}
+#screen-home h2{font:700 22px/1.4 "BIZ UDPGothic","Hiragino Sans",sans-serif; margin:0;} #screen-home h2 rt{font-size:.45em;}
+#hud{border-bottom:1px solid #d5daee;} .hud-logo{font-size:17px;}
+.today{display:grid; grid-template-columns:1.25fr 1fr; gap:clamp(20px,3vw,44px); background:#fff; border:1px solid #d5daee; border-radius:16px; padding:clamp(16px,2.4vw,30px);}
+#screen-home #today-title{font-size:26px;} .plan{list-style:none; margin:10px 0 16px; padding:0;}
+.plan li{border-top:1px solid #e3e7f5;} .plan button{display:flex; align-items:center; gap:14px; width:100%; min-height:58px; background:none; border:none; font:700 17px/1.5 inherit; font-family:inherit; font-size:17px; font-weight:700; color:var(--ink); text-align:left; cursor:pointer; padding:8px 4px;}
+.plan button>span:nth-child(2){flex:1;} .plan small{color:var(--ink-soft); font-size:14px; white-space:nowrap;} .plan button:hover{background:#f3f5fb;}
+.tick{position:relative; width:30px; height:30px; flex:none; border:2px solid #b9c0de; border-radius:50%;} .plan .next .tick{border-color:var(--ultra); border-width:4px;} .plan .ok .tick{border-color:transparent;} .plan .ok button{color:var(--ink-soft);}
+.tick .aka{width:32px; height:32px; right:-3px; margin-top:-16px;}
+.cal-h{display:flex; justify-content:space-between; align-items:baseline; gap:10px; font-size:14px; font-weight:700; color:var(--ink-soft); margin-bottom:8px;} .cal-h b{font-size:20px; color:var(--ink);}
+.cal-g{display:grid; grid-template-columns:repeat(7,1fr); gap:2px;} .cal-g em{font-style:normal; font-size:13px; font-weight:700; color:var(--ink-soft); text-align:center;}
+.cal-g span{position:relative; height:42px; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:15px; border-radius:8px;} .cal-g .now{background:#e4e8ff;}
+.cal-g .aka{width:36px; height:36px; right:calc(50% - 18px); margin-top:-18px;} .cal-g .aka path{stroke-width:4;} .cal-g .hanamaru{position:absolute; width:46px; height:46px; left:calc(50% - 23px); top:-2px; margin:0;} .cal-g .hanamaru path{stroke-width:11; opacity:.75;}
+.sec{margin-top:34px;} .sec-h{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px 20px; margin-bottom:12px;}
+.spd{display:flex; align-items:center; gap:8px; font-weight:700; font-size:15px;} .spd b{font-size:22px; min-width:2.4em; text-align:center;} .spd button{width:44px; height:44px; border:1px solid #b9c0de; border-radius:10px; background:#fff; font-size:22px; font-weight:700; color:var(--ink); cursor:pointer;}
+.drills{display:grid; grid-template-columns:repeat(auto-fill,minmax(185px,1fr)); gap:12px;} .drills.four{grid-template-columns:repeat(4,1fr);}
+.drill{border:1px solid #d5daee; background:#fff; border-radius:14px; padding:10px 10px 12px; text-align:left; cursor:pointer; font-family:inherit; color:var(--ink); display:flex; flex-direction:column;}
+.drill:hover{border-color:var(--ultra); box-shadow:0 0 0 1px var(--ultra);} .drill b{font-size:17px; line-height:1.5; padding:8px 4px 0;} .drill small{font-size:14px; line-height:1.6; color:var(--ink-soft); font-weight:700; padding:0 4px;}
+.dm{display:flex; flex-direction:column; justify-content:center; height:112px; border-radius:8px; background:#f3f5fb; padding:0 14px; font-weight:700; font-size:14px; line-height:1.7; overflow:hidden; position:relative;} .dm i{font-style:normal; align-self:flex-start; border-radius:3px; padding:0 3px;} .dm b{padding:0; font-size:14px; line-height:1.7;}
+.dm.vanish i{animation:dv 5s calc(var(--k)*.8s - 5s) infinite both;} @keyframes dv{0%,10%{opacity:1;}22%,80%{opacity:0;}92%,100%{opacity:1;}}
+.dm.line i{animation:dl 3.2s calc(var(--k)*.8s - 3.2s) infinite both;} @keyframes dl{0%,24%{background:var(--marker);}25%,100%{background:transparent;}}
+.dm.chunk i{animation:dc 4s calc(var(--k)*.45s - 4s) infinite both;} @keyframes dc{0%,11%{background:var(--marker);}12%,100%{background:transparent;}}
+.dm.block i{animation:db 3.2s infinite both;} .dm.block i:nth-child(n+3){animation-delay:-1.6s;} @keyframes db{0%,48%{background:var(--marker);}49%,100%{background:transparent;}}
+.dm.page i{animation:dp 3.6s infinite both;} @keyframes dp{0%,45%{opacity:1;}50%,95%{opacity:0;}}
+.stage-d{background:#20264a; color:#fff;} .stage-d i{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; text-align:center; font-size:15px; opacity:0;} .stage-d.five i{font-size:12px; line-height:1.55;} .stage-d.big i{font-size:28px;}
+.stage-d.one i{animation:d1 3.2s calc(var(--k)*.8s - 3.2s) infinite both;} @keyframes d1{0%,24%{opacity:1;}25%,100%{opacity:0;}}
+.stage-d.one i:nth-child(1):nth-last-child(2),.stage-d.one i:nth-child(1):nth-last-child(2)+i{animation:db2 3.2s calc(var(--k)*1.6s - 3.2s) infinite both;} @keyframes db2{0%,49%{opacity:1;}50%,100%{opacity:0;}}
+.stage-d.slide i{animation:ds 4.8s calc(var(--k)*1.2s - 4.8s) linear infinite both;} @keyframes ds{0%{opacity:1; transform:translateX(70%);}30%{opacity:1; transform:translateX(-70%);}31%,100%{opacity:0; transform:translateX(-70%);}}
+.stage-d.rise i{animation:dr 4.8s calc(var(--k)*1.2s - 4.8s) linear infinite both;} @keyframes dr{0%{opacity:1; transform:translateY(60%);}30%{opacity:1; transform:translateY(-60%);}31%,100%{opacity:0; transform:translateY(-60%);}}
+.drill .demo{flex:none; height:150px; border-radius:8px; padding:8px 10px; font-size:14px; line-height:2.1; overflow:hidden;} .g0 .demo{background:#fff6b3;} .g1 .demo{background:#ffd9d1;} .g2 .demo{background:#d0f5e8;} .g3 .demo{background:#e0e4ff;}
+.rows,#tool-groups{display:grid; grid-template-columns:1fr 1fr; gap:12px;} #tool-groups{gap:20px 32px;} .tools{margin:0;} .tool{border:1px solid #d5daee; border-radius:14px;} .tool b,.tool small{display:block;} .tool small{font-size:14px; color:var(--ink-soft);} .tool.due{border-color:var(--ultra); box-shadow:0 0 0 1px var(--ultra);}
+.more{margin-top:12px; background:#fff; border:1px solid #d5daee; border-radius:14px;} .more summary{padding:16px 18px; font-weight:700; font-size:17px; cursor:pointer;} #dojo-list{padding:0 18px 8px;} .work{border-top:1px solid #e3e7f5;} .work h3 small{color:var(--ink-soft);} .part{background:#e4e8ff; color:var(--ink);} .part small{color:var(--ink-soft);} .part:hover{background:#cfd6ff;}
+@media (max-width:900px){.today{grid-template-columns:1fr;} .cal-g span:not(.wk){display:none;} .drills,.drills.four{grid-template-columns:1fr 1fr; gap:10px;} .rows,#tool-groups{grid-template-columns:1fr;} .drill .demo{font-size:13px;}}
+.dm i,.dm b{white-space:nowrap;} .stage-d i{align-self:stretch;} .cal-g .hanamaru path{opacity:.55;}
+@media (max-width:900px){.dm{padding:0 6px;} .dm:not(.stage-d) i,.dm b{font-size:12.5px;} .dm.chunk i{padding:0 1px;}}
 </style>
 </head>
 <body>
@@ -583,33 +599,29 @@ body.playing #hud{display:none;}
 
   <!-- ============ HOME ============ -->
   <section class="screen" id="screen-home">
-    <div class="hero">
-      <canvas id="race" aria-hidden="true"></canvas>
-      <div class="hero-copy">
-        <h1><ruby>過去<rt>かこ</rt></ruby>の<ruby>自分<rt>じぶん</rt></ruby>を、<br><mark><ruby>追<rt>お</rt></ruby>いぬけ。</mark></h1>
-        <p class="hero-sub" id="hero-sub"></p>
-        <div class="legend" id="hero-legend"></div>
-        <div class="hero-cta" id="hero-cta"></div>
+    <div class="today">
+      <div class="today-main">
+        <h2 id="today-title"></h2>
+        <ol class="plan" id="plan"></ol>
+        <div id="plan-go"></div>
       </div>
+      <div class="cal" id="cal"></div>
     </div>
-    <div class="band">
-      <h2>1<ruby>分<rt>ぷん</rt></ruby>ゲーム</h2>
-      <p class="lead">ルールは1つ。できるほど むずかしく なります。</p>
-      <div class="games" id="games"></div>
+    <div class="sec">
+      <div class="sec-h"><h2><ruby>読<rt>よ</rt></ruby>む しかけ</h2><div class="spd" id="spd"></div></div>
+      <div class="drills" id="drills"></div>
     </div>
-    <div class="band dojo-band">
-      <h2><ruby>長文道場<rt>ちょうぶんどうじょう</rt></ruby></h2>
-      <p class="lead">あらすじではなく、<ruby>名作<rt>めいさく</rt></ruby>の<ruby>原文<rt>げんぶん</rt></ruby>を<ruby>縦書<rt>たてが</rt></ruby>きで<ruby>読<rt>よ</rt></ruby>みきる。</p>
-      <div id="dojo-list"></div>
+    <div class="sec">
+      <div class="sec-h"><h2>1<ruby>分<rt>ぷん</rt></ruby>ゲーム</h2></div>
+      <div class="drills four" id="games"></div>
     </div>
-    <div class="band two">
-      <div>
-        <h2>きょうの クエスト <span class="small" id="quest-date"></span></h2>
-        <div id="quest-list"></div>
-        <button class="big-btn ghost progress-btn" id="btn-progress">きろくを <ruby>見<rt>み</rt></ruby>る</button>
-      </div>
-      <div id="tool-groups"></div>
+    <div class="sec">
+      <div class="sec-h"><h2>じっくり<ruby>読<rt>よ</rt></ruby>む</h2></div>
+      <div class="rows" id="deep"></div>
+      <details class="more"><summary><ruby>長文道場<rt>ちょうぶんどうじょう</rt></ruby>（<ruby>名作<rt>めいさく</rt></ruby>の<ruby>原文<rt>げんぶん</rt></ruby>）</summary><div id="dojo-list"></div></details>
     </div>
+    <div class="sec" id="tool-groups"></div>
+    <div class="sec"><button class="tool" id="btn-progress" style="width:100%; justify-content:center;"><span>きろくと バッジを <ruby>見<rt>み</rt></ruby>る</span></button></div>
   </section>
 
   <!-- ============ PLAY（ゲーム・コース・実力テスト・道場） ============ -->
@@ -1430,15 +1442,6 @@ const BADGES = [
  {id:"eye5",    icon:"👀", name:"めのたつじん",     desc:"目のたいそう5回",        test:s=>(s.totals.eye||0)>=5},
  {id:"pace10",  icon:"🏃", name:"ペースランナー",   desc:"ペースよみ10回",         test:s=>(s.totals.pace||0)>=10}];
 
-const QUEST_DEFS = [
- {id:"course", name:"きょうの1本を 読みきる", ev:"course", target:1, xp:50},
- {id:"game2",  name:"1分ゲームを 2回 する", ev:"game", target:2, xp:30},
- {id:"game4",  name:"1分ゲームを 4回 する", ev:"game", target:4, xp:50},
- {id:"dojo",   name:"長文道場で 1つ 読む", ev:"dojo", target:1, xp:50},
- {id:"pace",   name:"ペースよみを 1回 する", ev:"pace", target:1, xp:30},
- {id:"flash",  name:"単語フラッシュを 1回 する", ev:"flash", target:1, xp:25},
- {id:"any3",   name:"トレーニングを 3回 する", ev:"any", target:3, xp:40}];
-
 /* ---------------- 状態 ---------------- */
 const SAVE_KEY = "yomuyomu_quest_v1";
 const DEFAULT_STATE = () => ({
@@ -1457,7 +1460,7 @@ const DEFAULT_STATE = () => ({
  totals:{all:0, flash:0, chunk:0, pace:0, schulte:0, photo:0, eye:0, check:0},
  daily:{day:"", quests:[], counts:{}, claimed:[]},
  fontScale:0,
- measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, tate:true, big:false
+ measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, plan:null, stamps:{}, tate:true, big:false
 });
 let S = DEFAULT_STATE();
 try{
@@ -1723,38 +1726,14 @@ function touchStreak(){
   if(S.streak>1) toast(`🔥 ${S.streak}日 れんぞく！すごい！`);
 }
 
-/* ---------------- デイリークエスト ---------------- */
-function ensureDaily(){
-  const today = todayStr();
-  if(S.daily.day === today && S.daily.quests.every(id=>QUEST_DEFS.some(q=>q.id===id))) return;
-  // 日付シードで3つ選ぶ（check と any3 は出やすく）
-  let seed = 0; for(const ch of today) seed = (seed*31 + ch.charCodeAt(0)) % 9973;
-  const rand = () => { seed = (seed*1103515245 + 12345) % 2147483647; return seed/2147483647; };
-  const pool = QUEST_DEFS.slice();
-  const chosen = [];
-  chosen.push(pool.find(q=>q.id==="course"));
-  const rest = pool.filter(q=>q.id!=="course");
-  while(chosen.length<3 && rest.length){
-    const i = Math.floor(rand()*rest.length);
-    chosen.push(rest.splice(i,1)[0]);
-  }
-  S.daily = {day:today, quests:chosen.map(q=>q.id), counts:{}, claimed:[]};
-  save();
-}
-function questEvent(ev){
-  ensureDaily();
-  S.daily.counts[ev] = (S.daily.counts[ev]||0) + 1;
-  S.daily.counts.any = (S.daily.counts.any||0) + 1;
-  // 達成チェック
-  for(const id of S.daily.quests){
-    const q = QUEST_DEFS.find(x=>x.id===id);
-    if(S.daily.claimed.includes(id)) continue;
-    if((S.daily.counts[q.ev]||0) >= q.target){
-      S.daily.claimed.push(id);
-      setTimeout(()=>{ toast(`✅ クエストたっせい！ +${q.xp} XP`); addXp(q.xp); sfx("badge"); }, 600);
-    }
-  }
-  save();
+/* ---------------- きょうの練習 ---------------- */
+const PLAN_KIND={pace:"drill",chunk:"drill",flash:"drill",game:"game",one:"read",course:"read",dojo:"read",test:"read",review:"review"};
+function ensureDaily(){ const t=todayStr(); if(!S.plan||S.plan.day!==t){ S.plan={day:t,done:[]}; save(); } }
+function questEvent(mode){
+  ensureDaily(); const k=PLAN_KIND[mode], p=S.plan;
+  if(k&&!p.done.includes(k)){ p.done.push(k); const main=["drill","game","read"].filter(x=>p.done.includes(x)).length;
+    if(main===3&&k!=="review") setTimeout(()=>{ toast("きょうの れんしゅう、はなまる！ +50 XP"); addXp(50); sfx("badge"); confetti(50); },700); }
+  const m=["drill","game","read"].filter(x=>p.done.includes(x)).length; S.stamps[p.day]=Math.max(S.stamps[p.day]||0,m,1); save();
 }
 
 /* ---------------- バッジ ---------------- */
@@ -1787,7 +1766,7 @@ function showScreen(id){
   $(id).classList.add("active");
   currentScreen = id;
   $("hud").classList.toggle("visible", id!=="screen-start");
-  document.body.classList.remove("playing"); playToken++; if(raceStop) raceStop();
+  document.body.classList.remove("playing"); playToken++;
   window.scrollTo(0,0);
   stopAllModes();
   if(id==="screen-home") renderHome();
@@ -3197,47 +3176,70 @@ function startDojo(id, k){
 }
 Object.assign(window,{startGame,startTest,startCourse,startReview,startDojo});
 
+/* ---------- 1本だけ読む（毎日の練習用・約3分） ---------- */
+function rememberText(t){ const k=plainText(t.title); if(!S.srs.some(s=>s.k===k&&s.lv===S.level)) S.srs.push({k,lv:S.level,step:0,due:addDays(isoToday(),1)}); if(S.srs.length>120) S.srs=S.srs.slice(-120); }
+function startOne(){
+  openPlay(); const names=["読む","思い出す"], a=pickReadable(); stepBar(names,0);
+  readStep(a,"1本 読もう",x=>{ stepBar(names,1); checkStep(a,(ok,m)=>{ const cpm=Math.round(x.chars/x.sec*60), good=ok>=m*.8&&cpm<=2500;
+    if(good) S.reads.push({d:isoToday(),cpm,lv:S.level}); rememberText(a); save(); finishSession("one"); addXp(20+ok*6); sfx("finish"); plTop().innerHTML=quitBtn;
+    plBody().innerHTML=`<div class="res">${ok===m?hanamaru():""}<div class="num">${ok}/${m}</div><p class="say">${good?UI(`分かって 読めました。速さは ${cpm}字/分。`):UI("つぎは 少し ゆっくり 読んでみよう。")}<br>${UI("この 文章は、あした もう一度 聞きます。")}</p><div class="btns"><button class="big-btn" onclick="showScreen('screen-home')">ホームへ</button></div></div>`; }); });
+}
+
 /* =====================================================
-   ホーム：実測の速さで走る「過去の自分」との競走
+   ホーム：きょうの練習・はんこ・しかけ一覧
 ===================================================== */
-let raceStop=null;
-function startRace(now, old){
-  const cv=$("race"), ctx=cv.getContext("2d"); if(raceStop) raceStop();
-  const text=[...plainText(DOJO.find(w=>w.id==="nobara").parts.map(p=>p.html).join("")).replace(/\s/g,"")];
-  const still=matchMedia("(prefers-reduced-motion:reduce)").matches; let W,H,cell,line,rows,cols,x0,top,t0=performance.now(),raf;
-  const size=()=>{ const r=cv.getBoundingClientRect(), d=Math.min(2,devicePixelRatio||1); W=r.width; H=r.height; cv.width=W*d; cv.height=H*d; ctx.setTransform(d,0,0,d,0,0);
-    cell=W<700?20:Math.max(26,Math.min(34,H/19)); line=cell*1.75; top=cell*1.2; rows=Math.max(4,Math.floor((H-top*2)/cell)); cols=Math.ceil(W/line)+1; x0=W-line*.8; };
-  const at=i=>[x0-Math.floor(i/rows)*line, top+(i%rows)*cell];
-  const draw=()=>{ const total=Math.min(text.length,rows*cols), el=still?20000:performance.now()-t0; const pn=el/60000*now, po=old?el/60000*old:-1;
-    if(pn>rows*Math.max(3,Math.floor(cols*(W<700?.95:.55)))){ t0=performance.now(); }
-    ctx.fillStyle="#1b2ce8"; ctx.fillRect(0,0,W,H); ctx.font=`600 ${cell*.86}px "Hiragino Mincho ProN","Yu Mincho","BIZ UDPMincho",serif`; ctx.textAlign="center"; ctx.textBaseline="middle";
-    const n=Math.floor(pn); for(let c=0;c*rows<=n;c++){ const [x]=at(c*rows), len=Math.min(rows,pn-c*rows); ctx.fillStyle="#ffe100"; ctx.fillRect(x-cell*.62,top-cell*.5,cell*1.24,len*cell); }
-    for(let i=0;i<total;i++){ const [x,y]=at(i); ctx.fillStyle=i<=n?"#10142e":"rgba(255,255,255,.62)"; const ch=text[i];
-      if("、。".includes(ch)) ctx.fillText(ch,x+cell*.5,y-cell*.5); else if("ー「」（）―".includes(ch)){ ctx.save(); ctx.translate(x,y); ctx.rotate(Math.PI/2); ctx.fillText(ch,0,0); ctx.restore(); } else ctx.fillText(ch,x,y); }
-    if(old){ const [x,y]=at(Math.floor(po)); ctx.strokeStyle="#ff4a2e"; ctx.lineWidth=4; ctx.strokeRect(x-cell*.72,y-cell*.55,cell*1.44,cell*1.1); }
-    const [ox,oy]=at(n); ctx.fillStyle="#fff"; ctx.font=`${cell*1.7}px sans-serif`; ctx.fillText("🦉",ox,oy+cell*.9); };
-  size(); const loop=()=>{ draw(); if(!still) raf=requestAnimationFrame(loop); }; loop();
-  const onR=()=>{ size(); if(still) draw(); }; addEventListener("resize",onR);
-  raceStop=()=>{ cancelAnimationFrame(raf); removeEventListener("resize",onR); raceStop=null; };
+const LN=["むかし、ある 村に","小さな 池が あって","魚が たくさん","すんで いました。"];
+const dLines=c=>`<span class="dm ${c}">${LN.map((l,k)=>`<i style="--k:${k}">${l}</i>`).join("")}</span>`;
+const dChunk=()=>`<span class="dm chunk">${LN.map((l,k)=>`<b>${l.split(" ").map((w,q)=>`<i style="--k:${k*2+q}">${w}</i>`).join(" ")}</b>`).join("")}</span>`;
+const dStage=(c,ws)=>`<span class="dm stage-d ${c}">${ws.map((w,k)=>`<i style="--k:${k}">${w}</i>`).join("")}</span>`;
+const DRILLS=[
+ {id:"vanish",mode:"pace",name:"きえていく",sub:"読んだ 行から 消える",demo:()=>dLines("vanish")},
+ {id:"chunk",mode:"pace",name:"まとまり",sub:"ことばごとに 光が 進む",demo:dChunk},
+ {id:"line",mode:"pace",name:"1行なぞり",sub:"1行ずつ 光る",demo:()=>dLines("line")},
+ {id:"block",mode:"pace",name:"ブロック",sub:"数行を まとめて 見る",demo:()=>dLines("block")},
+ {id:"page",mode:"pace",name:"ページフラッシュ",sub:"1ページを 数秒だけ",demo:()=>dLines("page")},
+ {id:"1",mode:"chunk",name:"文章フラッシュ",sub:"1行ずつ 出てくる",demo:()=>dStage("one",LN)},
+ {id:"3",mode:"chunk",name:"3行フラッシュ",sub:"3行 まとめて 出る",demo:()=>dStage("one",[LN.slice(0,3).join("<br>"),"魚が たくさん<br>すんで いました。<br>ある 日の こと、"])},
+ {id:"5",mode:"chunk",name:"5行フラッシュ",sub:"5行を 一気に 見る",demo:()=>dStage("one five",[LN.concat("ある 日の こと、").join("<br>"),"きつねが 来て<br>水を のみました。<br>すると 池の<br>そこから 声が<br>聞こえました。"])},
+ {id:"center",mode:"flash",name:"単語フラッシュ",sub:"まんなかに ぱっと",demo:()=>dStage("one big",["努力","発見","平和","未来"])},
+ {id:"slide",mode:"flash",name:"ながれる単語",sub:"横に 流れる",demo:()=>dStage("slide big",["努力","発見","平和","未来"])},
+ {id:"rise",mode:"flash",name:"のぼる単語",sub:"下から 上がる",demo:()=>dStage("rise big",["努力","発見","平和","未来"])}];
+function startDrill(id){
+  const d=DRILLS.find(x=>x.id===id); sfx("tap");
+  if(d.mode==="pace") S.pacePrefs.pattern=id; else if(d.mode==="chunk") S.chunkLines=+id; else S.flashStyle=id;
+  save(); showScreen("screen-"+d.mode); prepMode(d.mode); $("btn-"+d.mode+"-start").click();
+}
+window.homeSpeed=v=>{ const c=Math.max(100,Math.min(2000,S.paceCpm[S.level]+v)); S.paceCpm[S.level]=c; S.chunkCpm[S.level]=c; save(); sfx("tap"); renderSpeed(); };
+function renderSpeed(){ $("spd").innerHTML=`<span>${UI("文章の 速さ")}</span><button onclick="homeSpeed(-50)" aria-label="ゆっくり">−</button><b>${S.paceCpm[S.level]}</b><span>${UI("字/分")}</span><button onclick="homeSpeed(50)" aria-label="はやく">＋</button>`; }
+function planSteps(){ // 日がわり。どのしかけ・ゲームをやっても、その段は「できた」になる
+  const n=dayGap("2026-01-01",isoToday()), d=DRILLS[n%DRILLS.length], g=GAMES[n%GAMES.length], due=srsDue().length;
+  const p=[{k:"drill",name:`しかけで 読む「${d.name}」`,min:"2分",go:`startDrill('${d.id}')`},{k:"game",name:`1分ゲーム「${g.name}」`,min:"1分",go:`startGame('${g.id}')`},{k:"read",name:"1本 読んで 思い出す",min:"3分",go:"startOne()"}];
+  if(due||S.plan.done.includes("review")) p.push({k:"review",name:"前に 読んだ 文章の ふくしゅう",min:"1分",go:"startReview()"});
+  return p;
+}
+function renderCal(){
+  const t=isoToday(), [y,m,dd]=t.split("-").map(Number), first=new Date(y,m-1,1).getDay(), last=new Date(y,m,0).getDate(), wk=Math.floor((first+dd-1)/7);
+  let c=""; for(let i=0;i<Math.ceil((first+last)/7)*7;i++){ const d=i-first+1, on=d>=1&&d<=last, iso=on?y+"-"+String(m).padStart(2,"0")+"-"+String(d).padStart(2,"0"):"", s=S.stamps[iso];
+    c+=`<span class="${iso===t?"now":""} ${Math.floor(i/7)===wk?"wk":""}" ${s?`aria-label="${d}日 ${s>=3?"はなまる":"れんしゅうした"}"`:""}>${on?d:""}${s?(s>=3?hanamaru():RED_O):""}</span>`; }
+  const days=Object.keys(S.stamps).length;
+  $("cal").innerHTML=`<div class="cal-h"><b>${m}月</b><span>${UI(`れんしゅうした日 ${days}日`)}・${UI(`原稿用紙 ${Math.floor(S.chars/400)}まい`)}</span></div><div class="cal-g">${["日","月","火","水","木","金","土"].map(x=>`<em>${x}</em>`).join("")}${c}</div>`;
 }
 function renderHome(){
   ensureDaily(); document.body.classList.remove("playing");
-  const ms=measuresOf(), first=ms[0], last=ms[ms.length-1], due=srsDue().length, doneToday=S.daily.claimed.includes("course");
-  const now=last?last.cpm:LEVELS[S.level].cpm, old=ms.length>1?first.cpm:null;
-  $("hero-sub").innerHTML=!last?UI("黄色い 線は、読む 速さの 見本です。まず 2本 読んで、本当の 自分の 速さを はかろう。")
-    : old==null?UI("黄色い 線が、いまの あなたの 速さです。2週間後の 自分と 競走しよう。")
-    : UI("黄色が いまの 自分、赤いわくが さいしょの 自分。本当の 速さで 走っています。");
-  $("hero-legend").innerHTML=!last?"":`${old!=null?`<span><i class="old"></i>${UI("さいしょ")}<b>${first.cpm}</b></span>`:""}<span><i></i>${UI("いま")}<b>${last.cpm}</b> ${UI("字/分")}</span>`;
-  const T=`<button class="cta ${last&&!testDue()?"line":""}" onclick="startTest()">${UI("実力テスト")}<small>${UI("2本 読む・約5分")}</small></button>`, C=`<button class="cta ${last&&!testDue()?"":"line"}" onclick="startCourse()">${UI(doneToday?"もう1本 読む":"きょうの1本")}<small>${UI("5ステップ・約10分")}</small></button>`;
-  $("hero-cta").innerHTML=last&&!testDue()?C+T:T+C;
-  $("games").innerHTML=GAMES.map((g,i)=>{ const r=S.game[g.id]; return `<button class="gtile g${i}" onclick="startGame('${g.id}')"><span class="demo" aria-hidden="true">${UI(g.demo)}</span><span class="gt-foot"><b>${UI(g.name)}</b><small>${r&&r.best?UI(`さいこう ${r.best}点・むずかしさ ${r.tier+1}`):UI(g.skill)}</small></span></button>`; }).join("");
-  $("dojo-list").innerHTML=DOJO.filter(w=>w.lv.includes(S.level)).map(w=>{ const tot=w.parts.reduce((a,p)=>a+p.chars,0); return `<div class="work"><h3>${UI(w.title)}<small>${w.author}・${tot.toLocaleString()}${UI("字")}</small></h3><div class="parts">${w.parts.map((p,k)=>{ const d=S.dojo[w.id+"."+k]; return `<button class="part ${d?"done":""}" style="flex:${p.chars} 1 0" onclick="startDojo('${w.id}',${k})">${UI(p.name)}<small>${d?"クリア":p.chars+UI("字")}</small></button>`; }).join("")}</div></div>`; }).join("");
-  const d=new Date(); $("quest-date").textContent=`${d.getMonth()+1}/${d.getDate()}`;
-  $("quest-list").innerHTML=(due?`<button class="big-btn violet" style="margin:14px 0" onclick="startReview()">${UI(`前に 読んだ 文章の ふくしゅう（${due}本）`)}</button>`:"")+S.daily.quests.map(id=>{ const q=QUEST_DEFS.find(x=>x.id===id), done=S.daily.claimed.includes(id); return `<div class="quest-item ${done?"done":""}"><span class="quest-text">${UI(q.name)}</span><span class="quest-badge">${done?"できた":`${Math.min(S.daily.counts[q.ev]||0,q.target)}/${q.target}　+${q.xp} XP`}</span></div>`; }).join("");
-  const grp=[["読む れんしゅう",["pace","chunk","flash"]],["じゅんび運動",["eye","schulte","photo"]],["算数コーナー",["calc","anzan","numline"]]];
-  $("tool-groups").innerHTML=grp.map(([n,ids])=>{ const ms=ids.map(i=>MODES.find(m=>m.id===i)).filter(m=>m&&(!m.midOnly||S.level==="mid")); return ms.length?`<h2>${UI(n)}</h2><div class="tools">${ms.map(m=>`<button class="tool" onclick="sfx('tap');showScreen('${m.screen}');prepMode('${m.id}')"><i>${m.emoji}</i><span>${m.name}</span></button>`).join("")}</div>`:""; }).join("");
-  startRace(now,old);
+  const ps=planSteps(), done=S.plan.done, next=ps.find(p=>!done.includes(p.k));
+  $("today-title").innerHTML=UI(next?"きょうの 練習":"きょうの 練習、ぜんぶ できました");
+  $("plan").innerHTML=ps.map(p=>{ const ok=done.includes(p.k); return `<li class="${ok?"ok":p===next?"next":""}"><button onclick="${p.go}"><span class="tick">${ok?RED_O:""}</span><span>${UI(p.name)}</span><small>${ok?"できた":p.min}</small></button></li>`; }).join("");
+  $("plan-go").innerHTML=next?`<button class="big-btn violet" onclick="${next.go}">${done.length?"つぎへ":"はじめる"}</button>`:`<button class="big-btn ghost" onclick="startOne()">${UI("もう1本 読む")}</button>`;
+  renderCal(); renderSpeed();
+  $("drills").innerHTML=DRILLS.map(d=>`<button class="drill" onclick="startDrill('${d.id}')"><span aria-hidden="true">${d.demo()}</span><b>${UI(d.name)}</b><small>${UI(d.sub)}</small></button>`).join("");
+  $("games").innerHTML=GAMES.map((g,i)=>{ const r=S.game[g.id]; return `<button class="drill g${i}" onclick="startGame('${g.id}')"><span class="demo" aria-hidden="true">${UI(g.demo)}</span><b>${UI(g.name)}</b><small>${r&&r.best?UI(`さいこう ${r.best}点`):UI(g.skill)}</small></button>`; }).join("");
+  const l=measuresOf().slice(-1)[0];
+  $("deep").innerHTML=`<button class="tool" onclick="startCourse()"><span><b>じっくりコース</b><small>${UI("読む・思い出す・速く読み直す　約10分")}</small></span></button><button class="tool ${testDue()?"due":""}" onclick="startTest()"><span><b>${UI("実力テスト")}</b><small>${l?UI(`いま ${l.cpm}字/分`)+(testDue()?"・"+UI("そろそろ はかろう"):""):UI("自分の 速さを はかる　約5分")}</small></span></button>`;
+  $("dojo-list").innerHTML=DOJO.filter(w=>w.lv.includes(S.level)).map(w=>{ const tot=w.parts.reduce((a,p)=>a+p.chars,0); return `<div class="work"><h3>${UI(w.title)}<small>${w.author}・${tot.toLocaleString()}字</small></h3><div class="parts">${w.parts.map((p,k)=>{ const d=S.dojo[w.id+"."+k]; return `<button class="part ${d?"done":""}" style="flex:${p.chars} 1 0" onclick="startDojo('${w.id}',${k})">${UI(p.name)}<small>${d?"クリア":p.chars+"字"}</small></button>`; }).join("")}</div></div>`; }).join("");
+  const grp=[["じゅんび運動",["eye","schulte","photo"]],["算数コーナー",["calc","anzan","numline"]]];
+  $("tool-groups").innerHTML=grp.map(([n,ids])=>{ const ms=ids.map(i=>MODES.find(m=>m.id===i)).filter(m=>m&&(!m.midOnly||S.level==="mid")); return ms.length?`<div><div class="sec-h"><h2>${UI(n)}</h2></div><div class="tools">${ms.map(m=>`<button class="tool" onclick="sfx('tap');showScreen('${m.screen}');prepMode('${m.id}')"><i>${m.emoji}</i><span>${m.name}</span></button>`).join("")}</div></div>`:""; }).join("");
 }
+Object.assign(window,{startDrill,startOne});
 window.sfx=sfx;
 
 /* ---------------- きろく画面 ---------------- */
