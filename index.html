@@ -558,6 +558,20 @@ body.playing #hud{display:none;}
 @media (max-width:900px){.today{grid-template-columns:1fr;} .cal-g span:not(.wk){display:none;} .drills,.drills.four{grid-template-columns:1fr 1fr; gap:10px;} .rows,#tool-groups{grid-template-columns:1fr;} .drill .demo{font-size:13px;}}
 .dm i,.dm b{white-space:nowrap;} .stage-d i{align-self:stretch;} .cal-g .hanamaru path{opacity:.55;}
 @media (max-width:900px){.dm{padding:0 6px;} .dm:not(.stage-d) i,.dm b{font-size:12.5px;} .dm.chunk i{padding:0 1px;}}
+/* 速読ステップ */
+.ladder{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(8,1fr); gap:8px;} .ladder button{width:100%; min-height:72px; border:1px solid #d5daee; background:#fff; border-radius:12px; font-family:inherit; color:var(--ink); cursor:pointer; padding:8px 4px;} .ladder b,.ladder small{display:block;} .ladder b{font-size:16px;} .ladder small{font-size:14px; color:var(--ink-soft); font-weight:700;}
+.ladder .now button{background:var(--ultra); color:#fff; border-color:var(--ultra);} .ladder .now small{color:#fff; letter-spacing:.15em;} .ladder .ok button{background:#e4e8ff;} .ladder button:disabled{cursor:default; background:transparent; color:var(--ink-soft);} .hint{font-weight:700; font-size:14px; color:var(--ink-soft);} .res .ladder{margin:0 0 22px; width:100%;}
+.sheet.pager{overflow:hidden; width:100%; padding:22px 26px; height:min(66vh,620px); max-height:none;} .pager .flow{position:relative;} .pager.tate .flow{height:100%; width:max-content;} .pager .t{visibility:hidden;} .pager .t.here{visibility:visible;}
+.pager.areas .t.here{opacity:.13;} .pager.areas .t.on{opacity:1;} .pager.dry .t.here{opacity:0;} .pager.veil .flow{visibility:hidden!important;}
+.fx{position:absolute; width:7px; height:7px; border-radius:50%; background:#b9c0de; transform:translate(-50%,0);} .tate .fx{transform:translate(0,-50%);} .fx.live{width:15px; height:15px; background:var(--red,#ff4a2e); margin:-4px 0 0;} .tate .fx.live{margin:0 -4px 0 0;}
+.count{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; writing-mode:horizontal-tb; font:400 84px/1 var(--disp); color:var(--ultra); background:rgba(255,255,255,.82);}
+.dm.dotd b{line-height:1.7;} .dm.dotd>i{position:absolute; width:11px; height:11px; padding:0; border-radius:50%; background:#ff4a2e; animation:dd 4.8s steps(1) infinite;} @keyframes dd{0%{left:22%;top:26px;}12.5%{left:58%;top:26px;}25%{left:22%;top:50px;}37.5%{left:58%;top:50px;}50%{left:22%;top:74px;}62.5%{left:58%;top:74px;}75%{left:22%;top:97px;}87.5%{left:58%;top:97px;}}
+.dm.aread b{display:flex; gap:10px;} .dm.aread i{opacity:.15; animation:da 2.8s calc(var(--k)*.7s - 2.8s) steps(1) infinite;} @keyframes da{0%{opacity:1;}25%,100%{opacity:.15;}}
+@media (max-width:900px){.ladder{grid-template-columns:repeat(4,1fr);} .ladder b{font-size:15px;}}
+.pager{font-size:26px; line-height:2.1;} .pager.size-l{font-size:31px;} .pager.yoko{width:calc(var(--len)*1em + 60px); max-width:100%;} .pager.tate{height:min(66vh,calc(var(--len)*1em + 52px)); width:auto; max-width:100%; min-width:min(100%,560px); margin:0 auto;}
+@media (max-width:900px){.pager{font-size:21px;} .pager.size-l{font-size:25px;} .sheet.pager{padding:18px 16px;}}
+.rtools:has(#sp-dn){flex-wrap:nowrap;} @media (max-width:900px){.rtools:has(#sp-dn) .sp{white-space:normal; font-size:14px;} .rtools #sp-dn,.rtools #sp-up{white-space:nowrap; padding:0 12px;}}
+.pager .t ruby{white-space:nowrap;}
 </style>
 </head>
 <body>
@@ -606,6 +620,10 @@ body.playing #hud{display:none;}
         <div id="plan-go"></div>
       </div>
       <div class="cal" id="cal"></div>
+    </div>
+    <div class="sec">
+      <div class="sec-h"><h2><ruby>速読<rt>そくどく</rt></ruby>ステップ</h2><span class="hint">8わり <ruby>分<rt>わ</rt></ruby>かった <ruby>回<rt>かい</rt></ruby>が 3つで つぎの <ruby>段<rt>だん</rt></ruby>へ</span></div>
+      <div id="ladder"></div>
     </div>
     <div class="sec">
       <div class="sec-h"><h2><ruby>読<rt>よ</rt></ruby>む しかけ</h2><div class="spd" id="spd"></div></div>
@@ -1460,7 +1478,7 @@ const DEFAULT_STATE = () => ({
  totals:{all:0, flash:0, chunk:0, pace:0, schulte:0, photo:0, eye:0, check:0},
  daily:{day:"", quests:[], counts:{}, claimed:[]},
  fontScale:0,
- measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, plan:null, stamps:{}, tate:true, big:false
+ measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, plan:null, stamps:{}, ladder:{}, tate:true, big:false
 });
 let S = DEFAULT_STATE();
 try{
@@ -1727,7 +1745,7 @@ function touchStreak(){
 }
 
 /* ---------------- きょうの練習 ---------------- */
-const PLAN_KIND={pace:"drill",chunk:"drill",flash:"drill",game:"game",one:"read",course:"read",dojo:"read",test:"read",review:"review"};
+const PLAN_KIND={step:"drill",pace:"drill",chunk:"drill",flash:"drill",game:"game",one:"read",course:"read",dojo:"read",test:"read",review:"review"};
 function ensureDaily(){ const t=todayStr(); if(!S.plan||S.plan.day!==t){ S.plan={day:t,done:[]}; save(); } }
 function questEvent(mode){
   ensureDaily(); const k=PLAN_KIND[mode], p=S.plan;
@@ -3192,7 +3210,11 @@ const LN=["むかし、ある 村に","小さな 池が あって","魚が た�
 const dLines=c=>`<span class="dm ${c}">${LN.map((l,k)=>`<i style="--k:${k}">${l}</i>`).join("")}</span>`;
 const dChunk=()=>`<span class="dm chunk">${LN.map((l,k)=>`<b>${l.split(" ").map((w,q)=>`<i style="--k:${k*2+q}">${w}</i>`).join(" ")}</b>`).join("")}</span>`;
 const dStage=(c,ws)=>`<span class="dm stage-d ${c}">${ws.map((w,k)=>`<i style="--k:${k}">${w}</i>`).join("")}</span>`;
+const dDots=()=>`<span class="dm dotd">${LN.map((l,k)=>`<b>${l}</b>`).join("")}<i></i></span>`;
+const dArea=()=>`<span class="dm aread">${[0,1].map(r=>`<b>${[0,1].map(p=>`<i style="--k:${r*2+p}">${LN.slice(r*2,r*2+2).map(l=>l.split(" ").slice(p,p+1).join("")).join("<br>")}</i>`).join("")}</b>`).join("")}</span>`;
 const DRILLS=[
+ {id:"dot",mode:"step",stage:1,name:"点の リズム",sub:"点を 追って リズムで 読む",demo:dDots},
+ {id:"area",mode:"step",stage:3,name:"エリア読み",sub:"かたまりで パッパッと 見る",demo:dArea},
  {id:"vanish",mode:"pace",name:"きえていく",sub:"読んだ 行から 消える",demo:()=>dLines("vanish")},
  {id:"chunk",mode:"pace",name:"まとまり",sub:"ことばごとに 光が 進む",demo:dChunk},
  {id:"line",mode:"pace",name:"1行なぞり",sub:"1行ずつ 光る",demo:()=>dLines("line")},
@@ -3206,14 +3228,15 @@ const DRILLS=[
  {id:"rise",mode:"flash",name:"のぼる単語",sub:"下から 上がる",demo:()=>dStage("rise big",["努力","発見","平和","未来"])}];
 function startDrill(id){
   const d=DRILLS.find(x=>x.id===id); sfx("tap");
+  if(d.mode==="step") return startStep(d.stage);
   if(d.mode==="pace") S.pacePrefs.pattern=id; else if(d.mode==="chunk") S.chunkLines=+id; else S.flashStyle=id;
   save(); showScreen("screen-"+d.mode); prepMode(d.mode); $("btn-"+d.mode+"-start").click();
 }
 window.homeSpeed=v=>{ const c=Math.max(100,Math.min(2000,S.paceCpm[S.level]+v)); S.paceCpm[S.level]=c; S.chunkCpm[S.level]=c; save(); sfx("tap"); renderSpeed(); };
 function renderSpeed(){ $("spd").innerHTML=`<span>${UI("文章の 速さ")}</span><button onclick="homeSpeed(-50)" aria-label="ゆっくり">−</button><b>${S.paceCpm[S.level]}</b><span>${UI("字/分")}</span><button onclick="homeSpeed(50)" aria-label="はやく">＋</button>`; }
 function planSteps(){ // 日がわり。どのしかけ・ゲームをやっても、その段は「できた」になる
-  const n=dayGap("2026-01-01",isoToday()), d=DRILLS[n%DRILLS.length], g=GAMES[n%GAMES.length], due=srsDue().length;
-  const p=[{k:"drill",name:`しかけで 読む「${d.name}」`,min:"2分",go:`startDrill('${d.id}')`},{k:"game",name:`1分ゲーム「${g.name}」`,min:"1分",go:`startGame('${g.id}')`},{k:"read",name:"1本 読んで 思い出す",min:"3分",go:"startOne()"}];
+  const n=dayGap("2026-01-01",isoToday()), g=GAMES[n%GAMES.length], due=srsDue().length;
+  const p=[{k:"drill",name:`速読ステップ「${STAGES[stepState().n].n}」`,min:"3分",go:"startStep()"},{k:"game",name:`1分ゲーム「${g.name}」`,min:"1分",go:`startGame('${g.id}')`},{k:"read",name:"1本 読んで 思い出す",min:"3分",go:"startOne()"}];
   if(due||S.plan.done.includes("review")) p.push({k:"review",name:"前に 読んだ 文章の ふくしゅう",min:"1分",go:"startReview()"});
   return p;
 }
@@ -3230,7 +3253,7 @@ function renderHome(){
   $("today-title").innerHTML=UI(next?"きょうの 練習":"きょうの 練習、ぜんぶ できました");
   $("plan").innerHTML=ps.map(p=>{ const ok=done.includes(p.k); return `<li class="${ok?"ok":p===next?"next":""}"><button onclick="${p.go}"><span class="tick">${ok?RED_O:""}</span><span>${UI(p.name)}</span><small>${ok?"できた":p.min}</small></button></li>`; }).join("");
   $("plan-go").innerHTML=next?`<button class="big-btn violet" onclick="${next.go}">${done.length?"つぎへ":"はじめる"}</button>`:`<button class="big-btn ghost" onclick="startOne()">${UI("もう1本 読む")}</button>`;
-  renderCal(); renderSpeed();
+  renderCal(); renderSpeed(); $("ladder").innerHTML=ladderHtml();
   $("drills").innerHTML=DRILLS.map(d=>`<button class="drill" onclick="startDrill('${d.id}')"><span aria-hidden="true">${d.demo()}</span><b>${UI(d.name)}</b><small>${UI(d.sub)}</small></button>`).join("");
   $("games").innerHTML=GAMES.map((g,i)=>{ const r=S.game[g.id]; return `<button class="drill g${i}" onclick="startGame('${g.id}')"><span class="demo" aria-hidden="true">${UI(g.demo)}</span><b>${UI(g.name)}</b><small>${r&&r.best?UI(`さいこう ${r.best}点`):UI(g.skill)}</small></button>`; }).join("");
   const l=measuresOf().slice(-1)[0];
@@ -3262,6 +3285,92 @@ function drawChart(){
   ctx.strokeStyle="#7d88c9"; ctx.lineWidth=2; R.forEach(r=>{ ctx.beginPath(); ctx.arc(X(r.d),Y(r.cpm),5,0,7); ctx.stroke(); });
   ctx.strokeStyle=ctx.fillStyle="#1b2ce8"; ctx.lineWidth=4; ctx.beginPath(); T.forEach((t,i)=>i?ctx.lineTo(X(t.d),Y(t.cpm)):ctx.moveTo(X(t.d),Y(t.cpm))); ctx.stroke(); T.forEach(t=>{ ctx.beginPath(); ctx.arc(X(t.d),Y(t.cpm),8,0,7); ctx.fill(); });
 }
+/* =====================================================
+   速読ステップ：点のリズム → エリア → ページ
+   分かったとき（8割以上）だけ 速さと段が上がる
+===================================================== */
+const STAGES=[
+ {n:"点 3つ",k:"dot",parts:3,s:"1行を 3回で 見る"},{n:"点 2つ",k:"dot",parts:2,s:"1行を 2回で 見る"},{n:"点 1つ",k:"dot",parts:1,s:"1行を 1回で 見る"},
+ {n:"半分ずつ",k:"area",rows:2,parts:2,s:"2行の 半分を ひと目で"},{n:"2行ずつ",k:"area",rows:2,parts:1,s:"2行を ひと目で"},{n:"3行ずつ",k:"area",rows:3,parts:1,s:"3行を ひと目で"},
+ {n:"5行ずつ",k:"area",rows:5,parts:1,s:"5行を ひと目で"},{n:"ページ",k:"area",rows:99,parts:1,s:"ページを まるごと"}];
+const STEP_CAP={low:450,mid:800,adult:1100}, STEP_GOAL=3;
+function stepState(){
+  const m=measuresOf().slice(-1)[0], base=m?m.cpm:{low:160,mid:300,adult:450}[S.level];
+  return S.ladder[S.level]||(S.ladder[S.level]={n:0,ok:0,cpm:Math.max(80,Math.min(STEP_CAP[S.level],base))});
+}
+function beatSound(head){ if(!S.sound) return; try{ audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)(); const o=audioCtx.createOscillator(),g=audioCtx.createGain(),t=audioCtx.currentTime;
+  o.type="sine"; o.frequency.value=head?880:600; g.gain.setValueAtTime(.09,t); g.gain.exponentialRampToValueAtTime(.001,t+.05); o.connect(g); g.connect(audioCtx.destination); o.start(t); o.stop(t+.06); }catch(e){} }
+const pageHtml = t => `<div class="rtools"><span class="sp" id="rt-info"></span><button id="sp-dn">おそく</button><button id="sp-up">はやく</button></div><div class="sheet pager ${S.tate?"tate":"yoko"} ${S.big?"size-l":""}" id="sheet" style="--len:${{low:14,mid:18,adult:20}[S.level]}"><div class="flow" id="flow">${paras(t.html)}</div><div class="count" id="count"></div></div>`;
+/* 画面に出た実際の行を調べて、ページ・行・視点に分ける。縦書きでも横書きでも同じ */
+function layoutPage(){
+  const sh=$("sheet"), flow=$("flow"), v=S.tate;
+  flow.querySelectorAll("p").forEach(p=>{ p.innerHTML=(p.innerHTML.match(/<ruby>[\s\S]*?<\/ruby>|<[^>]+>|&[a-z#0-9]+;|[\s\S]/g)||[]).map(x=>/^<(?!ruby)/.test(x)?x:`<span class="t">${x}</span>`).join(""); });
+  const o=flow.getBoundingClientRect(), lines=[]; let last=null, lastP=null;
+  for(const el of flow.querySelectorAll(".t")){
+    if(!plainText(el.textContent).trim()) continue;
+    const r=el.getBoundingClientRect(), a=v?r.top-o.top:r.left-o.left, b=v?r.bottom-o.top:r.right-o.left, len=el.querySelector("ruby")?charCount(el.innerHTML):charCount(el.textContent);
+    if(last===null||a<last-4||el.parentNode!==lastP) lines.push({t:[],lo:1e9,hi:-1e9});
+    const L=lines[lines.length-1]; L.t.push({el,a,b,len}); last=a; lastP=el.parentNode;
+    L.lo=Math.min(L.lo,v?o.right-r.right:r.top-o.top); L.hi=Math.max(L.hi,v?o.right-r.left:r.bottom-o.top);
+  }
+  const room=(v?sh.clientWidth:sh.clientHeight)-44, pages=[]; let cur=null;
+  for(const L of lines){ if(!cur||L.hi-cur.lo>room){ cur={lo:L.lo,lines:[]}; pages.push(cur); } cur.lines.push(L); }
+  return pages;
+}
+/* 1回に見る場所のリスト。{els, page, x,y, head} */
+function makeStops(pages, st){
+  const out=[], cut=(L,p,n)=>{ const lo=L.t[0].a, hi=L.max; return L.t.filter(x=>{ const c=(x.a+x.b)/2-lo; return c>=(hi-lo)*p/n-.5&&(p===n-1||c<(hi-lo)*(p+1)/n-.5); }); };
+  pages.forEach((pg,pi)=>{ const far=Math.max(...pg.lines.map(L=>L.t[L.t.length-1].b)); pg.lines.forEach(L=>L.max=far);
+    const rows=st.k==="dot"?1:st.rows;
+    for(let i=0;i<pg.lines.length;i+=rows){ const g=pg.lines.slice(i,i+rows); for(let p=0;p<st.parts;p++){ const seg=g.map(L=>cut(L,p,st.parts)).flat(); if(!seg.length) continue;
+      out.push({els:seg.map(x=>x.el), len:seg.reduce((a,x)=>a+x.len,0), page:pi, along:(()=>{ const lo=Math.min(...pg.lines.map(L=>L.t[0].a)), u=lo+(far-lo)*(p+.5)/st.parts, e=seg[seg.length-1].b; return u<e?u:(seg[0].a+e)/2; })(), across:g[0].hi, head:p===0}); } } });
+  return out;
+}
+/* 文章の上で、点またはエリアを動かす。dry=trueなら点だけ（文章はかくす） */
+function runStops(t, st, getCpm, setCpm, dry, onDone){
+  const tk=playToken; plBody().innerHTML=pageHtml(t); window.scrollTo(0,0);
+  const start=()=>{ if(tk!==playToken) return;
+    const sh=$("sheet"), flow=$("flow"), v=S.tate, pages=layoutPage(), stops=makeStops(pages,st), total=stops.reduce((a,s)=>a+s.len,0); let page=-1, i=0, prev=null, moving=null;
+    sh.classList.add(st.k==="dot"?"dots":"areas"); if(dry) sh.classList.add("dry");
+    const info=()=>{ $("rt-info").innerHTML=UI(dry?"点だけで リズムを つかもう":`${st.s}　${getCpm()}字/分`); };
+    $("sp-dn").onclick=()=>{ setCpm(getCpm()-30); info(); }; $("sp-up").onclick=()=>{ setCpm(getCpm()+30); info(); };
+    const turn=n=>{ page=n; flow.querySelectorAll(".t.here").forEach(e=>e.classList.remove("here")); pages[n].lines.forEach(L=>L.t.forEach(x=>x.el.classList.add("here"))); flow.style.transform=v?`translateX(${pages[n].lo}px)`:`translateY(${-pages[n].lo}px)`;
+      flow.querySelectorAll(".fx").forEach(e=>e.remove()); if(st.k==="dot"){ stops.filter(s=>s.page===n).concat(null).forEach(s=>{ const d=document.createElement("i"); d.className=s?"fx":"fx live"; if(s) put(d,s); else moving=d; flow.appendChild(d); }); } };
+    const put=(d,s)=>{ if(v){ d.style.top=s.along+"px"; d.style.right=(s.across+1)+"px"; } else { d.style.left=s.along+"px"; d.style.top=(s.across+1)+"px"; } };
+    const lim=dry?Math.min(stops.length,12):stops.length;
+    const tick=()=>{ if(tk!==playToken) return; if(prev) prev.els.forEach(e=>e.classList.remove("on")); if(i>=lim) return onDone(total);
+      const s=stops[i++]; if(s.page!==page) turn(s.page); s.els.forEach(e=>e.classList.add("on")); if(moving) put(moving,s); beatSound(s.head); prev=s;
+      const per=st.k==="dot"?total/stops.length:Math.max(s.len,total/stops.length*.5); // 点は一定のリズム、エリアは字数ぶん
+      later(tick,Math.max(140,per/getCpm()*60000)); };
+    info(); turn(0); let c=3; const cd=()=>{ if(tk!==playToken) return; if(!c){ $("count").remove(); return tick(); } $("count").textContent=c--; beatSound(true); later(cd,550); }; cd(); };
+  (document.fonts&&document.fonts.ready||Promise.resolve()).then(()=>requestAnimationFrame(start));
+}
+/* パッと見：1ページを一瞬だけ見て、何の話かあてる */
+function glance(t, onDone){
+  const tk=playToken, ms={low:3500,mid:2500,adult:1800}[S.level];
+  plBody().innerHTML=`<p class="pl-ask">${UI("何の 話か、パッと 見て あてよう")}</p><p class="pl-note">${UI(`文章が ${ms/1000}秒だけ 出ます。読まずに、目に 入った ことばを ひろおう。`)}</p><button class="big-btn" id="gl-go">${UI("見る")}</button>`;
+  $("gl-go").onclick=()=>{ sfx("tap"); plBody().innerHTML=pageHtml(t); $("sp-dn").remove(); $("sp-up").remove(); const c=$("count"); c.textContent="●"; $("sheet").classList.add("veil");
+    later(()=>{ if(tk!==playToken) return; c.remove(); $("sheet").classList.remove("veil"); later(ask,ms); },800); };
+  const ask=()=>{ if(tk!==playToken) return; const others=shuffle(TEXTS[S.level].filter(x=>x!==t&&x.genre!==t.genre)).slice(0,2), cs=shuffle([t,...others]);
+    plBody().innerHTML=`<p class="pl-ask">${UI("何の 話だった？")}</p><div class="chips col">${cs.map(x=>`<button class="chip">${titleHtml(x)}</button>`).join("")}</div>`;
+    const bs=[...plBody().querySelectorAll(".chip")]; bs.forEach((b,k)=>b.onclick=()=>{ lockButtons(b.parentNode); const r=cs[k]===t, a=bs[cs.indexOf(t)]; a.classList.add("good"); a.insertAdjacentHTML("beforeend",RED_O); if(!r) b.classList.add("bad"); sfx(r?"correct":"wrong"); later(onDone,r?700:1500); }); };
+}
+function startStep(pick){ // pickがあれば自由練習（段は動かない）
+  openPlay(); const L=stepState(), n=pick==null?L.n:pick, st=STAGES[n], free=pick!=null&&pick!==L.n, t=pickReadable(), names=["パッと見る","リズム","読む","思い出す"];
+  let cpm=L.cpm; const get=()=>cpm, set=v=>{ cpm=Math.max(80,Math.min(STEP_CAP[S.level],v)); };
+  stepBar(names,0);
+  glance(t,()=>{ stepBar(names,1); runStops(t,{...STAGES[Math.min(n,2)]},get,set,true,()=>{ stepBar(names,2); runStops(t,st,get,set,false,chars=>{ S.chars+=chars; save(); stepBar(names,3); checkStep(t,(ok,m)=>finishStep(t,n,free,cpm,ok,m)); }); }); });
+}
+function finishStep(t,n,free,cpm,ok,m){
+  const L=stepState(), good=ok>=m*.8, bad=ok<m*.6; let up=false, msg;
+  if(free) msg=good?"分かって 読めました。":"速さを 下げて、もう一度 やってみよう。";
+  else if(good){ L.ok++; L.cpm=Math.min(STEP_CAP[S.level],Math.round(cpm*1.04)); if(L.ok>=STEP_GOAL&&L.n<STAGES.length-1){ L.n++; L.ok=0; up=true; msg=`つぎの 段「${STAGES[L.n].n}」に すすみます。`; } else msg=L.n===STAGES.length-1&&L.ok>=STEP_GOAL?`つぎは ${L.cpm}字/分で ためそう。`:`あと ${STEP_GOAL-L.ok}回で つぎの 段です。`; }
+  else { L.cpm=bad?Math.max(80,Math.round(cpm*.9)):cpm; msg=bad?`つぎは ${L.cpm}字/分に 下げて、しっかり 読もう。`:"あと 少し。同じ 速さで もう一度。"; }
+  rememberText(t); save(); finishSession("step"); addXp(20+ok*6); sfx(up?"levelup":"finish"); if(up) confetti(50); plTop().innerHTML=quitBtn;
+  plBody().innerHTML=`<div class="res">${ok===m?hanamaru():""}<div class="num">${ok}/${m}</div><p class="say">${UI(msg)}</p>${ladderHtml()}<div class="btns"><button class="big-btn" onclick="startStep(${free?n:""})">もう1回</button><button class="big-btn ghost" onclick="showScreen('screen-home')">ホームへ</button></div></div>`;
+}
+function ladderHtml(){ const L=stepState(); return `<ol class="ladder">${STAGES.map((s,i)=>`<li class="${i<L.n?"ok":i===L.n?"now":""}"><button onclick="startStep(${i})" ${i>L.n?"disabled":""}><b>${UI(s.n)}</b><small>${i<L.n?"クリア":i===L.n?Array.from({length:STEP_GOAL},(_,k)=>k<L.ok?"●":"○").join(""):UI("まだ")}</small></button></li>`).join("")}</ol>`; }
+Object.assign(window,{startStep});
 
 /* ---------------- 初期化 ---------------- */
 function init(){
