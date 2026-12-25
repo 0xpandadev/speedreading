@@ -572,6 +572,19 @@ body.playing #hud{display:none;}
 @media (max-width:900px){.pager{font-size:21px;} .pager.size-l{font-size:25px;} .sheet.pager{padding:18px 16px;}}
 .rtools:has(#sp-dn){flex-wrap:nowrap;} @media (max-width:900px){.rtools:has(#sp-dn) .sp{white-space:normal; font-size:14px;} .rtools #sp-dn,.rtools #sp-up{white-space:nowrap; padding:0 12px;}}
 .pager .t ruby{white-space:nowrap;}
+/* なぞ・事件ファイル */
+.ask3{font-size:19px; font-weight:700; margin:4px 0 10px;} .nazo3{display:grid; grid-template-columns:repeat(3,1fr); gap:10px;} .nazo{border:none; border-radius:14px; min-height:132px; padding:14px 12px; font-family:inherit; font-weight:700; font-size:17px; line-height:1.8; color:var(--ink); text-align:left; cursor:pointer; display:flex; align-items:center;} .nazo.n0{background:#ffe94d;} .nazo.n1{background:#ffb9ab;} .nazo.n2{background:#a9ebd3;} .nazo:hover{box-shadow:inset 0 0 0 3px var(--ink);}
+.pl-body .nazo3{max-width:900px; width:100%; margin:0 auto;} .pl-body .nazo{min-height:190px; font-size:21px; padding:20px;}
+.link{background:none; border:none; font-family:inherit; font-size:15px; font-weight:700; color:var(--ultra); text-decoration:underline; min-height:44px; cursor:pointer; display:block; margin:6px auto 0;}
+.chip.mine{box-shadow:inset 0 0 0 4px var(--ultra);} .solved{background:#fff; border:2px solid var(--ink); border-radius:16px; padding:18px 24px; max-width:640px; margin:0 auto 14px;} .solved p{margin:0; font-weight:700;} .solved b{display:block; font-size:26px; line-height:1.7;} .solved small{font-size:15px; font-weight:700; color:var(--ink-soft);}
+.case-no{font-size:18px;} .case-in{max-width:680px; margin:0 auto 18px; font-size:19px; line-height:2; font-weight:700;} .case{display:grid; grid-template-columns:1fr 1.25fr; gap:18px; align-items:start; padding-bottom:110px;} .case h3{margin:0 0 6px; font-size:18px;} .memo{background:#fff6b3; border-radius:6px; padding:16px;} .wits{display:grid; gap:12px;} .wit{background:#fff; border:1px solid #c6cce3; border-radius:14px; padding:14px 16px;}
+.ev{display:block; position:relative; width:100%; text-align:left; background:none; border:none; border-top:1px solid rgba(16,20,46,.16); font-family:inherit; font-size:18px; line-height:1.9; color:var(--ink)!important; padding:9px 10px; min-height:48px; cursor:pointer; opacity:1!important;} .ev:hover{background:rgba(27,44,232,.07);} .ev.on{background:var(--ultra); color:#fff!important; border-radius:8px;}
+.case-bar{position:fixed; left:0; right:0; bottom:0; background:#fff; border-top:2px solid var(--ink); display:flex; align-items:center; justify-content:center; gap:20px; padding:12px 20px; z-index:5;} .case-bar p{margin:0; font-weight:700;} .case-bar .big-btn{width:auto; margin:0; padding:12px 28px;} .case-bar .big-btn:disabled{opacity:.4;}
+.slots{display:flex; gap:6px; justify-content:center; margin:6px 0 16px; flex-wrap:wrap;} .slots span{width:42px; height:54px; display:flex; align-items:center; justify-content:center; border:2px dashed #aab2d6; border-radius:8px; font-size:22px; color:var(--ink-soft); font-weight:700;} .slots .got{border:2px solid var(--ink); background:#fff; color:var(--red); font-family:var(--disp); font-weight:400;}
+.case-home{display:grid; grid-template-columns:1.1fr 1fr; gap:24px; background:#e4e8f8; border-radius:16px; padding:22px; align-items:center;} .case-ttl{font-size:22px; font-weight:700; margin:0;} .case-lead{margin:6px 0 14px; line-height:1.9; font-weight:700;} .case-home .big-btn{max-width:340px; margin:0;} .case-old{display:flex; flex-wrap:wrap; gap:6px;} .case-old button{border:1px solid #aab2d6; background:#fff; border-radius:8px; min-height:44px; padding:0 12px; font-family:inherit; font-size:14px; font-weight:700; color:var(--ink); cursor:pointer;} .zk-btn{min-height:44px; padding:6px 16px;}
+.zukan{width:100%; align-self:start;} .zukan details{background:#fff; border:1px solid #d5daee; border-radius:14px; margin-bottom:10px; padding:0 16px;} .zukan summary{padding:14px 0; font-size:18px; font-weight:700; cursor:pointer;} .zukan summary small{margin-left:12px; color:var(--ink-soft);} .zk{display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:8px; padding-bottom:16px;} .zk button{border:2px dashed #b9c0de; background:#f3f5fb; border-radius:10px; padding:10px 12px; text-align:left; font-family:inherit; font-size:15px; line-height:1.8; font-weight:700; color:var(--ink); cursor:pointer;} .zk button b{display:block; color:var(--ultra); font-size:17px;} .zk .got{border:2px solid var(--ultra); background:#fff;} .zk .gold{background:#fff1a6; border-color:#b98a00;}
+@media (max-width:900px){.nazo3{grid-template-columns:1fr; gap:8px;} .nazo,.pl-body .nazo{min-height:64px; padding:10px 14px; font-size:17px;} .case,.case-home{grid-template-columns:1fr;} .case-bar{flex-direction:column; gap:6px; padding:8px 14px 12px;} .case{padding-bottom:130px;} .slots span{width:30px; height:42px; font-size:18px;} .solved b{font-size:21px;}}
+.ev.on rt{color:#fff!important;}
 </style>
 </head>
 <body>
@@ -620,6 +633,10 @@ body.playing #hud{display:none;}
         <div id="plan-go"></div>
       </div>
       <div class="cal" id="cal"></div>
+    </div>
+    <div class="sec">
+      <div class="sec-h"><h2><ruby>事件<rt>じけん</rt></ruby>ファイル</h2><button class="tool zk-btn" onclick="startZukan()"><span><ruby>謎<rt>なぞ</rt></ruby>ずかん　<b id="zk-n" style="display:inline"></b></span></button></div>
+      <div id="case-area"></div>
     </div>
     <div class="sec">
       <div class="sec-h"><h2><ruby>速読<rt>そくどく</rt></ruby>ステップ</h2><span class="hint">8わり <ruby>分<rt>わ</rt></ruby>かった <ruby>回<rt>かい</rt></ruby>が 3つで つぎの <ruby>段<rt>だん</rt></ruby>へ</span></div>
@@ -1478,7 +1495,7 @@ const DEFAULT_STATE = () => ({
  totals:{all:0, flash:0, chunk:0, pace:0, schulte:0, photo:0, eye:0, check:0},
  daily:{day:"", quests:[], counts:{}, claimed:[]},
  fontScale:0,
- measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, plan:null, stamps:{}, ladder:{}, tate:true, big:false
+ measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, plan:null, stamps:{}, ladder:{}, zukan:{}, cases:{n:0,day:null}, tate:true, big:false
 });
 let S = DEFAULT_STATE();
 try{
@@ -1607,7 +1624,7 @@ const AUTO_RUBY_VERB = {
  const seen={}; // 本文のどこかで付けた読みが1通りだけの熟語は、ほかの場所でも使う
  for(const l in TEXTS) for(const t of TEXTS[l]) for(const m of (t.html+JSON.stringify(t.quiz)).matchAll(/<ruby>([一-鿿々]{2,})<rt>([^<]+)<\/rt>/g)) (seen[m[1]]=seen[m[1]]||new Set()).add(m[2]);
  for(const k in seen) if(seen[k].size===1) add(AUTO_RUBY,{[k]:[...seen[k]][0]});
- add(AUTO_RUBY,{筆者:"ひっしゃ",登録:"とうろく",遺産:"いさん",世界遺産:"せかいいさん",特徴:"とくちょう",古代:"こだい",気持:"きも",見分:"みわ",土地:"とち",仕事:"しごと",最古:"さいこ",正体:"しょうたい",物質:"ぶっしつ",母親:"ははおや",利用:"りよう",代表:"だいひょう",友達:"ともだち",星座:"せいざ",反転:"はんてん",目立:"めだ",地面:"じめん",同時:"どうじ",青色:"あおいろ",上流:"じょうりゅう",下流:"かりゅう",土砂:"どしゃ",国内:"こくない",祖母:"そぼ",祖父:"そふ",遠回:"とおまわ",夕焼:"ゆうや",位置:"いち",表現:"ひょうげん",中学受験:"ちゅうがくじゅけん",放出:"ほうしゅつ",見直:"みなお",政府:"せいふ",最終的:"さいしゅうてき",寿命:"じゅみょう",他人:"たにん",名前:"なまえ",協力:"きょうりょく",目印:"めじるし",単位:"たんい",最大:"さいだい",最大級:"さいだいきゅう",反応:"はんのう",南東:"なんとう",動作:"どうさ",国民:"こくみん",短歌:"たんか",日光:"にっこう",時期:"じき",過半数:"かはんすう",評価:"ひょうか",草食:"そうしょく",飛騨:"ひだ",赤石:"あかいし",倍率:"ばいりつ",完成:"かんせい",東京:"とうきょう",王将:"おうしょう",玉将:"ぎょくしょう",裏側:"うらがわ",表側:"おもてがわ",確認:"かくにん",過程:"かてい",電球:"でんきゅう",宝物:"たからもの",夢中:"むちゅう",黄色:"きいろ",実力:"じつりょく",横書:"よこが",縦書:"たてが",見本:"みほん",最高記録:"さいこうきろく",記録:"きろく",内容:"ないよう",正解:"せいかい",以上:"いじょう",前回:"ぜんかい",週間後:"しゅうかんご",競走:"きょうそう",練習:"れんしゅう",運動:"うんどう",算数:"さんすう",原稿用紙:"げんこうようし",長文道場:"ちょうぶんどうじょう",接続語:"せつぞくご",指示語:"しじご",逆接:"ぎゃくせつ",順接:"じゅんせつ",例示:"れいじ",理由:"りゆう",対比:"たいひ",補足:"ほそく",転換:"てんかん",添加:"てんか",選択:"せんたく",前半:"ぜんはん",後半:"こうはん",野:"の",兵士:"へいし",石碑:"せきひ",将棋:"しょうぎ",旅人:"たびびと",罪人:"ざいにん",極楽:"ごくらく",地獄:"じごく",紳士:"しんし",猟師:"りょうし",手袋:"てぶくろ",料理店:"りょうりてん"});
+ add(AUTO_RUBY,{事件:"じけん",証言:"しょうげん",現場:"げんば",解決:"かいけつ",一年:"いちねん",筆者:"ひっしゃ",登録:"とうろく",遺産:"いさん",世界遺産:"せかいいさん",特徴:"とくちょう",古代:"こだい",気持:"きも",見分:"みわ",土地:"とち",仕事:"しごと",最古:"さいこ",正体:"しょうたい",物質:"ぶっしつ",母親:"ははおや",利用:"りよう",代表:"だいひょう",友達:"ともだち",星座:"せいざ",反転:"はんてん",目立:"めだ",地面:"じめん",同時:"どうじ",青色:"あおいろ",上流:"じょうりゅう",下流:"かりゅう",土砂:"どしゃ",国内:"こくない",祖母:"そぼ",祖父:"そふ",遠回:"とおまわ",夕焼:"ゆうや",位置:"いち",表現:"ひょうげん",中学受験:"ちゅうがくじゅけん",放出:"ほうしゅつ",見直:"みなお",政府:"せいふ",最終的:"さいしゅうてき",寿命:"じゅみょう",他人:"たにん",名前:"なまえ",協力:"きょうりょく",目印:"めじるし",単位:"たんい",最大:"さいだい",最大級:"さいだいきゅう",反応:"はんのう",南東:"なんとう",動作:"どうさ",国民:"こくみん",短歌:"たんか",日光:"にっこう",時期:"じき",過半数:"かはんすう",評価:"ひょうか",草食:"そうしょく",飛騨:"ひだ",赤石:"あかいし",倍率:"ばいりつ",完成:"かんせい",東京:"とうきょう",王将:"おうしょう",玉将:"ぎょくしょう",裏側:"うらがわ",表側:"おもてがわ",確認:"かくにん",過程:"かてい",電球:"でんきゅう",宝物:"たからもの",夢中:"むちゅう",黄色:"きいろ",実力:"じつりょく",横書:"よこが",縦書:"たてが",見本:"みほん",最高記録:"さいこうきろく",記録:"きろく",内容:"ないよう",正解:"せいかい",以上:"いじょう",前回:"ぜんかい",週間後:"しゅうかんご",競走:"きょうそう",練習:"れんしゅう",運動:"うんどう",算数:"さんすう",原稿用紙:"げんこうようし",長文道場:"ちょうぶんどうじょう",接続語:"せつぞくご",指示語:"しじご",逆接:"ぎゃくせつ",順接:"じゅんせつ",例示:"れいじ",理由:"りゆう",対比:"たいひ",補足:"ほそく",転換:"てんかん",添加:"てんか",選択:"せんたく",前半:"ぜんはん",後半:"こうはん",野:"の",兵士:"へいし",石碑:"せきひ",将棋:"しょうぎ",旅人:"たびびと",罪人:"ざいにん",極楽:"ごくらく",地獄:"じごく",紳士:"しんし",猟師:"りょうし",手袋:"てぶくろ",料理店:"りょうりてん"});
  delete AUTO_RUBY.野;
  add(AUTO_RUBY_VERB,{何:[["なに","がをもか"],["なん","のとだ"]],上:[["あ","がげ"],["うえ","にのをはでへ"]],下:[["さ","がげ"],["お","りろ"],["くだ","ら"],["した","にのをはでへ"]],述:[["の","べ"]],初:[["はじ","め"]],分:[["わ","けかっ"]],育:[["そだ","てつちっ"]],運:[["はこ","ばびぶべぼん"]],暮:[["く","らし"]],必:[["かなら","ず"]],早:[["はや","いくさ"]],細:[["こま","か"],["ほそ","いく"]],吸:[["す","いうわえっ"]],建:[["た","てつっ"]],納:[["おさ","めま"]],最:[["もっと","も"]],若:[["わか","いく"]],悲:[["かな","し"]],定:[["さだ","めま"]],認:[["みと","めま"]],先:[["さき","にのへ"]],広:[["ひろ","まいくがげめ"]],助:[["たす","けか"]],来:[["き","てたま"],["く","る"],["こ","なよ"]],飲:[["の","みむまんめ"]],急:[["きゅう","なに"],["いそ","ぐいが"]],通:[["つう","じ"],["とお","るらりっ"],["かよ","うわえお"]],燃:[["も","えや"]],晴:[["は","れ"]],組:[["く","みむまん"]],問:[["と","いわう"]],求:[["もと","めま"]],挙:[["あ","げが"]],等:[["ひと","し"]],帰:[["かえ","るらりっれ"]],加:[["くわ","えわ"]],静:[["しず","か"]],表:[["あらわ","しすさせれ"],["おもて","のに"]],亡:[["な","く"]],売:[["う","るらりっれ"]],追:[["お","いうわっえ"]],増:[["ふ","やえ"],["ま","しす"]],働:[["はたら","くきいかけ"]],囲:[["かこ","まみむん"]],確:[["たし","か"]],連:[["つ","れ"],["つら","な"]],豊:[["ゆた","か"]],止:[["と","めままっ"]],回:[["まわ","るらりっし"]],渡:[["わた","るらりっし"]],結:[["むす","びぶばん"]],関:[["かか","わ"]],対:[["たい","しす"]],利:[["き","くきい"]],争:[["あらそ","いうわっ"]],焼:[["や","きくかいけ"]],着:[["つ","くきいけ"],["き","るてた"]],負:[["ま","けか"]],押:[["お","しすさせ"]],浮:[["う","かくきい"]],貧:[["まず","し"]],満:[["み","たちつ"]],支:[["ささ","え"]],教:[["おし","え"],["おそ","わ"]],立:[["た","たちつてっ"]],平:[["たい","ら"]],吹:[["ふ","きくかい"]],防:[["ふせ","ぐぎいが"]],栄:[["さか","え"]],戦:[["たたか","いうわっえ"]],応:[["おう","じ"]],開:[["ひら","くきいか"],["あ","け"]],縮:[["ちぢ","めまむ"]],寒:[["さむ","いくさ"]],休:[["やす","みむまん"]],珍:[["めずら","し"]],決:[["けっ","し"],["き","めま"]],住:[["す","むみまん"]],重:[["かさ","ねな"],["おも","いくさみ"]],成:[["な","りるらっ"]],明:[["あか","る"],["あき","ら"],["あ","け"]],願:[["ねが","いうわっ"]],打:[["う","ちつたっ"]],超:[["こ","え"]],涼:[["すず","し"]],沿:[["そ","っいう"]],直:[["なお","すしさせっ"]],映:[["うつ","すしるらっ"]],苦:[["くる","し"]],互:[["たが","い"]],浅:[["あさ","いく"]],黙:[["だま","っる"]],含:[["ふく","まむみん"]],混:[["ま","ぜざ"]],疑:[["うたが","いうわっ"]],閉:[["と","じざ"],["し","め"]],泣:[["な","きくかい"]],逃:[["に","げが"]],固:[["かた","まくいめ"]],適:[["てき","し"]],産:[["う","みむまん"]],隔:[["へだ","たて"]],進:[["すす","むまみんめ"]],厚:[["あつ","いく"]],過:[["す","ぎご"]],貸:[["か","しすさ"]],喜:[["よろこ","んぶびば"]],欠:[["か","けく"]],遅:[["おく","れ"],["おそ","いく"]],薄:[["うす","いくれ"]],比:[["くら","べ"]],暖:[["あたた","か"]],扱:[["あつか","っわいう"]],危:[["あぶ","な"]],選:[["えら","ぶびばんべ"]],始:[["はじ","めま"]],速:[["はや","いくさ"]],答:[["こた","え"]],前:[["まえ","にのはが"]],迷:[["まよ","っうわい"]],残:[["のこ","るりっしさ"]]});
  add(AUTO_RUBY_NOUN,{日:"ひ",葉:"は",物:"もの",金:"かね",彼:"かれ",次:"つぎ",村:"むら",町:"まち",形:"かたち",雲:"くも",別:"べつ",冬:"ふゆ",夏:"なつ",春:"はる",秋:"あき",点:"てん",糸:"いと",差:"さ",命:"いのち",曲:"きょく",味:"あじ",卵:"たまご",舌:"した",液:"えき",国:"くに",子:"こ",種:"たね",湯:"ゆ",口:"くち",底:"そこ",層:"そう",船:"ふね",鼻:"はな",波:"なみ",根:"ね",西:"にし",東:"ひがし",南:"みなみ",北:"きた",息:"いき",横:"よこ",岩:"いわ",元:"もと",妹:"いもうと",弟:"おとうと",兄:"あに",姉:"あね",母:"はは",父:"ちち",影:"かげ",姿:"すがた",神:"かみ",茎:"くき",鉄:"てつ",銅:"どう",桜:"さくら",客:"きゃく",算:"さん",量:"りょう",型:"かた",身:"み",砂:"すな",旅:"たび",字:"じ",本:"ほん",線:"せん",気:"き",後:"あと"});
@@ -1745,7 +1762,7 @@ function touchStreak(){
 }
 
 /* ---------------- きょうの練習 ---------------- */
-const PLAN_KIND={step:"drill",pace:"drill",chunk:"drill",flash:"drill",game:"game",one:"read",course:"read",dojo:"read",test:"read",review:"review"};
+const PLAN_KIND={step:"drill",pace:"drill",chunk:"drill",flash:"drill",game:"game",one:"read",case:"read",course:"read",dojo:"read",test:"read",review:"review"};
 function ensureDaily(){ const t=todayStr(); if(!S.plan||S.plan.day!==t){ S.plan={day:t,done:[]}; save(); } }
 function questEvent(mode){
   ensureDaily(); const k=PLAN_KIND[mode], p=S.plan;
@@ -2963,14 +2980,15 @@ const kanaOnly = s=>/^[ぁ-ゖァ-ヶー]+$/.test(s);
 const RUBY_CACHE = new Map();
 function rubyMap(t){
   if(RUBY_CACHE.has(t.html)) return RUBY_CACHE.get(t.html);
-  const m={}; for(const x of t.html.matchAll(/<ruby>([^<]+)<rt>([^<]*)<\/rt><\/ruby>/g)) if(!kanaOnly(x[1])) m[x[1]]=x[2];
+  const m={}; for(const x of t.html.matchAll(/<ruby>([^<]+)<rt>([^<]*)<\/rt><\/ruby>(.?)/g)) if(!kanaOnly(x[1])) m[x[1].length===1?x[1]+x[3]:x[1]]=x[2]; // 1字は送りがなで読みが変わるので、次の字まで同じときだけ使う
+  for(const k in m) if(k.length===2&&/^[一-鿿々]$/.test(k[1])&&!t.html.includes("<ruby>"+k+"<rt>")) delete m[k];
   RUBY_CACHE.set(t.html,m); return m;
 }
 function deco(plain, t){ // 平文へ、その文章で使われているふりがなをもどす
   const m=rubyMap(t), ks=Object.keys(m).sort((a,b)=>b.length-a.length);
   if(!ks.length) return autoRuby(plain);
   const re=new RegExp(ks.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|"),"g");
-  return autoRuby(plain.replace(re, w=>`<ruby>${w}<rt>${m[w]}</rt></ruby>`));
+  return autoRuby(plain.replace(re, (w,i,s)=>{ const one=/^[一-鿿々]([^一-鿿々]|$)/.test(w); if(one&&/[一-鿿々]/.test(s[i-1]||"")) return w; const h=one?w[0]:w; return `<ruby>${h}<rt>${m[w]}</rt></ruby>${w.slice(h.length)}`; }));
 }
 const wordsOf = s => [...new Set(s.match(/[一-鿿々]{2,5}|[ァ-ヶー]{3,}/g)||[])];
 const SWAPS = [["大きい","小さい"],["大きく","小さく"],["大きな","小さな"],["多い","少ない"],["多く","少なく"],["高い","低い"],["高く","低く"],["長い","短い"],["長く","短く"],["強い","弱い"],["強く","弱く"],["重い","軽い"],["速い","おそい"],["早く","おそく"],["新しい","古い"],["暑い","寒い"],["増え","減り"],["ふえ","へり"],["明るい","暗い"],["広い","せまい"],["近い","遠い"],["近く","遠く"],["はじめて","最後に"],["必ず","めったに"],["うれし","かなし"],["右","左"],["東","西"],["南","北"],["春","秋"],["夏","冬"],["朝","夜"]];
@@ -3108,8 +3126,8 @@ function readStep(t, head, onDone){
     $("rd-done").onclick=()=>{ if(tk!==playToken) return; sfx("finish"); S.chars+=chars; save(); onDone({sec:(performance.now()-t0)/1000, chars}); };
   };
 }
-function checkStep(t, onDone){
-  const qs=makeCheck(t); let i=0, ok=0; const tk=playToken;
+function checkStep(t, onDone, first){
+  let qs=makeCheck(t); if(first>=0){ const q=t.quiz[first]; qs=[{mc:q}].concat(qs.filter(x=>x.mc!==q)).slice(0,qs.length); } let i=0, ok=0; const tk=playToken;
   const next=()=>{ if(tk!==playToken) return; if(i>=qs.length) return onDone(ok,qs.length);
     const q=qs[i++], tf=!q.mc, cs=tf?[UI("同じ"),"ちがう"]:shuffle([0,1,2]), good=k=>tf?(k===0)===q.ok:cs[k]===0;
     plBody().innerHTML=`<p class="pl-note">${UI(`${i} / ${qs.length}　${tf?"本文と 同じ 内容？":"本文に 書いてあった ことは？"}`)}</p><div class="bigtext">${deco(tf?q.s:plainText(q.mc.q),t)}</div><div class="${tf?"tf":"chips col"}">${cs.map((c,k)=>`<button class="chip" data-k="${k}">${tf?c:deco(plainText(q.mc.c[c]),t)}</button>`).join("")}</div><div id="why"></div>`;
@@ -3236,7 +3254,7 @@ window.homeSpeed=v=>{ const c=Math.max(100,Math.min(2000,S.paceCpm[S.level]+v));
 function renderSpeed(){ $("spd").innerHTML=`<span>${UI("文章の 速さ")}</span><button onclick="homeSpeed(-50)" aria-label="ゆっくり">−</button><b>${S.paceCpm[S.level]}</b><span>${UI("字/分")}</span><button onclick="homeSpeed(50)" aria-label="はやく">＋</button>`; }
 function planSteps(){ // 日がわり。どのしかけ・ゲームをやっても、その段は「できた」になる
   const n=dayGap("2026-01-01",isoToday()), g=GAMES[n%GAMES.length], due=srsDue().length;
-  const p=[{k:"drill",name:`速読ステップ「${STAGES[stepState().n].n}」`,min:"3分",go:"startStep()"},{k:"game",name:`1分ゲーム「${g.name}」`,min:"1分",go:`startGame('${g.id}')`},{k:"read",name:"1本 読んで 思い出す",min:"3分",go:"startOne()"}];
+  const p=[{k:"drill",name:"なぞを 1つ とく",min:"3分",go:"chooseNazo()"},{k:"game",name:`1分ゲーム「${g.name}」`,min:"1分",go:`startGame('${g.id}')`},caseNo()<CASES.length||caseToday()?{k:"read",name:caseToday()?`事件ファイル「${CASES[caseNo()-1].t}」`:`事件ファイル「${CASES[caseNo()].t}」`,min:"3分",go:caseToday()?`startCase(${caseNo()-1})`:`startCase(${caseNo()})`}:{k:"read",name:"1本 読んで 思い出す",min:"3分",go:"startOne()"}];
   if(due||S.plan.done.includes("review")) p.push({k:"review",name:"前に 読んだ 文章の ふくしゅう",min:"1分",go:"startReview()"});
   return p;
 }
@@ -3252,8 +3270,8 @@ function renderHome(){
   const ps=planSteps(), done=S.plan.done, next=ps.find(p=>!done.includes(p.k));
   $("today-title").innerHTML=UI(next?"きょうの 練習":"きょうの 練習、ぜんぶ できました");
   $("plan").innerHTML=ps.map(p=>{ const ok=done.includes(p.k); return `<li class="${ok?"ok":p===next?"next":""}"><button onclick="${p.go}"><span class="tick">${ok?RED_O:""}</span><span>${UI(p.name)}</span><small>${ok?"できた":p.min}</small></button></li>`; }).join("");
-  $("plan-go").innerHTML=next?`<button class="big-btn violet" onclick="${next.go}">${done.length?"つぎへ":"はじめる"}</button>`:`<button class="big-btn ghost" onclick="startOne()">${UI("もう1本 読む")}</button>`;
-  renderCal(); renderSpeed(); $("ladder").innerHTML=ladderHtml();
+  $("plan-go").innerHTML=next&&next.k==="drill"?`<p class="ask3">${UI("どれが 気になる？")}</p><div id="nazo-area">${nazoCards()}</div><button class="link" onclick="moreNazo()">${UI("ほかの なぞを 見る")}</button>`:next?`<button class="big-btn violet" onclick="${next.go}">${done.length?"つぎへ":"はじめる"}</button>`:`<button class="big-btn ghost" onclick="chooseNazo()">${UI("もう1つ なぞを とく")}</button>`;
+  renderCal(); renderSpeed(); $("ladder").innerHTML=ladderHtml(); $("case-area").innerHTML=caseHome(); $("zk-n").textContent=`${zukanCount()} / ${nazoPool().length}`;
   $("drills").innerHTML=DRILLS.map(d=>`<button class="drill" onclick="startDrill('${d.id}')"><span aria-hidden="true">${d.demo()}</span><b>${UI(d.name)}</b><small>${UI(d.sub)}</small></button>`).join("");
   $("games").innerHTML=GAMES.map((g,i)=>{ const r=S.game[g.id]; return `<button class="drill g${i}" onclick="startGame('${g.id}')"><span class="demo" aria-hidden="true">${UI(g.demo)}</span><b>${UI(g.name)}</b><small>${r&&r.best?UI(`さいこう ${r.best}点`):UI(g.skill)}</small></button>`; }).join("");
   const l=measuresOf().slice(-1)[0];
@@ -3345,32 +3363,136 @@ function runStops(t, st, getCpm, setCpm, dry, onDone){
     info(); turn(0); let c=3; const cd=()=>{ if(tk!==playToken) return; if(!c){ $("count").remove(); return tick(); } $("count").textContent=c--; beatSound(true); later(cd,550); }; cd(); };
   (document.fonts&&document.fonts.ready||Promise.resolve()).then(()=>requestAnimationFrame(start));
 }
-/* パッと見：1ページを一瞬だけ見て、何の話かあてる */
-function glance(t, onDone){
-  const tk=playToken, ms={low:3500,mid:2500,adult:1800}[S.level];
-  plBody().innerHTML=`<p class="pl-ask">${UI("何の 話か、パッと 見て あてよう")}</p><p class="pl-note">${UI(`文章が ${ms/1000}秒だけ 出ます。読まずに、目に 入った ことばを ひろおう。`)}</p><button class="big-btn" id="gl-go">${UI("見る")}</button>`;
-  $("gl-go").onclick=()=>{ sfx("tap"); plBody().innerHTML=pageHtml(t); $("sp-dn").remove(); $("sp-up").remove(); const c=$("count"); c.textContent="●"; $("sheet").classList.add("veil");
-    later(()=>{ if(tk!==playToken) return; c.remove(); $("sheet").classList.remove("veil"); later(ask,ms); },800); };
-  const ask=()=>{ if(tk!==playToken) return; const others=shuffle(TEXTS[S.level].filter(x=>x!==t&&x.genre!==t.genre)).slice(0,2), cs=shuffle([t,...others]);
-    plBody().innerHTML=`<p class="pl-ask">${UI("何の 話だった？")}</p><div class="chips col">${cs.map(x=>`<button class="chip">${titleHtml(x)}</button>`).join("")}</div>`;
-    const bs=[...plBody().querySelectorAll(".chip")]; bs.forEach((b,k)=>b.onclick=()=>{ lockButtons(b.parentNode); const r=cs[k]===t, a=bs[cs.indexOf(t)]; a.classList.add("good"); a.insertAdjacentHTML("beforeend",RED_O); if(!r) b.classList.add("bad"); sfx(r?"correct":"wrong"); later(onDone,r?700:1500); }); };
-}
-function startStep(pick){ // pickがあれば自由練習（段は動かない）
-  openPlay(); const L=stepState(), n=pick==null?L.n:pick, st=STAGES[n], free=pick!=null&&pick!==L.n, t=pickReadable(), names=["パッと見る","リズム","読む","思い出す"];
+function startStep(pick, raw){ // pickがあれば自由練習（段は動かない）
+  if(!raw){ if(pick==null||pick===stepState().n) return chooseNazo(); raw=shuffle(nazoPool())[0]; }
+  openPlay(); const L=stepState(), n=pick==null?L.n:pick, st=STAGES[n], free=pick!=null&&pick!==L.n, t=textOf(raw), names=["よそう","リズム","読む","答え"];
   let cpm=L.cpm; const get=()=>cpm, set=v=>{ cpm=Math.max(80,Math.min(STEP_CAP[S.level],v)); };
   stepBar(names,0);
-  glance(t,()=>{ stepBar(names,1); runStops(t,{...STAGES[Math.min(n,2)]},get,set,true,()=>{ stepBar(names,2); runStops(t,st,get,set,false,chars=>{ S.chars+=chars; save(); stepBar(names,3); checkStep(t,(ok,m)=>finishStep(t,n,free,cpm,ok,m)); }); }); });
+  const warm=next=>L.ok===0||free?runStops(t,{...STAGES[Math.min(n,2)]},get,set,true,next):next(); // 点だけの練習は、新しい段に入ったときだけ
+  guessStep(t,guess=>{ stepBar(names,1); warm(()=>{ stepBar(names,2); runStops(t,st,get,set,false,chars=>{ S.chars+=chars; save(); stepBar(names,3); checkStep(t,(ok,m)=>finishStep(t,n,free,cpm,ok,m,guess),nazoIdx(t)); }); }); });
 }
-function finishStep(t,n,free,cpm,ok,m){
+function finishStep(t,n,free,cpm,ok,m,guess){
   const L=stepState(), good=ok>=m*.8, bad=ok<m*.6; let up=false, msg;
   if(free) msg=good?"分かって 読めました。":"速さを 下げて、もう一度 やってみよう。";
   else if(good){ L.ok++; L.cpm=Math.min(STEP_CAP[S.level],Math.round(cpm*1.04)); if(L.ok>=STEP_GOAL&&L.n<STAGES.length-1){ L.n++; L.ok=0; up=true; msg=`つぎの 段「${STAGES[L.n].n}」に すすみます。`; } else msg=L.n===STAGES.length-1&&L.ok>=STEP_GOAL?`つぎは ${L.cpm}字/分で ためそう。`:`あと ${STEP_GOAL-L.ok}回で つぎの 段です。`; }
   else { L.cpm=bad?Math.max(80,Math.round(cpm*.9)):cpm; msg=bad?`つぎは ${L.cpm}字/分に 下げて、しっかり 読もう。`:"あと 少し。同じ 速さで もう一度。"; }
   rememberText(t); save(); finishSession("step"); addXp(20+ok*6); sfx(up?"levelup":"finish"); if(up) confetti(50); plTop().innerHTML=quitBtn;
-  plBody().innerHTML=`<div class="res">${ok===m?hanamaru():""}<div class="num">${ok}/${m}</div><p class="say">${UI(msg)}</p>${ladderHtml()}<div class="btns"><button class="big-btn" onclick="startStep(${free?n:""})">もう1回</button><button class="big-btn ghost" onclick="showScreen('screen-home')">ホームへ</button></div></div>`;
+  plBody().innerHTML=`<div class="res">${ok===m?hanamaru():""}${nazoResult(t,guess,ok,m)}<p class="say">${UI(`${m}問中 ${ok}問 せいかい。${msg}`)}</p>${ladderHtml()}<div class="btns"><button class="big-btn" onclick="chooseNazo()">${UI("つぎの なぞ")}</button><button class="big-btn ghost" onclick="showScreen('screen-home')">ホームへ</button></div></div>`;
 }
 function ladderHtml(){ const L=stepState(); return `<ol class="ladder">${STAGES.map((s,i)=>`<li class="${i<L.n?"ok":i===L.n?"now":""}"><button onclick="startStep(${i})" ${i>L.n?"disabled":""}><b>${UI(s.n)}</b><small>${i<L.n?"クリア":i===L.n?Array.from({length:STEP_GOAL},(_,k)=>k<L.ok?"●":"○").join(""):UI("まだ")}</small></button></li>`).join("")}</ol>`; }
 Object.assign(window,{startStep});
+/* =====================================================
+   事件ファイル：証言と 現場メモの ムジュンを 見つける
+   p=[メモの番号, 証言の番号(人*10+文)] の組。どれかに当たれば正解
+===================================================== */
+const CASES=[
+{t:"消えた しおり",k:"ほ",in:"星見図書館の 金の しおりが 消えた。のこされた カードには「ほ」の 一文字。",
+ m:["しおりが 消えたのは、水曜日の 午後3時ごろ。","その日は 朝から 夜まで、ずっと 雨だった。","図書館の かさ立ては、ぬれた かさで いっぱいだった。","まどは ぜんぶ 閉まっていた。"],
+ w:[["パン屋の タロさん",["3時は 店で パンを 焼いていたよ。","お客さんが 5人 ならんでいた。"]],["花屋の サキさん",["3時ごろは 店の 前で 日なたぼっこを していたの。","ぽかぽかして、ねむくなったわ。"]],["配達員の ケンさん",["かっぱを 着て 配達していました。","手紙が ぬれないか 心配でした。"]]],
+ p:[[1,10],[1,11],[2,10],[2,11]],y:"一日じゅう 雨なら、日なたぼっこは できない。",e:"サキさん「ごめんなさい。しおりの 花の もようを 写したくて、少し 借りたの。」しかし、カードは サキさんの ものでは なかった。では、だれが 置いたのだろう。"},
+{t:"止まった 大時計",k:"ん",in:"図書館の 大時計が 4時10分で 止まった。時計の うらから、2まい目の カードが 見つかる。",
+ m:["大時計は 4時10分を さして 止まっていた。","時計の うしろの 部屋に 入るには、かぎが いる。","かぎは 1本だけで、一日じゅう 館長の ポケットに あった。","時計の 電池が 切れていた。"],
+ w:[["そうじ係の モモさん",["今日は ろうかを ふきました。","うしろの 部屋には 入っていません。"]],["電気屋の ゴウさん",["昼に、うしろの 部屋で 電球を かえたよ。","10分ほどで 終わった。"]],["小学生の ユイさん",["外から 時計を 見ていたよ。","4時には まだ 動いていた。"]]],
+ p:[[2,10],[1,10],[2,11]],y:"かぎは ずっと 館長の ポケットに あった。ゴウさんは 部屋に 入れない。",e:"ゴウさん「電球を かえるのを わすれて、言いだせなかったんだ。」時計が 止まったのは ただの 電池切れ。でも、カードは だれかが 置いた ものだ。"},
+{t:"クロの 夕ごはん",k:"の",in:"館長の ねこ、クロの 夕ごはんが 消えた。さらの 下に、また カードが ある。",
+ m:["クロの さらは、夜の 7時には 空っぽだった。","冬なので、5時には 外も まっ暗だった。","台所の 電気は こわれていて、一日じゅう つかなかった。","台所に ほかの 明かりは なかった。"],
+ w:[["姉の リナ",["6時から 7時まで、台所で 本を 読んでいたよ。","クロは 見なかった。"]],["弟の ショウ",["ぼくは げんかんで くつを みがいていた。","台所には 行っていないよ。"]],["おじいさん",["わしは 庭で 星を 見ておった。","クロの 鳴き声が 聞こえたな。"]]],
+ p:[[2,0],[3,0],[1,0]],y:"まっ暗な 台所で、本は 読めない。",e:"リナ「おなかを すかせた のらねこに、クロの ごはんを 分けていたの。」クロは まんぷくの 顔で ねていた。カードの なぞは のこる。"},
+{t:"消えた 1まい",k:"な",in:"古い 図かんから 紙が 1まい 消えた。本だなの うらに、紙と カードが 落ちていた。",
+ m:["消えたのは、45ページと 46ページ。","45ページの うらが 46ページで、1まいの 紙に なっている。","本だなには、夜の あいだ かぎが かかっていた。","紙は きれいに 外れていた。"],
+ w:[["6年生の カイ",["この 図かんは 先週 読みました。","44ページの くじらの 絵が 好きです。"]],["5年生の ナナ",["わたしは この 本を よく 読むの。","45ページと 46ページの 間に、しおりを はさんでおいたわ。"]],["司書の ミドリさん",["きのうの 夜、本だなに かぎを かけました。","朝、紙が ないことに 気づきました。"]]],
+ p:[[1,11],[0,11]],y:"45ページと 46ページは 1まいの 紙の 表と うら。その 間に しおりは はさめない。",e:"ナナ「本当は 読んだことが ないの。読んだと 言って、じまんしたかった。」紙は 古くて 自然に 外れていた。ナナは その日、はじめて 図かんを 開いた。"},
+{t:"夜の ピアノ",k:"か",in:"だれも いないはずの 学校で、夜に ピアノが 鳴った。楽ふの 間に カードが あった。",
+ m:["ピアノが 鳴ったのは、夜の 8時。","7時半から 9時まで、町じゅうの 電気が 止まっていた。","ピアノは 電気を 使わない、ふつうの ピアノだ。","月が 明るい 夜だった。"],
+ w:[["音楽の 先生",["8時は 家で ろうそくを つけていました。","まどから、歩く 人かげが 見えました。"]],["中学生の リク",["8時は 家の 大きな テレビで サッカーを 見ていたよ。","ちょうど ゴールが 決まったんだ。"]],["警備の オカさん",["階段を 上って 見回りを していました。","エレベーターは 動きませんでした。"]]],
+ p:[[1,10],[1,11]],y:"町じゅうの 電気が 止まっていた。家の テレビは 見られない。",e:"リク「発表会で みんなを おどろかせたくて、こっそり 練習していたんだ。」月の 光で ひく ピアノは、とても きれいだったそうだ。"},
+{t:"雪の 庭",k:"に",in:"雪の 朝、庭の 石像に カードが はられていた。はったのは、いつだろう。",
+ m:["雪は 朝の 6時に やんだ。","7時に 庭を 見ると、足あとは 1つも なかった。","新聞受けは、庭を 通った 先に ある。","石像の カードには 雪が つもっていた。"],
+ w:[["ハナさん",["6時半に 庭を 歩いて、新聞を 取りに 行きました。","新聞は ぬれていませんでした。"]],["ソラくん",["夜中に まどから 庭を 見たよ。","雪が たくさん ふっていた。"]],["コックさん",["7時すぎに 朝ごはんを 作りはじめました。","台所から 庭は 見えません。"]]],
+ p:[[1,0]],y:"雪が やんだ あとに 歩けば、足あとが のこる。7時に 足あとは なかった。",e:"ハナさん「ねぼうして、新聞を 取りに 行っていなかったの。」カードに 雪が つもっていたのだから、はられたのは 雪が やむ 前。その人は、夜の うちに 来ていた。"},
+{t:"かげの 写真",k:"い",in:"図書館に 1まいの 写真が とどいた。うらに カードが はってある。",
+ m:["写真には、時計台と 長い かげが うつっている。","かげは 東へ のびている。","太陽は 東から のぼり、西へ しずむ。","かげは、太陽と 反対の 方向に できる。"],
+ w:[["写真家の アキラさん",["この 写真は、朝日が のぼって すぐに とりました。","風が 強い日でした。"]],["パン屋の タロさん",["時計台の 前で、カメラを 持った 人を 見たよ。","何時だったかは おぼえていない。"]],["配達員の ケンさん",["写真は きのう とどけました。","ふうとうに 名前は ありませんでした。"]]],
+ p:[[1,0],[2,0],[3,0]],y:"かげが 東へ のびるのは、太陽が 西に あるとき。つまり 夕方だ。",e:"アキラさん「朝日を とりたかったけれど、起きられなかったんだ。」写真を よく 見ると、図書館の まどに 小さな 人かげが うつっていた。"},
+{t:"本の しみ",k:"る",in:"大切な 本に ジュースの しみが ついた。読んだのは 3人だけ。",
+ m:["3人は 1人ずつ、順番に 本を 読んだ。","記録では、マリさんが ノボルさんより 先に 読んでいる。","最後に 読んだのは タケシさん。","本の 80ページに しみが ついている。"],
+ w:[["マリさん",["わたしが 読んだとき、しみは ありませんでした。","読み終えて、つぎの 人に わたしました。"]],["ノボルさん",["読み終えた あと、本を マリさんに わたしました。","しみには 気づきませんでした。"]],["タケシさん",["本を 開いたら、もう しみが ありました。","すぐ 図書館に 伝えました。"]]],
+ p:[[1,10]],y:"記録では マリさんが 先。ノボルさんが マリさんに わたすことは できない。",e:"順番は マリさん、ノボルさん、タケシさん。ノボルさん「ぼくが こぼしました。言えなくて、ごめんなさい。」80ページには カードが はさまっていた。"},
+{t:"われた まど",k:"よ",in:"館長室の まどガラスが われた。つくえの 上には カードが 1まい。",
+ m:["まどガラスが 大きく われていた。","ガラスの かけらは、ほとんど 外の 庭に 落ちていた。","部屋の 中に、かけらは ほとんど なかった。","庭に ボールが 1つ ころがっていた。"],
+ w:[["ツトムくん",["外から ボールが 飛んできて、まどが われたんだ。","ぼくは 部屋の 中で 見ていたよ。"]],["ミチさん",["われる 音を 聞いて、庭へ 走りました。","足元が きらきら 光っていました。"]],["庭師の ゲンさん",["朝は 庭で 水やりを していました。","音が したときは、もう 帰っていました。"]]],
+ p:[[1,0],[2,0],[3,0]],y:"外から われたなら、かけらは 部屋の 中に 多く 落ちるはず。ボールは 中から 外へ 飛んだ。",e:"ツトムくん「部屋で ボールを けってしまったんだ。ごめんなさい。」文字は 9つ そろった。のこる 問題は 1つ。カードを 置いたのは、だれなのか。"},
+{t:"カードを 置いた 人",k:"",in:"きのうの 夜、閉館した 図書館の 中に、「ヨミビトより」と 書かれた 手紙が 置かれた。",
+ m:["手紙は、きのうの 夜に 図書館の 中へ 置かれた。","夜の 図書館に 入れるのは、かぎを 持つ 人だけ。","かぎを 持つのは、館長の ホーさんと 司書の ミドリさんだけ。","ミドリさんは 先週から、遠い 島へ 旅行に 行っている。"],
+ w:[["館長の ホーさん",["きのうの 夜、わたしは 図書館に 入っていません。","かぎは だれにも かしていません。"]],["司書の ミドリさん",["電話で ごめんなさい。まだ 島に います。","かぎは ここに 持っています。"]],["配達員の ケンさん",["夜、図書館の まどが 明るかったです。","だれが いたかは 見えませんでした。"]]],
+ p:[[0,0],[1,0],[2,0],[3,0]],y:"入れるのは 2人だけ。ミドリさんは 島に いる。のこるのは、館長だけだ。",e:"館長「見つかったか。みんなに、もっと 本を 開いてほしくてね。」9まいの カードを ならべると——ほんの なかに いるよ。ヨミビトとは、「読み人」。本を 読んで なぞを といた、あなたの ことだった。"}];
+const CASE_RUBY=[["星見","ほしみ"],["一文字","ひともじ"],["金","きん"],["水曜日","すいようび"],["花屋","はなや"],["電気屋","でんきや"],["屋","や"],["配達員","はいたついん"],["配達","はいたつ"],["一日","いちにち"],["店","みせ"],["写真家","しゃしんか"],["写真","しゃしん"],["写","うつ"],["借","か"],["大時計","おおどけい"],["時計台","とけいだい"],["部屋","へや"],["館長室","かんちょうしつ"],["館長","かんちょう"],["閉館","へいかん"],["閉","し"],["小学生","しょうがくせい"],["中学生","ちゅうがくせい"],["昼","ひる"],["外(?=れ)","はず"],["外","そと"],["電池切","でんちぎ"],["夕方","ゆうがた"],["夕","ゆう"],["空","から"],["暗","くら"],["台所","だいどころ"],["明(?=かり)","あ"],["庭師","にわし"],["庭","にわ"],["鳴","な"],["図書館","としょかん"],["図","ず"],["先週","せんしゅう"],["先生","せんせい"],["年生","ねんせい"],["好","す"],["司書","ししょ"],["発表会","はっぴょうかい"],["表","おもて"],["音楽","おんがく"],["楽","がく"],["警備","けいび"],["上(?=って)","のぼ"],["見回","みまわ"],["石像","せきぞう"],["新聞受","しんぶんう"],["夜中","よなか"],["朝日","あさひ"],["何時","なんじ"],["順番","じゅんばん"],["先(?=。| |に)","さき"],["足元","あしもと"],["電話","でんわ"],["光(?=って)","ひか"],["事件","じけん"],["調(?=べ)","しら"],["合(?=わ)","あ"]];
+const CASE_RE=new RegExp(CASE_RUBY.map(x=>"("+x[0]+")").join("|"),"g");
+const CU=s=>UI(s.replace(CASE_RE,(m,...g)=>"<ruby>"+m+"<rt>"+CASE_RUBY[g.findIndex((x,k)=>k<CASE_RUBY.length&&x!==undefined)][1]+"</rt></ruby>")); // 事件ファイル専用の読み
+const caseNo=()=>S.cases.n;                       // つぎに とく事件
+const caseToday=()=>S.cases.day===isoToday();     // きょうの1話は もう読んだ
+const caseReady=()=>caseNo()<CASES.length&&!caseToday()&&["drill","game"].every(k=>S.plan.done.includes(k));
+function startCase(i){
+  const replay=i<caseNo(); if(!replay&&!caseReady()) return toast(CU(caseToday()?"つづきは あした ひらきます":"なぞと ゲームが 終わると ひらきます"));
+  const c=CASES[i]; openPlay("#eceef8"); const tk=playToken; plTop().innerHTML=quitBtn+`<b class="case-no">${CU(`事件ファイル ${i+1}`)}</b>`;
+  plBody().innerHTML=`<p class="pl-ask">${CU(c.t)}</p><p class="case-in">${CU(c.in)}</p><p class="pl-note">${CU("証言の 中に 1つ、メモと 合わない ことが あります。ムジュンする 2つの 文を えらぼう。")}</p><button class="big-btn" id="cs-go">${CU("調べる")}</button>`;
+  $("cs-go").onclick=()=>{ sfx("tap"); let miss=0, a=null, b=null;
+    const s=(x,k,id)=>`<button class="ev" data-${k}="${id}">${CU(x)}</button>`;
+    plBody().innerHTML=`<div class="case"><div class="memo"><h3>${CU("現場メモ")}</h3>${c.m.map((x,k)=>s(x,"m",k)).join("")}</div><div class="wits">${c.w.map(([n,l],q)=>`<div class="wit"><h3>${CU(n)}</h3>${l.map((x,k)=>s(x,"w",q*10+k)).join("")}</div>`).join("")}</div></div><div class="case-bar"><p id="cs-msg">${CU("メモから 1つ、証言から 1つ")}</p><button class="big-btn" id="cs-hit" disabled>ムジュンしている！</button></div>`; window.scrollTo(0,0);
+    const sel=()=>{ document.querySelectorAll(".ev").forEach(e=>{ const on=(e.dataset.m!=null&&+e.dataset.m===a)||(e.dataset.w!=null&&+e.dataset.w===b); e.classList.toggle("on",on); e.setAttribute("aria-pressed",on); }); $("cs-hit").disabled=a===null||b===null; };
+    document.querySelectorAll(".ev").forEach(e=>e.onclick=()=>{ sfx("tap"); if(e.dataset.m!=null) a=+e.dataset.m; else b=+e.dataset.w; sel(); });
+    $("cs-hit").onclick=()=>{ if(c.p.some(([x,y])=>x===a&&y===b)) return solved();
+      miss++; sfx("wrong"); const who=Math.floor(c.p[0][1]/10), near=c.p.some(([x,y])=>y===b);
+      $("cs-msg").innerHTML=CU(near?"その 証言は あやしい。合わない メモは どれ？":miss>=3?`ヒント：${c.w[who][0]}の 話を、メモと くらべよう。`:"その 2つは ムジュンしていない。ほかを さがそう。"); };
+    const solved=()=>{ lockButtons(plBody()); if(tk!==playToken) return; document.querySelectorAll(".ev.on").forEach(e=>e.insertAdjacentHTML("beforeend",RED_O)); sfx("levelup"); if(!replay){ S.cases={n:i+1,day:isoToday()}; save(); }
+      later(()=>{ if(!replay){ finishSession("case"); addXp(Math.max(20,50-miss*5)); } confetti(40); const nx=CASES[i+1];
+        plBody().innerHTML=`<div class="res">${miss===0?hanamaru():""}<p class="pl-ask">${CU(c.y)}</p><p class="case-in">${CU(c.e)}</p>${slotsHtml(i+1)}<p class="say">${nx?CU(`つぎの 事件「${nx.t}」`)+(replay?"":CU("　あした ひらきます")):CU("事件ファイル、ぜんぶ 解決！")}</p><div class="btns"><button class="big-btn" onclick="showScreen('screen-home')">ホームへ</button></div></div>`; window.scrollTo(0,0); },1100); };
+  };
+}
+const slotsHtml=n=>`<div class="slots" aria-label="集めた文字">${CASES.slice(0,9).map((c,i)=>`<span class="${i<n?"got":""}">${i<n?c.k:"？"}</span>`).join("")}</div>`;
+function caseHome(){
+  const n=caseNo(), c=CASES[n];
+  return `<div class="case-home"><div><p class="case-ttl">${c?CU(`${n+1}. ${c.t}`):CU("ぜんぶ 解決しました")}</p><p class="case-lead">${c?CU(caseToday()?"つづきは あした ひらきます。":c.in):CU("カードの なぞは とけました。")}</p>${c&&!caseToday()?`<button class="big-btn violet" onclick="startCase(${n})">${CU(caseReady()?"調べる":"なぞと ゲームの あとに")}</button>`:""}</div><div>${slotsHtml(n)}${n?`<div class="case-old">${CASES.slice(0,n).map((x,i)=>`<button onclick="startCase(${i})">${CU(`${i+1}. ${x.t}`)}</button>`).join("")}</div>`:""}</div></div>`;
+}
+
+/* =====================================================
+   なぞ：気になる問いを えらび、よそうしてから 読む → 謎ずかん
+===================================================== */
+const textOf=t=>Object.assign({},t,{html:autoRuby(t.html)});
+const nazoIdx=t=>{ const i=t.quiz.findIndex(q=>!/筆者|本文|文章|この話|主人公|作者|段落|述べ|とは[？?]|正しいの/.test(plainText(q.q))); return i; };
+const nazoPool=()=>TEXTS[S.level].filter(t=>t.genre!=="詩"&&nazoIdx(t)>=0&&charCount(t.html)>=(S.level==="low"?90:160));
+const nazoKey=t=>S.level+"|"+plainText(t.title);
+const nazoRaw=k=>TEXTS[S.level].find(t=>nazoKey(t)===k);
+const nazoQ=t=>deco(plainText(t.quiz[nazoIdx(t)].q),t);
+function rollNazo(){ const pool=nazoPool(), old=S.plan.picks||[]; let c=shuffle(pool.filter(t=>!S.zukan[nazoKey(t)]&&!old.includes(nazoKey(t)))); if(c.length<3) c=shuffle(pool.slice()); const out=[]; // ジャンルが重ならないように3つ
+  for(const t of c){ if(out.length<3&&!out.some(o=>o.genre===t.genre)) out.push(t); } for(const t of c){ if(out.length<3&&!out.includes(t)) out.push(t); }
+  S.plan.picks=out.map(nazoKey); S.plan.lv=S.level; save(); }
+function nazoCards(){ if(!S.plan.picks||S.plan.lv!==S.level||S.plan.picks.some(k=>!nazoRaw(k))) rollNazo();
+  return `<div class="nazo3">${S.plan.picks.map((k,i)=>`<button class="nazo n${i}" onclick="openNazo(${i})"><span>${nazoQ(textOf(nazoRaw(k)))}</span></button>`).join("")}</div>`; }
+window.openNazo=i=>{ const k=S.plan.picks[i]; sfx("tap"); startStep(null,nazoRaw(k)); };
+window.moreNazo=()=>{ rollNazo(); sfx("tap"); const e=$("nazo-area"); if(e) e.innerHTML=nazoCards(); };
+function chooseNazo(){ openPlay(); plTop().innerHTML=quitBtn; ensureDaily(); rollNazo(); plBody().innerHTML=`<p class="pl-ask">${UI("どれが 気になる？")}</p><div id="nazo-area">${nazoCards()}</div><button class="link" onclick="moreNazo()">${UI("ほかの なぞを 見る")}</button>`; }
+/* パッと見て、答えを よそうする。当たりはずれは 読むまで ひみつ */
+function guessStep(t, onDone){
+  const tk=playToken, ms={low:3500,mid:2500,adult:1800}[S.level], q=t.quiz[nazoIdx(t)];
+  plBody().innerHTML=`<p class="pl-ask">${nazoQ(t)}</p><p class="pl-note">${UI(`文章が ${ms/1000}秒だけ 出ます。手がかりを 見つけて、よそうしよう。`)}</p><button class="big-btn" id="gl-go">${UI("パッと 見る")}</button>`;
+  $("gl-go").onclick=()=>{ sfx("tap"); plBody().innerHTML=pageHtml(t); $("sp-dn").remove(); $("sp-up").remove(); const c=$("count"); c.textContent="●"; $("sheet").classList.add("veil");
+    later(()=>{ if(tk!==playToken) return; c.remove(); $("sheet").classList.remove("veil"); later(ask,ms); },800); };
+  const ask=()=>{ if(tk!==playToken) return; const cs=shuffle([0,1,2]);
+    plBody().innerHTML=`<p class="pl-ask">${nazoQ(t)}</p><p class="pl-note">${UI("よそうで いいよ。答えは 読んで たしかめよう。")}</p><div class="chips col">${cs.map(k=>`<button class="chip">${deco(plainText(q.c[k]),t)}</button>`).join("")}</div>`;
+    const bs=[...plBody().querySelectorAll(".chip")]; bs.forEach((b,k)=>b.onclick=()=>{ sfx("tap"); lockButtons(b.parentNode); b.classList.add("mine"); later(()=>onDone(cs[k]),600); }); };
+}
+function nazoResult(t,guess,ok,m){ // 8割以上分かったら ずかんに入る
+  const q=t.quiz[nazoIdx(t)], k=nazoKey(t), good=ok>=m*.8, fresh=good&&!S.zukan[k]; if(good) S.zukan[k]=S.zukan[k]||isoToday(); save();
+  return `<div class="solved"><p>${nazoQ(t)}</p><b>${deco(plainText(q.c[0]),t)}</b><small>${UI(guess===0?"よそう、当たり！":"よそうと ちがったね。")}　${UI(fresh?`謎ずかん ${zukanCount()} / ${nazoPool().length}`:good?"":"8わり 分かると ずかんに 入ります")}</small></div>`;
+}
+const zukanCount=()=>nazoPool().filter(t=>S.zukan[nazoKey(t)]).length;
+function startZukan(){
+  openPlay(); plTop().innerHTML=quitBtn; const pool=nazoPool(), gs=[...new Set(pool.map(t=>t.genre||"いろいろ"))];
+  plBody().style.justifyContent=""; plBody().innerHTML=`<div class="zukan"><p class="pl-ask">${UI("謎ずかん")}　${zukanCount()} / ${pool.length}</p>${gs.map(g=>{ const ts=pool.filter(t=>(t.genre||"いろいろ")===g), d=ts.filter(t=>S.zukan[nazoKey(t)]).length; return `<details ${d?"open":""}><summary>${UI(g)}<small>${d} / ${ts.length}</small></summary><div class="zk">${ts.map(t=>{ const x=textOf(t), got=S.zukan[nazoKey(t)], gold=got&&S.srs.some(s=>s.lv===S.level&&s.k===plainText(t.title)&&s.step>=2); return `<button class="${got?"got":""} ${gold?"gold":""}" data-k="${pool.indexOf(t)}"><span>${nazoQ(x)}</span>${got?`<b>${deco(plainText(t.quiz[nazoIdx(t)].c[0]),x)}</b>`:""}</button>`; }).join("")}</div></details>`; }).join("")}</div>`;
+  plBody().querySelectorAll(".zk button").forEach(b=>b.onclick=()=>{ sfx("tap"); startStep(null,pool[+b.dataset.k]); }); window.scrollTo(0,0);
+}
+Object.assign(window,{startCase,chooseNazo,startZukan});
 
 /* ---------------- 初期化 ---------------- */
 function init(){
