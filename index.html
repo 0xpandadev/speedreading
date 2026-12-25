@@ -662,6 +662,56 @@ ruby{ruby-align:center;}
 .run .seg,.run .mode-sub,.run .speed-panel,.run .small,.run:has(#flash-quiz:not(:empty),#pace-quiz:not(:empty),#calc-quiz:not(:empty)) :is(.stage,.read-pane):not(.fs){display:none!important;} .run.active{max-width:820px; margin:0 auto;}
 @media (max-width:900px){.screen.setup.active{row-gap:12px; padding-top:0;} .setup .pv{aspect-ratio:2/1;} .setup .seg{gap:6px;} .setup .seg button{min-height:44px; padding:6px 10px;} .setup>.mode-title{line-height:1.4;}}
 .run .mode-title small{display:none;}
+/* =====================================================
+   受験ちしき と、「読む」の 光・速さ
+===================================================== */
+.kv{container-type:size; position:relative; display:grid; place-items:center; width:100%; border-radius:24px; background:#f4f6fe; overflow:hidden; color:var(--ink); font-weight:800;} .kv.dk{background:#1b2350;} .kv i,.kv em{font-style:normal;}
+.kv .ks{width:100%; height:100%; padding:3cqmin;} .kv .mp{padding:0;} .kv rt{color:inherit; opacity:.75;} .kv .fr{font-size:1em;}
+.ks .ld{fill:#d3dcfb; stroke:#9fb0ee; stroke-width:1.3; stroke-linejoin:round;} .ks .bx{fill:none; stroke:#b9c5f1; stroke-width:1.5;} #jp .ld{fill:#d3dcfb; stroke:#9fb0ee; stroke-width:1.3; stroke-linejoin:round;} #jp .bx{fill:none; stroke:#b9c5f1; stroke-width:1.5;}
+.ks .pl{fill:var(--marker); opacity:.92; stroke:#d9a900; stroke-width:1.500;} .ks .rw{fill:none; stroke:#fff; stroke-width:9; stroke-linecap:round; stroke-linejoin:round;} .ks .rv{fill:none; stroke:var(--ultra); stroke-width:5; stroke-linecap:round; stroke-linejoin:round;} .ks .mr{stroke:var(--red); stroke-width:3; stroke-dasharray:8 6;}
+.ks .mh{fill:none; stroke:#fff; stroke-width:26; stroke-linecap:round; stroke-linejoin:round; opacity:.85;} .ks .mh.y{stroke:var(--marker); opacity:1;} .ks .mt{fill:#454c73;} .ks .dh{fill:var(--marker); opacity:.75;} .ks .dt2{fill:var(--red); stroke:#fff; stroke-width:2;} .ks .em{font-size:104px; text-anchor:middle;}
+.ks .s{fill:#dbe3ff; stroke:var(--ink); stroke-width:3.500; stroke-linejoin:round;} .ks .s.c{fill:none; stroke:var(--ultra); stroke-width:7;} .ks .y{fill:var(--marker); stroke:var(--ink); stroke-width:3; stroke-linejoin:round;} .ks .g{fill:none; stroke:var(--red); stroke-width:3.500; stroke-linecap:round;} .ks .y~.g{stroke:var(--ink); stroke-width:2;} .ks .g.d{stroke-dasharray:8 8;} .ks .gr{fill:none; stroke:#8fa0e6; stroke-width:1;} .ks .tx{font-size:23px; font-weight:800; text-anchor:middle; fill:var(--ink);} .ks .sun{fill:#ffb400;} .ks .k{fill:var(--ink);}
+.ks .a{fill:#e9d8b4; stroke:#7a6238; stroke-width:4; stroke-linejoin:round;} .ks .l{fill:none; stroke:#7a6238; stroke-width:4; stroke-linecap:round;} .ks .b{fill:none; stroke:#f08a78; stroke-width:15; stroke-linecap:round; stroke-linejoin:round;}
+.ks .bd{fill:#ffe9da; stroke:#c99c80; stroke-width:3; stroke-linejoin:round;} .ks .hr{fill:#454c73;} .ks .wr{fill:#b7c4ff; stroke:#7f91e6; stroke-width:3; stroke-linejoin:round;} .ks .wr.p{fill:#5b69c4; stroke:#46529f;} .ks .b.br{stroke:#9a7a4c; stroke-width:9;} .bo .l{stroke:#7a4a35; stroke-width:3.500;} .ks .or{fill:#f3cdbd; stroke:#d8a48e; stroke-width:2;} .ks .or .o{fill:none; stroke:#f3cdbd; stroke-width:10; stroke-linecap:round; stroke-linejoin:round;} .ks .or.on{fill:var(--red); stroke:#fff;} .ks .or.on .o{stroke:var(--red);} .ks .sp2{fill:var(--red); opacity:.42; stroke:var(--red); stroke-width:4;}
+.mn path,.mn circle{fill:#ffe27a;} .mn .dk0{fill:#323c78;} .mn .nm{fill:none; stroke:#8e9adf; stroke-width:3; stroke-dasharray:7 8;} .sk .st{fill:#fff;} .sk .sl{stroke:#7f8cd6; stroke-width:3;} .sk .sr{fill:none; stroke:var(--marker); stroke-width:5;}
+.ke{font-size:56cqmin; line-height:1.1; text-align:center;} .ke em{display:block; font-size:10cqmin; line-height:1.8;} .kt{font-size:30cqmin; line-height:1.4; text-align:center; padding:0 4cqw;} .kt.s{font-size:17cqmin;} .kt rt{font-size:.34em;} .kr i span,.kh i span,.k3 i span{line-height:1.5;}
+.ky{display:block; width:84%; text-align:center;} .ky b{display:block; font-size:min(27cqw,44cqh); line-height:1.15;} .kb{display:flex; gap:3px; margin-top:5cqh;} .kb i{height:max(8px,5cqh); border-radius:4px; background:#d3dcfb;} .kb .on{background:var(--ultra);} .ky em{display:block; margin-top:2cqh; font-size:9cqmin; line-height:1.9;}
+.kw{display:flex; align-items:center; gap:6cqw;} .kw i{width:33cqw; height:33cqw; max-height:60cqh; max-width:60cqh; border-radius:50%; box-shadow:inset 0 0 0 3px rgba(16,20,46,.16); display:grid; place-items:center; font-size:16cqw;} .kw .q{background:#fff;} .kw b{font-size:11cqw;}
+.k3{display:grid; grid-template-columns:1fr 1fr; gap:4cqmin; justify-items:center;} .k3 i{width:36cqmin; height:36cqmin; border-radius:50%; background:#fff; box-shadow:inset 0 0 0 3px #c4cff7; display:grid; place-items:center; font-size:8.5cqmin;} .k3 i:first-child{grid-column:1/-1;} .k3 .on{background:var(--marker); box-shadow:none;}
+.kr{display:grid; grid-template-columns:auto 1fr 1fr 1fr; gap:2cqw; width:94%; align-items:center; font-size:5.4cqw; text-align:center;} .kr em{font-size:4.2cqw;} .kr i{height:26cqh; border-radius:3cqw; display:grid; place-items:center; background:#e7e4df; font-size:5cqw;} .kr .c1{background:#b9b5b0;} .kr .c2{background:#6d6a70;} .kr .on{background:var(--marker); box-shadow:0 0 0 3px var(--red);}
+.kh{display:grid; grid-template-columns:32cqw 32cqw; grid-auto-rows:36cqh; gap:2.5cqmin;} .kh i{background:#ffd3c9; display:grid; place-items:center; font-size:8cqmin;} .kh i:nth-child(1){border-radius:22cqmin 5cqmin 5cqmin 5cqmin;} .kh i:nth-child(2){border-radius:5cqmin 22cqmin 5cqmin 5cqmin;} .kh i:nth-child(3){border-radius:5cqmin 5cqmin 5cqmin 26cqmin;} .kh i:nth-child(4){border-radius:5cqmin 5cqmin 26cqmin 5cqmin;} .kh .on{background:var(--marker); box-shadow:inset 0 0 0 4px var(--red);}
+.kj{display:grid; grid-template-columns:repeat(2,38cqmin); grid-auto-rows:38cqmin; gap:3cqmin;} .kj i{display:grid; place-items:center; background:#fff; border-radius:5cqmin; font-size:29cqmin; line-height:1;}
+.kk{height:86%; aspect-ratio:3/4; background:#fff; border-radius:1cqmin 3cqmin 3cqmin 1cqmin; box-shadow:inset 5cqmin 0 0 var(--ultra),0 1cqmin 5cqmin rgba(16,20,46,.16); display:grid; place-items:center; padding:4cqmin 4cqmin 4cqmin 9cqmin;} .kk b{writing-mode:vertical-rl; font-family:var(--mincho); font-size:8.6cqmin; line-height:1.4; max-height:100%;}
+.fr{display:inline-flex; flex-direction:column; vertical-align:middle; text-align:center; line-height:1.15; font-size:.8em;} .fr i{font-style:normal; padding:0 .25em;} .fr i+i{border-top:.09em solid currentColor;}
+/* カード */
+.kc{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(18px,3vw,44px); align-items:center;} .kc .kv{height:clamp(240px,52vh,470px);} .kx p{margin:0;} .kq{font-size:clamp(34px,4.6vw,62px); font-weight:800; line-height:1.55;} .kq.m{font-size:clamp(26px,3.3vw,44px);} .kq.s{font-size:clamp(22px,2.6vw,34px); line-height:1.7;} .kq small{display:block; font-size:.55em; color:var(--ink-soft); line-height:1.8;} .kq rt,.ka rt{font-size:.36em;}
+.ka{min-height:2.3em; font-size:clamp(34px,4.6vw,62px); font-weight:800; line-height:1.7;} .ka.m{font-size:clamp(25px,3.1vw,42px); min-height:3em;} .ka.s{font-size:clamp(21px,2.4vw,32px); min-height:4em;} .ka b{background:linear-gradient(transparent 58%,var(--marker) 58%); -webkit-box-decoration-break:clone; box-decoration-break:clone; padding:0 .1em;} .ka i{font-style:normal; color:#b9c3ea;} .kn{min-height:2em; font-size:clamp(16px,1.5vw,20px); font-weight:700; color:var(--ink-soft); line-height:1.8;} .kx .in{position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%);} .kx{position:relative;}
+.kf-dots{display:flex; justify-content:center; gap:10px; margin:18px 0 14px;} .kf-dots i{width:14px; height:14px; border-radius:50%; background:#dfe5f8;} .kf-dots .ok{background:#a9b6f5;} .kf-dots .on{background:var(--ultra);} #kf{min-height:clamp(240px,52vh,470px); display:grid; align-items:center;} .kf-msg{text-align:center; font-weight:800; font-size:clamp(30px,4vw,52px); line-height:1.7; margin:0;}
+.rdbar{display:flex; align-items:center; justify-content:center; gap:10px; margin:12px 0 0; flex-wrap:wrap;} .rdbar button{min-height:52px; padding:0 18px; border:none; border-radius:16px; background:var(--tint); color:var(--ultra); font-family:inherit; font-size:17px; font-weight:800; cursor:pointer; line-height:1.5;} .rdbar button:hover{background:#dfe6ff;} .rdbar b{min-width:5.4em; text-align:center; font-size:18px; font-weight:800; white-space:nowrap;} .rdbar .w{background:#fff; box-shadow:inset 0 0 0 2px #c9d3f8;}
+.kn-skip{border:none; background:none; color:var(--ultra); font-family:inherit; font-weight:800; font-size:16px; min-height:44px; padding:0 8px; cursor:pointer; white-space:nowrap;}
+/* もんだい */
+.kqz{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(18px,4vw,60px); align-items:center;} .kqz .kc{grid-template-columns:1fr; gap:10px; text-align:center;} .kqz .kc .kv{height:clamp(200px,40vh,360px);} .kqz .kq{font-size:clamp(28px,3vw,42px);} .kqz .kq.m{font-size:clamp(23px,2.4vw,32px);} .kqz .kq.s{font-size:clamp(19px,1.9vw,26px);} .kqz .ka{display:none;} .kqz .kn{min-height:1.9em;} .kq-ask{margin:0 0 16px; font-size:clamp(20px,2vw,28px); font-weight:800; line-height:1.7; text-align:center;} .kqz .chip{padding-left:64px; padding-right:64px; line-height:1.6;} #kq-n{min-height:76px; padding-top:14px;} #kq-n .big-btn{margin:0;}
+.kend{list-style:none; margin:26px auto; padding:0; max-width:760px; text-align:left;} .kend li{display:grid; grid-template-columns:84px 1fr 1.1fr; gap:12px; align-items:center; padding:9px 6px; border-top:2px solid #f0f3fd; font-weight:700; line-height:1.7;} .kend i{font-style:normal; font-size:14px; font-weight:800; color:var(--ink-soft);} .kend .ok i{color:var(--red); font-size:22px;}
+/* 入り口と 組のページ */
+.kdemo{width:100%; max-width:460px;} .kdemo .kc{grid-template-columns:1fr 1.1fr; gap:18px; background:#fff; border-radius:26px; padding:16px;} .kdemo .kc .kv{height:210px;} .kdemo .kq,.kdemo .ka{font-size:26px;} .kdemo .kq.m,.kdemo .ka.m{font-size:20px;} .kdemo .kq.s,.kdemo .ka.s{font-size:17px;} .kdemo .ka{min-height:3.4em;} .kdemo .kn{display:none;} .kn-hero .hero-t .sub{margin-bottom:18px;}
+.kn-sum{display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 12px; margin:20px 0 18px;} .kn-sum b{font-size:38px; font-weight:800; line-height:1.2;} .kn-sum small{font-size:16px; font-weight:700; color:var(--ink-soft);} .kn-sum .meter{flex:1 1 220px; align-self:center; max-width:none; margin:0;}
+.kn-tiles{margin-top:18px;} .tile .kv{height:auto; aspect-ratio:8/5; border-radius:18px; margin-bottom:8px;} .tile:hover .kv{box-shadow:0 0 0 3px #aab8ff;} .kn-tiles .meter{display:block; height:8px; margin:4px 4px 0;}
+.pl-body:has(.kd){justify-content:flex-start;} .kd{display:grid; grid-template-columns:1fr auto auto; gap:20px 32px; align-items:center; padding:6px 0 10px;} .kd h2{margin:0; font-size:clamp(26px,3vw,38px); font-weight:800; line-height:1.6;} .kd p{margin:0; font-weight:700; color:var(--ink-soft);} .kd .big-btn{width:auto; min-width:200px; margin:0;} .kd .speed-value{text-align:center; min-width:96px;}
+.kl-h{font-size:19px; font-weight:800; margin:26px 0 12px;} .kl{display:grid; grid-template-columns:repeat(auto-fill,minmax(178px,1fr)); gap:22px 16px;} .kl .kv{height:auto; aspect-ratio:1; border-radius:18px; margin-bottom:8px;} .kl p{margin:0; font-weight:700; line-height:1.7;} .kl p small{display:block; font-size:13px; color:var(--ink-soft);} .kl b{display:block; font-size:18px; font-weight:800; line-height:1.7;} .kl>div>small{display:block; font-size:13px; font-weight:700; color:var(--ink-soft); line-height:1.7;} .kl .got .kv{box-shadow:inset 0 0 0 4px var(--marker);}
+/* 読む：はじめる前の えらび方 */
+.rd-way{display:flex; flex-direction:column; align-items:center; gap:16px; margin:0 0 6px;} .rd-way .off{opacity:.32;} .sheet .pc{cursor:pointer;} .sheet .pc.on{background:var(--marker); box-shadow:0 0 0 3px var(--marker);}
+@media (max-width:900px){
+ #tabs button{font-size:12px;} .kc{grid-template-columns:1fr; gap:10px;} .kc .kv{height:min(40vh,320px);} .kx{text-align:center;} #kf{min-height:0; align-items:start;} .kq{font-size:32px; line-height:1.5;} .kq.m{font-size:25px;} .kq.s{font-size:20px;} .ka{font-size:34px; min-height:1.7em;} .ka.m{font-size:25px; min-height:2.3em;} .ka.s{font-size:20px; min-height:3.4em;} .kf-dots{margin:8px 0 10px;} .kf-dots i{width:11px; height:11px;}
+ .rdbar{gap:6px;} .rdbar button{padding:0 13px; font-size:15px; min-height:48px;} .rdbar b{min-width:4.6em; font-size:16px;}
+ .kqz{grid-template-columns:1fr; gap:8px;} .kqz .kc .kv{height:min(27vh,230px);} .kqz .kc{gap:4px;} .kqz .kn{font-size:14px; min-height:1.8em;} .kq-ask{margin-bottom:8px; font-size:18px;} .kqz .chip{min-height:54px; padding:8px 50px; font-size:17px;} .kqz .aka{width:42px; height:42px; margin-top:-21px;} #kq-n{min-height:0;}
+ .kend li{grid-template-columns:52px 1fr 1.1fr; gap:8px; font-size:15px;} .kend i{font-size:12px;}
+ .kdemo .kc{grid-template-columns:120px 1fr; padding:10px; gap:12px; border-radius:20px; min-height:140px;} .kdemo .kc .kv{height:120px; border-radius:14px;} .kdemo .kx{text-align:left;} .kdemo .kq,.kdemo .ka{font-size:20px;} .kdemo .kq.m,.kdemo .ka.m{font-size:17px;} .kdemo .kq.s,.kdemo .ka.s{font-size:15px;} .kdemo .ka{min-height:2.6em;}
+ .kd{grid-template-columns:1fr; gap:14px;} .kd .speed-panel{justify-content:center;} .kd .big-btn{width:100%;} .kl{grid-template-columns:1fr 1fr; gap:18px 12px;}
+}
+.sheet.tate:has(~.rdbar){height:min(58vh,560px);} .sheet.yoko:has(~.rdbar){max-height:58vh;}
+@media (max-width:900px){ .sheet.tate:has(~.rdbar){height:54vh;} .sheet.yoko:has(~.rdbar){max-height:54vh;} }
+.kc p,.kq-ask,.kqz .chip,.kend li,.kl p,.kl b,.kl small,.kf-msg,.kt{word-break:keep-all; overflow-wrap:anywhere;}
+@media (max-width:900px){ #rdbar{flex-wrap:nowrap; gap:4px;} #rdbar button{flex:0 0 auto; padding:0 8px; font-size:14px; white-space:nowrap;} #rdbar b{flex:0 0 auto; min-width:0; font-size:14px;} #rdbar .x span{display:none;} }
 </style>
 </head>
 <body>
@@ -669,7 +719,7 @@ ruby{ruby-align:center;}
 <div id="hud">
   <div class="hud-row">
     <button class="hud-logo" onclick="go('today')">よむよむクエスト</button>
-    <nav id="tabs" aria-label="メニュー"><button data-t="today" onclick="go('today')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z"/></svg>きょう</button><button data-t="prac" onclick="go('prac')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 20 1-5L16 4l4 4L9 19z"/></svg>れんしゅう</button><button data-t="zukan" onclick="go('zukan')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-1.500v14c3-.5 6-.1 8 1.500 2-1.600 5-2 8-1.500v-14c-3-.5-6-.1-8 1.500zM12 6v14"/></svg>ずかん</button><button data-t="rec" onclick="go('rec')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>きろく</button></nav>
+    <nav id="tabs" aria-label="メニュー"><button data-t="today" onclick="go('today')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z"/></svg>きょう</button><button data-t="prac" onclick="go('prac')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 20 1-5L16 4l4 4L9 19z"/></svg>れんしゅう</button><button data-t="know" onclick="go('know')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3 5 13.500h6L10 21l9-11h-6.500z"/></svg>ちしき</button><button data-t="zukan" onclick="go('zukan')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-1.500v14c3-.5 6-.1 8 1.500 2-1.600 5-2 8-1.500v-14c-3-.5-6-.1-8 1.500zM12 6v14"/></svg>ずかん</button><button data-t="rec" onclick="go('rec')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>きろく</button></nav>
     <div class="hud-avatar" id="hud-avatar">🥚</div>
     <div class="hud-mid">
       <div class="hud-title"><span id="hud-title">よみのたまご</span> <small>Lv.<span id="hud-lv">1</span></small></div>
@@ -708,6 +758,7 @@ ruby{ruby-align:center;}
   <section class="screen" id="screen-home">
     <div id="tab-today"></div>
     <div id="tab-prac" hidden></div>
+    <div id="tab-know" hidden></div>
     <div id="tab-zukan" hidden></div>
   </section>
 
@@ -1547,7 +1598,8 @@ const DEFAULT_STATE = () => ({
  totals:{all:0, flash:0, chunk:0, pace:0, schulte:0, photo:0, eye:0, check:0},
  daily:{day:"", quests:[], counts:{}, claimed:[]},
  fontScale:0,
- measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, plan:null, stamps:{}, ladder:{}, seen:{}, zukan:{}, cases:{n:0,day:null}, tate:true, big:false
+ measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, plan:null, stamps:{}, ladder:{}, seen:{}, zukan:{}, cases:{n:0,day:null}, tate:true, big:false,
+ know:{}, knowMs:{}, knowDeck:null, readPace:{on:false,cpm:{}}
 });
 let S = DEFAULT_STATE();
 try{
@@ -3170,13 +3222,40 @@ function wireSheet(){ const s=$("sheet"); s.addEventListener("wheel",e=>{ if(S.t
 window.toggleTate=()=>{ S.tate=!S.tate; save(); const s=$("sheet"); s.classList.toggle("tate",S.tate); s.classList.toggle("yoko",!S.tate); };
 window.toggleBig=()=>{ S.big=!S.big; save(); $("sheet").classList.toggle("size-l",S.big); };
 const paras = h => h.includes("<p>")?h:`<p>${h}</p>`;
-function readStep(t, head, onDone){
-  const tk=playToken;
-  plBody().innerHTML=`<p class="pl-ask">${UI(head)}</p><p class="pl-note">${UI("いつもの 速さで どうぞ。あとで、書いてあった ことを 聞きます。")}</p><button class="big-btn" id="rd-go">${UI("読みはじめる")}</button>`;
+/* 光で追う：文字を まとまりに分け、決めた速さで 1つずつ光らせる。文字を押すと そこから始まる */
+function lightRun(sh, max, get, done){
+  const tk=playToken, len=h=>charCount(h);
+  sh.querySelectorAll("p:not(.ttl):not(.src)").forEach(p=>{ let cur="", n=0, out=""; const cut=()=>{ if(cur) out+=`<span class="pc">${cur}</span>`; cur=""; n=0; };
+    const T=p.innerHTML.match(/<ruby>[\s\S]*?<\/ruby>|<[^>]+>|&[a-z#0-9]+;|[\s\S]/g)||[], kana=x=>/^[ぁ-んー]$/.test(x||""), head=x=>/^(<ruby>|[一-龠々ァ-ヴ「『（A-Za-z0-9０-９])/.test(x||"");
+    T.forEach((x,i)=>{ if(/^<(?!ruby)/.test(x)){ cut(); out+=x; return; } cur+=x; n+=len(x); const nx=T[i+1]; if(/^[」』）、。！？]$/.test(nx||"")) return; if((/[、。！？」』]$/.test(x)&&n>=3)||(n>=max*.5&&((kana(x)&&head(nx))||/\s/.test(x)))||n>=max*1.6) cut(); }); cut(); p.innerHTML=out; });
+  const els=[...sh.querySelectorAll(".pc")]; let k=0, on=false, t=null;
+  const mark=()=>els.forEach((e,i)=>{ e.classList.toggle("past",i<k); e.classList.remove("on"); });
+  let moving=0; const follow=e=>{ // 光が はしに 近づいたら 紙を送る。追いつかない時は 一気に送る
+    const r=e.getBoundingClientRect(), s=sh.getBoundingClientRect(), now=performance.now(); let d=0, out;
+    if(S.tate){ const w=s.width; out=r.left<s.left+8||r.right>s.right-4; if(out) d=r.right-(s.right-46); else if(r.left<s.left+w*.32) d=-w*.5; }
+    else { const h=s.height; out=r.bottom>s.bottom-8||r.top<s.top+4; if(out) d=r.top-(s.top+46); else if(r.bottom>s.bottom-h*.22) d=h*.5; }
+    if(!d||(now<moving&&!out)) return; moving=now+520; const o={behavior:out?"instant":"smooth"}; o[S.tate?"left":"top"]=d; sh.scrollBy(o); };
+  const tick=()=>{ if(!on||tk!==playToken) return; if(k){ els[k-1].classList.remove("on"); els[k-1].classList.add("past"); } if(k>=els.length){ on=false; return done&&done(); }
+    const e=els[k++]; e.classList.add("on"); follow(e);
+    t=later(tick,Math.max(90,len(e.innerHTML)/get()*60000)); };
+  sh.addEventListener("click",ev=>{ const e=ev.target.closest(".pc"); if(!e) return; k=els.indexOf(e); mark(); if(on){ clearTimeout(t); tick(); } else e.classList.add("on"); });
+  return { get on(){ return on; }, play(){ if(on) return; if(k>=els.length){ k=0; mark(); } on=true; tick(); }, stop(){ on=false; clearTimeout(t); }, off(){ on=false; clearTimeout(t); els.forEach(e=>e.classList.remove("on")); } };
+}
+const readCpm=()=>S.readPace.cpm[S.level]||(S.readPace.cpm[S.level]=Math.round(((measuresOf().slice(-1)[0]||{}).cpm||{low:150,mid:300,adult:450}[S.level])/10)*10);
+const setReadCpm=d=>{ const st=S.level==="low"?20:50; S.readPace.cpm[S.level]=Math.max(60,Math.min(1500,readCpm()+d*st)); save(); };
+function readStep(t, head, onDone, test){ // test=実力テスト。自分の速さを はかるので、光は出さない
+  const tk=playToken, P=S.readPace;
+  plBody().innerHTML=`<p class="pl-ask">${UI(head)}</p><p class="pl-note">${UI("あとで、書いてあった ことを 聞きます。")}</p>${test?"":`<div class="rd-way"><div class="seg2" role="tablist"><button role="tab" id="rw-0">${UI("自分の 速さで")}</button><button role="tab" id="rw-1">${UI("光を 追って")}</button></div><div class="speed-panel" id="rw-sp"><button class="spd-btn" id="rw-dn">おそく</button><div class="speed-value"><b id="rw-v"></b>${UI("字/分")}</div><button class="spd-btn" id="rw-up">はやく</button></div></div>`}<button class="big-btn" id="rd-go">${UI("読みはじめる")}</button>`;
+  if(!test){ const draw=()=>{ [0,1].forEach(i=>$("rw-"+i).setAttribute("aria-selected",!!i===P.on)); $("rw-sp").classList.toggle("off",!P.on); $("rw-v").textContent=readCpm(); }, w=on=>()=>{ P.on=on; save(); sfx("tap"); draw(); }, sp=d=>()=>{ P.on=true; setReadCpm(d); sfx("tap"); draw(); };
+    $("rw-0").onclick=w(false); $("rw-1").onclick=w(true); $("rw-dn").onclick=sp(-1); $("rw-up").onclick=sp(1); draw(); }
   $("rd-go").onclick=()=>{ sfx("tap");
-    plBody().innerHTML=sheetHtml(titleHtml(t),paras(t.html)+(t.src?`<p class="src">${t.src}</p>`:""))+`<button class="big-btn green" id="rd-done">${UI("読みおわった")}</button>`; wireSheet(); window.scrollTo(0,0);
+    plBody().innerHTML=sheetHtml(titleHtml(t),paras(t.html)+(t.src?`<p class="src">${t.src}</p>`:""))+(test?"":`<div class="rdbar" id="rdbar"></div>`)+`<button class="big-btn green" id="rd-done">${UI("読みおわった")}</button>`; wireSheet(); window.scrollTo(0,0);
     const t0=performance.now(), chars=charCount(t.html);
     $("rt-info").innerHTML=UI(`${chars}字`);
+    if(!test){ let run=null; const sh=$("sheet"), bar=()=>{ $("rdbar").innerHTML=P.on?`<button id="rb-dn">おそく</button><b>${UI(readCpm()+"字/分")}</b><button id="rb-up">はやく</button><button class="w" id="rb-st">${run&&run.on?"とめる":"うごかす"}</button><button class="w x" id="rb-x"><span>${UI("光を")} </span>けす</button>`:`<button class="w" id="rb-on">${UI("光を 出して 追う")}</button>`;
+        if(!P.on) return $("rb-on").onclick=()=>{ P.on=true; save(); sfx("tap"); go(); }; $("rb-dn").onclick=()=>{ setReadCpm(-1); bar(); }; $("rb-up").onclick=()=>{ setReadCpm(1); bar(); }; $("rb-st").onclick=()=>{ sfx("tap"); run.on?run.stop():run.play(); bar(); }; $("rb-x").onclick=()=>{ sfx("tap"); run.off(); P.on=false; save(); bar(); }; };
+      const go=()=>{ if(!run) run=lightRun(sh,S.level==="low"?8:12,readCpm,()=>P.on&&$("rdbar")&&bar()); run.play(); bar(); };
+      bar(); if(P.on) later(()=>{ if(tk===playToken&&P.on&&$("sheet")===sh) go(); },900); }
     $("rd-done").onclick=()=>{ if(tk!==playToken) return; sfx("finish"); S.chars+=chars; save(); onDone({sec:(performance.now()-t0)/1000, chars}); };
   };
 }
@@ -3191,17 +3270,13 @@ function checkStep(t, onDone, first){
   }; next();
 }
 function paceStep(t, cpm, onDone){
-  const tk=playToken; let parts=[]; try{ parts=chunkify(t.html, S.level==="low"?8:12); }catch(e){}
-  plBody().innerHTML=`<p class="pl-ask">${UI("同じ 文章を、少しだけ 速く")}</p><p class="pl-note">${UI(`黄色い 線を 目で 追って ください（${cpm}字/分）。`)}</p><button class="big-btn" id="pc-go">スタート</button>`;
+  const tk=playToken; let v=cpm;
+  plBody().innerHTML=`<p class="pl-ask">${UI("同じ 文章を、少しだけ 速く")}</p><p class="pl-note">${UI("黄色い 光を 目で 追って ください。")}</p><button class="big-btn" id="pc-go">スタート</button>`;
   $("pc-go").onclick=()=>{ sfx("tap");
-    plBody().innerHTML=sheetHtml(titleHtml(t),`<p>${parts.map(c=>`<span class="pc">${c}</span>`).join("")}</p>`,"pacing")+`<button class="big-btn ghost" id="pc-skip">とばす</button>`; wireSheet();
-    const els=[...plBody().querySelectorAll(".pc")], sh=$("sheet"); let k=0, fin=false;
-    const done=()=>{ if(fin||tk!==playToken) return; fin=true; onDone(); }; $("pc-skip").onclick=done;
-    const tick=()=>{ if(fin||tk!==playToken) return; if(k) { els[k-1].classList.remove("on"); els[k-1].classList.add("past"); } if(k>=els.length) return later(done,500);
-      const e=els[k++]; e.classList.add("on"); const r=e.getBoundingClientRect(), s=sh.getBoundingClientRect();
-      if(S.tate){ if(r.left<s.left+s.width*.3) sh.scrollBy({left:-(s.width*.4),behavior:"smooth"}); } else if(r.bottom>s.bottom-60) sh.scrollBy({top:s.height*.4,behavior:"smooth"});
-      later(tick, Math.max(90, charCount(e.innerHTML)/cpm*60000)); };
-    later(tick,700);
+    plBody().innerHTML=sheetHtml(titleHtml(t),paras(t.html),"pacing")+`<div class="rdbar"><button id="pc-dn">おそく</button><b id="pc-v"></b><button id="pc-up">はやく</button></div><button class="big-btn ghost" id="pc-skip">とばす</button>`; wireSheet();
+    let fin=false; const done=()=>{ if(fin||tk!==playToken) return; fin=true; run.stop(); onDone(); }, show=()=>$("pc-v").innerHTML=UI(v+"字/分"), run=lightRun($("sheet"),S.level==="low"?8:12,()=>v,()=>later(done,500));
+    $("pc-dn").onclick=()=>{ v=Math.max(80,v-(S.level==="low"?20:50)); show(); }; $("pc-up").onclick=()=>{ v=Math.min(1500,v+(S.level==="low"?20:50)); show(); }; $("pc-skip").onclick=done; show();
+    later(()=>{ if(!fin&&tk===playToken) run.play(); },700);
   };
 }
 const quizList = (qs,t)=>qs.map(x=>({q:t?deco(plainText(x.q),t):x.q, c:t?x.c.map(c=>deco(plainText(c),t)):x.c, a:0}));
@@ -3211,7 +3286,7 @@ const measuresOf = lv => S.measure.filter(m=>m.lv===(lv||S.level));
 function startTest(){
   openPlay(); const names=["1本目を読む","思い出す","2本目を読む","思い出す"];
   const a=pickReadable(), b=pickReadable([a.title]);
-  stepBar(names,0); readStep(a,"じつりょくテスト 1本目",r1=>{ stepBar(names,1); checkStep(a,(k1,n1)=>{ stepBar(names,2); readStep(b,"じつりょくテスト 2本目",r2=>{ stepBar(names,3); checkStep(b,(k2,n2)=>finishTest(r1,r2,k1+k2,n1+n2,Math.ceil((n1+n2)*.8))); }); }); });
+  stepBar(names,0); readStep(a,"じつりょくテスト 1本目",r1=>{ stepBar(names,1); checkStep(a,(k1,n1)=>{ stepBar(names,2); readStep(b,"じつりょくテスト 2本目",r2=>{ stepBar(names,3); checkStep(b,(k2,n2)=>finishTest(r1,r2,k1+k2,n1+n2,Math.ceil((n1+n2)*.8))); },true); }); },true);
 }
 function finishTest(r1,r2,ok,total,PASS){
   const cpm=Math.round((r1.chars+r2.chars)/(r1.sec+r2.sec)*60), good=ok>=PASS&&cpm<=2500, ms=measuresOf(), first=ms[0], prev=ms[ms.length-1];
@@ -3619,8 +3694,8 @@ function renderZukan(){
   $("tab-zukan").querySelectorAll(".zk button").forEach(x=>x.onclick=()=>{ sfx("tap"); startStep(null,pool[+x.dataset.k]); });
 }
 function renderHome(){
-  ensureDaily(); ["today","prac","zukan"].forEach(k=>$("tab-"+k).hidden=k!==homeTab); markTab();
-  ({today:renderToday,prac:renderPrac,zukan:renderZukan})[homeTab]();
+  ensureDaily(); ["today","prac","know","zukan"].forEach(k=>$("tab-"+k).hidden=k!==homeTab); markTab();
+  ({today:renderToday,prac:renderPrac,know:renderKnow,zukan:renderZukan})[homeTab]();
 }
 /* ---------- 終わったあとのボタン：きょうの練習中は「つぎ」へ続く ---------- */
 function afterBtns(again, label){
@@ -3636,6 +3711,425 @@ function coach(kind, next){
 }
 Object.assign(window,{startDrill,startOne,go});
 
+/* =====================================================
+   日本地図：海岸線を 緯度・経度の点で持ち、線で結ぶ（かんたんな形）
+===================================================== */
+const JP_LAND=[
+ // 北海道
+ "45.52,141.94 44.94,142.58 44.36,143.36 44.15,143.85 44.02,144.28 43.92,144.68 44.34,145.32 44.02,145.19 43.66,145.13 43.33,145.5 43.39,145.82 43.17,145.5 43.03,144.85 42.98,144.37 42.93,144.03 42.68,143.65 42.29,143.32 41.93,143.25 42.16,142.77 42.33,142.37 42.63,141.6 42.53,141.35 42.31,140.99 42.47,140.86 42.56,140.6 42.5,140.37 42.25,140.3 42.11,140.58 42.08,140.95 41.81,141.18 41.75,140.72 41.67,140.44 41.4,140.2 41.44,140.08 41.87,140.12 42.2,139.85 42.45,139.85 42.68,139.95 42.82,140.25 43.02,140.5 43.17,140.35 43.34,140.36 43.36,140.5 43.2,140.79 43.2,141 43.25,141.35 43.71,141.33 43.94,141.64 44.36,141.7 44.88,141.74 45.41,141.64 45.4,141.7",
+ // 本州
+ "41.55,140.91 41.43,141.46 40.96,141.38 40.68,141.43 40.54,141.54 40.19,141.8 39.64,141.98 39.55,142.07 39.27,141.9 39.04,141.75 38.88,141.62 38.67,141.5 38.28,141.53 38.41,141.28 38.35,141.08 38.18,140.96 37.83,140.97 37.48,141.04 36.94,140.9 36.58,140.66 36.31,140.58 35.93,140.69 35.72,140.86 35.69,140.7 35.53,140.46 35.37,140.39 35.14,140.31 35.1,140.1 34.9,139.89 34.97,139.75 35.31,139.79 35.42,139.92 35.6,140.09 35.66,139.95 35.62,139.77 35.45,139.68 35.26,139.74 35.14,139.62 35.31,139.52 35.31,139.3 35.24,139.16 35.09,139.08 34.93,139.13 34.6,138.85 34.76,138.77 35,138.77 35.1,138.84 35.13,138.66 35,138.5 34.86,138.33 34.6,138.23 34.65,137.8 34.67,137.5 34.59,137.02 34.7,137.25 34.8,137.28 34.79,137.05 34.92,136.97 34.7,136.97 34.88,136.83 35.07,136.85 35,136.68 34.72,136.53 34.58,136.6 34.48,136.86 34.28,136.9 34.25,136.6 34.18,136.33 33.9,136.12 33.71,136 33.44,135.76 33.68,135.36 33.88,135.07 34.21,135.13 34.29,135.1 34.42,135.3 34.64,135.43 34.71,135.3 34.64,135 34.74,134.75 34.77,134.6 34.73,134.38 34.58,134.12 34.45,133.93 34.44,133.75 34.48,133.45 34.36,133.35 34.38,133.08 34.32,132.9 34.2,132.6 34.36,132.45 34.17,132.24 33.93,132.13 33.96,131.9 34.03,131.75 33.95,131.4 33.94,131.2 34.02,131.05 33.94,130.93 34.11,130.86 34.43,130.93 34.41,131.2 34.45,131.45 34.69,131.8 34.9,132.06 35.02,132.22 35.22,132.45 35.43,132.63 35.52,132.9 35.58,133.3 35.44,133.35 35.51,133.65 35.54,134.2 35.65,134.63 35.68,135 35.78,135.22 35.66,135.29 35.55,135.25 35.54,135.45 35.51,135.72 35.74,136 35.66,136.07 35.98,135.96 36.25,136.13 36.62,136.6 36.89,136.76 37.15,136.7 37.35,136.73 37.41,136.95 37.53,137.33 37.4,137.24 37.24,137.1 37.23,136.93 37.1,137.05 36.86,136.99 36.76,137.2 36.9,137.42 37.05,137.85 37.18,138.24 37.37,138.54 37.64,138.77 37.95,139.06 38.22,139.45 38.62,139.57 38.93,139.81 39.21,139.89 39.76,140.05 39.87,139.88 39.88,139.74 40,139.7 39.96,139.86 40.21,140 40.61,139.86 40.78,140.2 41.02,140.32 41.26,140.34 41.17,140.64 40.85,140.68 40.87,140.85 41,140.88 40.87,141.12 41.05,141.25 41.25,141.15 41.14,140.79 41.4,140.85",
+ // 四国
+ "34.36,134.07 34.33,134.3 34.23,134.42 34.24,134.64 34.06,134.59 33.83,134.75 33.66,134.43 33.25,134.18 33.5,133.9 33.49,133.55 33.38,133.29 33.16,133.22 32.94,133.02 32.72,133.02 32.76,132.62 32.95,132.65 33.05,132.42 33.22,132.5 33.34,132.01 33.46,132.41 33.61,132.48 33.87,132.7 34.12,132.95 33.93,133.12 33.97,133.35 34.08,133.62 34.25,133.6 34.3,133.8",
+ // 九州
+ "33.96,130.97 33.79,131 33.61,131.2 33.67,131.52 33.55,131.74 33.3,131.5 33.26,131.68 33.25,131.88 32.93,132.06 32.57,131.72 32.42,131.67 31.9,131.47 31.58,131.42 31.37,131.34 31.47,131.1 31.27,131.1 31,130.66 31.21,130.77 31.48,130.72 31.72,130.75 31.6,130.57 31.38,130.55 31.17,130.59 31.27,130.28 31.42,130.14 31.52,130.33 31.7,130.26 31.85,130.2 32.02,130.18 32.12,130.35 32.5,130.6 32.62,130.47 32.78,130.6 33.02,130.41 33.15,130.27 33.05,130.15 32.88,130.2 32.8,130.36 32.61,130.2 32.75,130.15 32.75,129.95 32.58,129.76 32.93,129.64 33.05,129.78 33.15,129.68 33.36,129.57 33.36,129.75 33.55,129.85 33.46,129.97 33.62,130.15 33.6,130.38 33.87,130.5 33.93,130.75",
+ // 天草・淡路・佐渡・対馬・壱岐・五島・隠岐・種子島・屋久島
+ "32.53,130.42 32.38,130.33 32.2,130.05 32.35,129.99 32.55,130.05 32.53,130.2","34.6,135.01 34.33,134.92 34.18,134.83 34.24,134.66 34.45,134.82","38.33,138.5 38.07,138.46 37.97,138.55 37.82,138.27 37.83,138.2 38,138.36 38.04,138.23 38.2,138.32","34.7,129.45 34.35,129.38 34.1,129.2 34.35,129.2 34.65,129.32","33.85,129.7 33.74,129.75 33.77,129.64","32.98,129.12 32.72,128.85 32.6,128.72 32.75,128.6","36.35,133.25 36.22,133.37 36.17,133.2","30.82,131.05 30.55,131 30.36,130.87 30.55,130.93","30.45,130.5 30.33,130.66 30.23,130.55 30.33,130.39",
+ // 国後・色丹・択捉
+ "43.68,145.42 43.95,145.75 44.2,146.1 44.45,146.55 44.4,146.2 44.1,145.6","43.87,146.8 43.75,146.75 43.78,146.62","44.45,146.92 44.75,147.4 45.1,148 45.4,148.75 45.52,148.85 45.4,148.35 45.22,147.9 44.95,147.5 44.6,146.98"];
+// 沖縄は 左上の わくに入れる（本物の場所は ずっと 南西）
+const JP_OKI=["26.87,128.27 26.6,128.12 26.4,127.9 26.17,127.83 26.08,127.68 26.22,127.67 26.44,127.72 26.5,127.88 26.65,127.88 26.7,128 26.75,128.17","28.5,129.7 28.25,129.45 28.15,129.3 28.35,129.25 28.45,129.5","24.6,124.32 24.45,124.25 24.34,124.15 24.45,124.12"];
+const jpXY=(la,lo)=>{ if(la<29&&lo<131){ const [a,o,x,y,k]=la>=27.5?[28.32,129.42,104,28,30]:la<25.5?[24.4,124.05,28,116,40]:[26.47,127.95,66,68,46]; return [x+(lo-o)*k*.89,y-(la-a)*k]; } const y=Math.log(Math.tan(Math.PI/4+la*Math.PI/360))*180/Math.PI; return [(lo-128.4)*20+4,(55.2-y)*20-20]; };
+const jpPts=s=>(typeof s==="string"?s.split(" ").map(p=>p.split(",").map(Number)):s).map(([a,b])=>jpXY(a,b).map(v=>+v.toFixed(1)));
+const jpPath=(s,z)=>"M"+jpPts(s).map(p=>p.join(" ")).join("L")+(z?"Z":"");
+const JP_BASE=`<path class="ld" d="${JP_LAND.map(s=>jpPath(s,1)).join("")}${JP_OKI.map(s=>jpPath(s,1)).join("")}"/><path class="bx" d="M4 136V6H128V92L84 136Z"/>`;
+/* =====================================================
+   受験ちしき：カードの中身
+   sets:[[聞き方, [[表, 答え, ひとこと, 図, まちがい2つ(省略すると同じ組の答えから)]]]]
+   表の（ ）の中は 小さく出す。年によって変わる順位や定数は入れない
+===================================================== */
+const KNOW=[
+/* ---------- 社会 ---------- */
+{id:"kawa",sub:"社会",name:"川と 平野",sets:[["この 川の 下流に 広がる 平野は？",[
+ ["石狩川","石狩平野","北海道。米づくりが さかん",{r:"43.72,142.95 43.77,142.37 43.72,142.05 43.56,141.9 43.33,141.75 43.12,141.55 43.25,141.36",p:[43.2,141.6,.28,.3]}],
+ ["十勝川","十勝平野","北海道。広い 畑で 大きな 農業",{r:"43.45,142.95 43.1,143 42.92,143.2 42.85,143.5 42.68,143.65",p:[42.85,143.25,.35,.4]}],
+ ["岩木川","津軽平野","青森県。りんごの 産地",{r:"40.5,140.2 40.6,140.45 40.85,140.42 41.02,140.36",p:[40.82,140.45,.25,.2]}],
+ ["北上川","仙台平野","東北地方で いちばん 長い 川",{r:"39.95,141.2 39.7,141.15 39.39,141.12 38.93,141.13 38.55,141.22 38.42,141.3",p:[38.32,140.98,.4,.22]}],
+ ["雄物川","秋田平野","秋田県。米づくりが さかん",{r:"39.02,140.45 39.25,140.5 39.45,140.47 39.7,140.07",p:[39.74,140.12,.2,.16]}],
+ ["最上川","庄内平野","山形県。日本三急流の 1つ",{r:"37.85,140.1 38.35,140.32 38.7,140.27 38.75,140 38.92,139.83",p:[38.82,139.9,.25,.18]}],
+ ["利根川","関東平野","流域面積が 日本一の 川",{r:"36.85,138.98 36.39,139.06 36.2,139.4 36.13,139.7 35.91,140.05 35.75,140.8",p:[35.98,139.75,.55,.7]}],
+ ["信濃川","越後平野","日本で いちばん 長い 川（367km）",{r:"35.91,138.73 36.4,138.25 36.65,138.19 36.85,138.37 37.13,138.76 37.45,138.85 37.95,139.06",p:[37.72,138.98,.32,.24]}],
+ ["神通川","富山平野","流域で イタイイタイ病が おきた",{r:"36.12,137.25 36.45,137.22 36.74,137.22",p:[36.7,137.2,.16,.32]}],
+ ["木曽川","濃尾平野","下流に 輪中が ある",{r:"35.95,137.72 35.6,137.6 35.44,137.02 35.35,136.8 35.05,136.74",p:[35.22,136.8,.25,.28]}],
+ ["淀川","大阪平野","琵琶湖から 流れ出る",{r:"35.25,136.08 34.98,135.9 34.88,135.79 34.8,135.62 34.68,135.44",p:[34.66,135.54,.22,.18]}],
+ ["吉野川","徳島平野","あだ名は「四国三郎」",{r:"33.75,133.2 33.78,133.6 34.02,133.8 34.08,134.2 34.07,134.57",p:[34.08,134.4,.12,.3]}],
+ ["太田川","広島平野","川口に 三角州が 広がる",{r:"34.65,132.2 34.58,132.42 34.38,132.45",p:[34.38,132.45,.13,.16]}],
+ ["筑後川","筑紫平野","あだ名は「筑紫次郎」",{r:"33.1,131.2 33.32,130.94 33.32,130.5 33.15,130.35",p:[33.25,130.4,.2,.28]}],
+ ["球磨川","八代平野","熊本県。日本三急流の 1つ",{r:"32.35,131 32.21,130.76 32.35,130.65 32.5,130.6",p:[32.56,130.64,.18,.14]}],
+ ["大淀川","宮崎平野","きゅうりや ピーマンの 促成栽培",{r:"31.72,131.06 31.9,131.2 31.9,131.44",p:[32.02,131.44,.3,.15]}]]]]},
+{id:"yama",sub:"社会",name:"山脈と 山地",sets:[["どこの こと？",[
+ ["東北地方の まん中を 南北に 走る","奥羽山脈","日本で いちばん 長い 山脈",{m:"40.8,140.85 40,140.85 39.4,140.75 38.6,140.62 38,140.4 37.2,140"}],
+ ["北海道の 南、えりも岬へ 続く","日高山脈","東がわに 十勝平野",{m:"43,142.75 42.6,142.82 42.1,143.12"}],
+ ["岩手県の 東がわ、太平洋の 近く","北上高地","ゆるやかな 山が 続く",{m:"40.1,141.5 39.6,141.55 39.1,141.45"}],
+ ["秋田県と 山形県、日本海がわ","出羽山地","奥羽山脈の 西に ならぶ",{m:"40.3,140.4 39.6,140.3 39.1,140.05 38.5,140.03"}],
+ ["青森県と 秋田県の 境","白神山地","ブナの 森。世界自然遺産",{m:"40.55,139.98 40.45,140.35"}],
+ ["新潟県と 群馬県・福島県の 境","越後山脈","冬の 季節風で 雪が 多い",{m:"37.45,139.35 37.1,139.2 36.84,138.93"}],
+ ["日本アルプスの 北","飛騨山脈","北アルプス",{m:"36.85,137.75 36.5,137.66 36.1,137.55"}],
+ ["日本アルプスの まん中","木曽山脈","中央アルプス",{m:"35.95,137.87 35.75,137.8 35.44,137.62"}],
+ ["日本アルプスの 南","赤石山脈","南アルプス。北岳が ある",{m:"35.85,138.25 35.6,138.22 35.2,138.05"}],
+ ["関東平野の 西がわ","関東山地","東京都・埼玉県・山梨県など",{m:"36.15,138.75 35.9,138.8 35.55,139.1"}],
+ ["奈良県・和歌山県・三重県","紀伊山地","雨が 多く、林業が さかん",{m:"34.3,135.95 34.05,135.85 33.8,135.75"}],
+ ["中国地方を 東西に 走る","中国山地","なだらかな 山が 多い",{m:"35.35,134.2 35.2,133.6 34.95,132.9 34.6,132.1"}],
+ ["四国の まん中を 東西に 走る","四国山地","西日本で いちばん 高い 石鎚山",{m:"33.85,134.1 33.8,133.6 33.72,133.05 33.5,132.8"}],
+ ["九州の まん中より 南","九州山地","宮崎県と 熊本県の 境",{m:"32.85,131.35 32.5,131.1 32.1,130.9"}]]]]},
+{id:"kencho",sub:"社会",name:"県庁所在地",sets:[["県庁（道庁）の ある 市は？",[
+ ["北海道","札幌市","",{d:"43.06,141.35"}],["岩手県","盛岡市","",{d:"39.7,141.15"}],["宮城県","仙台市","",{d:"38.27,140.87"}],["茨城県","水戸市","",{d:"36.34,140.45"}],
+ ["栃木県","宇都宮市","",{d:"36.57,139.88"}],["群馬県","前橋市","高崎市と まちがえやすい",{d:"36.39,139.06"}],["埼玉県","さいたま市","ひらがなで 書く",{d:"35.86,139.65"}],["神奈川県","横浜市","",{d:"35.45,139.64"}],
+ ["石川県","金沢市","",{d:"36.59,136.63"}],["山梨県","甲府市","",{d:"35.66,138.57"}],["愛知県","名古屋市","",{d:"35.18,136.91"}],["三重県","津市","1文字の 市",{d:"34.73,136.51"}],
+ ["滋賀県","大津市","琵琶湖の 南の はし",{d:"35,135.87"}],["兵庫県","神戸市","",{d:"34.69,135.18"}],["島根県","松江市","",{d:"35.47,133.05"}],["香川県","高松市","",{d:"34.34,134.04"}],
+ ["愛媛県","松山市","",{d:"33.84,132.77"}],["沖縄県","那覇市","",{d:"26.21,127.68"}]]]]},
+{id:"meisan",sub:"社会",name:"日本一の 産地",sets:[["生産量が 日本一の 都道府県は？",[
+ ["りんご","青森県","全国の 半分より 多い",{e:"🍎",d:"40.6,140.5"}],["さくらんぼ","山形県","全国の 7わりほど",{e:"🍒",d:"38.4,140.35"}],["もも","山梨県","甲府盆地の 扇状地",{e:"🍑",d:"35.65,138.65"}],["ぶどう","山梨県","甲府盆地の 扇状地",{e:"🍇",d:"35.65,138.65"}],
+ ["いちご","栃木県","",{e:"🍓",d:"36.55,139.85"}],["メロン","茨城県","",{e:"🍈",d:"36.15,140.5"}],["みかん","和歌山県","あたたかい 山の しゃ面",{e:"🍊",d:"34,135.3"}],["うめ","和歌山県","全国の 半分より 多い",{d:"33.85,135.4"}],
+ ["すいか","熊本県","",{e:"🍉",d:"32.85,130.7"}],["米","新潟県","越後平野",{e:"🌾",d:"37.7,138.98"}],["じゃがいも","北海道","全国の 約8わり",{e:"🥔",d:"42.95,143.2"}],["とうもろこし","北海道","",{e:"🌽",d:"42.95,143.2"}],
+ ["レタス","長野県","すずしい 高原で 育てる",{d:"35.95,138.45"}],["ピーマン","茨城県","",{d:"35.9,140.62"}],["なす","高知県","ビニールハウスの 促成栽培",{e:"🍆",d:"33.5,133.9"}],["きゅうり","宮崎県","ビニールハウスの 促成栽培",{e:"🥒",d:"31.95,131.4"}],
+ ["らっかせい","千葉県","全国の 8わり以上",{e:"🥜",d:"35.65,140.25"}],["こんにゃくいも","群馬県","全国の 9わり以上",{d:"36.45,138.9"}],["い草（たたみの 材料）","熊本県","ほとんどが 熊本県",{d:"32.5,130.65"}],["オリーブ","香川県","小豆島が 有名",{d:"34.48,134.25"}]]]]},
+{id:"ichiban",sub:"社会",name:"日本一の 地理",sets:[["どこの こと？",[
+ ["いちばん 長い 川","信濃川","367km。長野県では 千曲川",{r:"35.91,138.73 36.4,138.25 36.65,138.19 36.85,138.37 37.13,138.76 37.45,138.85 37.95,139.06"},["利根川","石狩川"]],
+ ["流域面積が いちばん 広い 川","利根川","関東平野を 流れる",{r:"36.85,138.98 36.39,139.06 36.2,139.4 36.13,139.7 35.91,140.05 35.75,140.8"},["信濃川","木曽川"]],
+ ["いちばん 大きい 湖","琵琶湖","滋賀県の 約6分の1",{d:"35.3,136.1"},["霞ヶ浦","田沢湖"]],
+ ["2番目に 大きい 湖","霞ヶ浦","茨城県",{d:"36.05,140.4"},["浜名湖","十和田湖"]],
+ ["いちばん 深い 湖","田沢湖","秋田県。423m",{d:"39.72,140.66"},["琵琶湖","諏訪湖"]],
+ ["いちばん 高い 山","富士山","3776m",{d:"35.36,138.73"},["北岳","浅間山"]],
+ ["2番目に 高い 山","北岳","赤石山脈。3193m",{d:"35.67,138.24"},["富士山","槍ヶ岳"]],
+ ["面積が いちばん 広い 都道府県","北海道","2番目は 岩手県",{d:"43.4,142.8"},["岩手県","長野県"]],
+ ["面積が いちばん せまい 都道府県","香川県","2番目は 大阪府",{d:"34.25,134"},["大阪府","東京都"]],
+ ["人口が いちばん 少ない 都道府県","鳥取県","2番目は 島根県",{d:"35.4,133.9"},["高知県","沖縄県"]],
+ ["日本の 北の はし","択捉島","北方領土の 島",{c:"北",e:"⬆️"},["国後島","宗谷岬"]],
+ ["日本の 東の はし","南鳥島","東京都",{c:"東",e:"➡️"},["択捉島","沖ノ鳥島"]],
+ ["日本の 南の はし","沖ノ鳥島","東京都。まわりを 工事で 守った",{c:"南",e:"⬇️"},["南鳥島","与那国島"]],
+ ["日本の 西の はし","与那国島","沖縄県",{c:"西",e:"⬅️"},["石垣島","対馬"]],
+ ["日本の 標準時の 線が 通る 市","明石市","兵庫県。東経135度",{l:135,d:"34.65,135"},["大阪市","名古屋市"]]]]]},
+{id:"isan",sub:"社会",name:"世界遺産",sets:[["どこに ある？",[
+ ["知床","北海道","自然遺産。流氷が 来る 海",{d:"44.1,145.1"}],["白神山地","青森県・秋田県","自然遺産。ブナの 森",{d:"40.5,140.15"}],["小笠原諸島","東京都","自然遺産。独自の 進化を した 生き物",{c:"東京から 南へ 約1000km",e:"🏝️"}],["屋久島","鹿児島県","自然遺産。縄文杉",{d:"30.34,130.52"}],
+ ["平泉","岩手県","中尊寺の 金色堂。奥州藤原氏",{d:"39,141.1"}],["日光の 社寺","栃木県","東照宮。徳川家康を まつる",{d:"36.76,139.6"}],["富岡製糸場","群馬県","1872年に できた 官営の 工場",{d:"36.26,138.89"}],["佐渡島の 金山","新潟県","2024年に 登録",{d:"38.04,138.26"}],
+ ["白川郷・五箇山","岐阜県・富山県","合掌造りの 家",{d:"36.3,136.9"}],["富士山","静岡県・山梨県","文化遺産として 登録",{d:"35.36,138.73"}],["法隆寺","奈良県","今も のこる 世界最古の 木造建築",{d:"34.61,135.73"}],["飛鳥・藤原の 宮都","奈良県","2026年に 登録",{d:"34.49,135.81"}],
+ ["百舌鳥・古市古墳群","大阪府","日本最大の 大仙古墳",{d:"34.56,135.5"}],["姫路城","兵庫県","別名は 白鷺城",{d:"34.84,134.69"}],["石見銀山","島根県","世界に 銀を 送り出した",{d:"35.11,132.44"}],["原爆ドーム","広島県","平和を うったえる 遺産",{d:"34.4,132.45"}],
+ ["厳島神社","広島県","海に 立つ 鳥居。平清盛",{e:"⛩️",d:"34.3,132.32"}],["沖ノ島","福岡県","海の 神を まつる 島",{d:"34.24,130.1"}],["首里城跡などの グスク","沖縄県","琉球王国の 城",{d:"26.22,127.72"}]]]]},
+{id:"nen1",sub:"社会",name:"年号　飛鳥から 江戸",sets:[["この 年に 何が あった？",[
+ ["593年","聖徳太子が 摂政に なる","推古天皇を 助けた",{y:593}],
+ ["607年","小野妹子を 隋に 送る","群れな（607）して 渡る 遣隋使",{y:607}],
+ ["645年","大化の改新が 始まる","無事故（645）の 世づくり",{y:645}],
+ ["710年","平城京に 都を うつす","なんと（710）大きな 平城京",{y:710}],
+ ["794年","平安京に 都を うつす","鳴くよ（794）うぐいす 平安京",{y:794}],
+ ["894年","遣唐使を やめる","白紙（894）に もどす 遣唐使",{y:894}],
+ ["1185年","守護・地頭を おく","いい箱（1185）つくろう 鎌倉幕府",{y:1185}],
+ ["1192年","源頼朝が 征夷大将軍に なる","いい国（1192）つくろう",{y:1192}],
+ ["1221年","承久の乱","人に 不意（1221）打ち",{y:1221}],
+ ["1333年","鎌倉幕府が ほろびる","一味 さんざん（1333）",{y:1333}],
+ ["1467年","応仁の乱が 始まる","人の世 むなしい（1467）",{y:1467}],
+ ["1543年","鉄砲が 伝わる","種子島に ポルトガル人が 来た",{y:1543}],
+ ["1549年","キリスト教が 伝わる","以後 よく（1549）広まる",{y:1549}],
+ ["1582年","本能寺の変","いちごパンツ（1582）の 信長",{y:1582}],
+ ["1590年","豊臣秀吉が 全国を 統一する","小田原の 北条氏を たおした",{y:1590}],
+ ["1600年","関ヶ原の戦い","天下分け目の 戦い",{y:1600}],
+ ["1603年","徳川家康が 江戸幕府を 開く","人群れ おさ（1603）める",{y:1603}],
+ ["1637年","島原・天草一揆","天草四郎が 中心",{y:1637}]]]]},
+{id:"nen2",sub:"社会",name:"年号　幕末から 昭和",sets:[["この 年に 何が あった？",[
+ ["1853年","ペリーが 浦賀に 来る","いや（18）でござ（53）る よ ペリーさん",{y:1853}],
+ ["1854年","日米和親条約を 結ぶ","下田と 函館を 開く",{y:1854}],
+ ["1858年","日米修好通商条約を 結ぶ","いや こわ（1858）い 不平等条約",{y:1858}],
+ ["1867年","大政奉還","一夜 むな（1867）しく",{y:1867}],
+ ["1868年","明治維新が 始まる","五箇条の 御誓文",{y:1868}],
+ ["1889年","大日本帝国憲法が できる","いち早く（1889）発布",{y:1889}],
+ ["1894年","日清戦争が 始まる","人は 苦し（1894）む",{y:1894}],
+ ["1904年","日露戦争が 始まる","日清戦争の 10年 あと",{y:1904}],
+ ["1914年","第一次世界大戦が 始まる","行く 意志（1914）",{y:1914}],
+ ["1923年","関東大震災","9月1日。いまは 防災の日",{y:1923}],
+ ["1925年","普通選挙法が できる","25歳以上の すべての 男子に 選挙権",{y:1925}],
+ ["1931年","満州事変","いくさ い（1931）く",{y:1931}],
+ ["1937年","日中戦争が 始まる","いくさ 長（1937）びく",{y:1937}],
+ ["1941年","太平洋戦争が 始まる","真珠湾を こうげき",{y:1941}],
+ ["1945年","ポツダム宣言を 受け入れる","8月に 広島と 長崎へ 原爆",{y:1945}],
+ ["1946年","日本国憲法を 公布する","11月3日。いまは 文化の日",{y:1946}],
+ ["1951年","サンフランシスコ平和条約を 結ぶ","よく年、日本は 独立を 回復",{y:1951}],
+ ["1956年","国際連合に 加盟する","日ソ共同宣言の あと",{y:1956}],
+ ["1964年","東京オリンピック・東海道新幹線","高度経済成長の ころ",{y:1964}],
+ ["1972年","沖縄が 日本に 復帰する","日中共同声明も この 年",{y:1972}]]]]},
+{id:"jinbutsu",sub:"社会",name:"歴史の 人物",sets:[["だれの こと？",[
+ ["邪馬台国の 女王","卑弥呼","魏に 使いを 送った",{e:"👑"}],["十七条の憲法を 定めた","聖徳太子","法隆寺を 建てた",{e:"📜"}],["奈良の 大仏を つくらせた","聖武天皇","国ごとに 国分寺も 建てた",{e:"🙏"}],["「源氏物語」を 書いた","紫式部","かな文字の 長い 物語",{e:"🖌️"}],
+ ["「枕草子」を 書いた","清少納言","「春は あけぼの」",{e:"🌸"}],["「この世をば」の 歌を よんだ","藤原道長","摂関政治の 全盛期",{e:"🌕"}],["武士で はじめて 太政大臣に なった","平清盛","日宋貿易。厳島神社",{e:"⛩️"}],["鎌倉幕府を 開いた","源頼朝","御恩と 奉公",{e:"🏹"}],
+ ["金閣を 建てた","足利義満","勘合貿易を 始めた",{e:"✨"}],["銀閣を 建てた","足利義政","応仁の乱の ときの 将軍",{e:"🌙"}],["楽市・楽座を 行った","織田信長","安土城。本能寺の変",{e:"🏯"}],["太閤検地と 刀狩を 行った","豊臣秀吉","兵農分離が 進んだ",{e:"⚔️"}],
+ ["江戸幕府を 開いた","徳川家康","関ヶ原の戦いに 勝った",{e:"🏯"}],["参勤交代を 制度に した","徳川家光","江戸幕府の 3代将軍",{e:"🐎"}],["目安箱を おいた","徳川吉宗","享保の改革。8代将軍",{e:"📮"}],["寛政の改革を 行った","松平定信","享保・寛政・天保の 順",{e:"🌾"}],
+ ["「解体新書」を 出した","杉田玄白","前野良沢らと 訳した",{e:"📖"}],["歩いて 日本地図を つくった","伊能忠敬","50歳を すぎてから 学んだ",{e:"🗾"}],["「学問のすゝめ」を 書いた","福沢諭吉","「天は 人の 上に 人を 造らず」",{e:"📘"}],["はじめての 内閣総理大臣","伊藤博文","大日本帝国憲法の 案を つくった",{e:"🏛️"}],
+ ["領事裁判権を なくした","陸奥宗光","1894年",{e:"⚖️"}],["関税自主権を 回復した","小村寿太郎","1911年",{e:"🚢"}]]]]},
+{id:"komin",sub:"社会",name:"政治の しくみ",sets:[["どこの 仕事？",[
+ ["法律を つくる","国会","立法権",{t:0}],["予算を 決める","国会","案を つくるのは 内閣",{t:0}],["条約を 承認する","国会","結ぶのは 内閣",{t:0}],["内閣総理大臣を 指名する","国会","任命するのは 天皇",{t:0}],["弾劾裁判所を もうける","国会","裁判官を やめさせるか 決める",{t:0}],
+ ["法律に そって 政治を 行う","内閣","行政権",{t:1}],["条約を 結ぶ","内閣","承認するのは 国会",{t:1}],["予算の 案を つくる","内閣","決めるのは 国会",{t:1}],["最高裁判所の 長官を 指名する","内閣","任命するのは 天皇",{t:1}],["天皇の 国事行為に 助言と 承認を する","内閣","",{t:1}],
+ ["争いや 罪を 法で さばく","裁判所","司法権",{t:2}],["法律が 憲法に 合っているか 調べる","裁判所","違憲審査権",{t:2}]]],
+ ["いくつ？",[
+ ["衆議院議員の 任期","4年","とちゅうで 解散が ある",{n:"衆議院"},["6年","3年"]],["参議院議員の 任期","6年","3年ごとに 半分を 選ぶ",{n:"参議院"},["4年","3年"]],["投票できる 年れい","18歳 以上","2016年に 20歳から 下がった",{n:"選挙権"},["20歳 以上","25歳 以上"]],
+ ["衆議院に 立候補できる 年れい","25歳 以上","",{n:"衆議院"},["18歳 以上","30歳 以上"]],["参議院に 立候補できる 年れい","30歳 以上","都道府県の 知事も 30歳",{n:"参議院"},["18歳 以上","25歳 以上"]],["1つの 裁判に つく 裁判員","6人","ふつう 裁判官 3人と いっしょに",{n:"裁判員"},["3人","12人"]],
+ ["同じ 事件で 受けられる 裁判","3回まで","三審制",{n:"裁判"},["1回だけ","5回まで"]],["憲法改正の 発議に 必要な 賛成","総議員の 3分の2 以上","衆議院・参議院の それぞれで",{n:"憲法改正"},["総議員の 過半数","総議員の 4分の3 以上"]],["憲法改正の 国民投票に 必要な 賛成","過半数","",{n:"憲法改正"},["3分の2 以上","4分の3 以上"]],
+ ["日本国憲法が 施行された 日","1947年 5月3日","いまの 憲法記念日",{n:"日本国憲法"},["1946年 11月3日","1945年 8月15日"]],["通常国会の 会期","150日","毎年 1月に 始まる",{n:"国会"},["40日","365日"]],["衆議院の 解散から 総選挙まで","40日 以内","選挙から 30日以内に 特別国会",{n:"衆議院"},["30日 以内","60日 以内"]],
+ ["安全保障理事会の 常任理事国","5か国","米・英・仏・ロシア・中国",{n:"国際連合"},["10か国","15か国"]]]]]},
+/* ---------- 理科 ---------- */
+{id:"iro",sub:"理科",name:"色の 変化",sets:[["何色に なる？",[
+ ["青色リトマス紙 ＋ 酸性","赤色","塩酸・す・レモンの しる",{w:["#4d7bea","#ef5350"]},["緑色","黄色"]],["赤色リトマス紙 ＋ アルカリ性","青色","石灰水・アンモニア水",{w:["#ef5350","#4d7bea"]},["黄色","緑色"]],
+ ["BTB液 ＋ 酸性","黄色","",{w:["#46b36b","#ffd43b"]},["青色","緑色"]],["BTB液 ＋ 中性","緑色","食塩水・さとう水",{w:["#46b36b","#46b36b"]},["黄色","青色"]],["BTB液 ＋ アルカリ性","青色","",{w:["#46b36b","#4d7bea"]},["黄色","赤色"]],
+ ["フェノールフタレイン液 ＋ アルカリ性","赤色","酸性と 中性では 無色",{w:["#f4f6fe","#f0588f"]},["青色","黄色"]],["ムラサキキャベツ液 ＋ 強い 酸性","赤色","",{w:["#8a5cd0","#ef5350"]},["緑色","黄色"]],["ムラサキキャベツ液 ＋ 強い アルカリ性","黄色","弱い アルカリ性は 緑色",{w:["#8a5cd0","#ffd43b"]},["赤色","むらさき色"]],
+ ["でんぷん ＋ ヨウ素液","青むらさき色","ヨウ素液は もともと 茶色",{w:["#c98b3c","#3f2f8f"]},["赤色","緑色"]],["石灰水 ＋ 二酸化炭素","白く にごる","はく 息でも にごる",{w:["#eef4ff","#d9dde8"]},["青く なる","変わらない"]],["青色の 塩化コバルト紙 ＋ 水","赤色","水が あるか 調べる",{w:["#4d7bea","#f58a9b"]},["緑色","黄色"]],
+ ["銅を 空気中で 熱する","黒色","酸化銅に なる",{w:["#c8713c","#2a2a33"]},["白色","青色"]],["マグネシウムを 燃やす","白色","強い 光を 出して 燃える",{w:["#b8bfcc","#f7f7f9"]},["黒色","赤色"]]]]]},
+{id:"tsuki",sub:"理科",name:"月の 形",sets:[["この 月の 名前は？",[
+ ["地球から 見えない 月","新月","太陽と 同じ 方向に ある",{o:0},["満月","三日月"]],["右がわが 細く 光る 月","三日月","夕方、西の 空に 見える",{o:1},["上弦の月","下弦の月"]],["右半分が 光る 月","上弦の月","真夜中に 西へ しずむ",{o:2},["下弦の月","三日月"]],["ぜんぶ 光る 月","満月","夕方に 東から のぼる",{o:3},["新月","上弦の月"]],["左半分が 光る 月","下弦の月","真夜中に 東から のぼる",{o:4},["上弦の月","三日月"]]]],
+ ["真南に 来るのは いつごろ？",[["上弦の月","夕方","太陽が しずむ ころ",{o:2}],["満月","真夜中","太陽の 反対がわに ある",{o:3}],["下弦の月","明け方","太陽が のぼる ころ",{o:4}],["新月","正午","太陽と いっしょに 動く",{o:0}]]],
+ ["どれくらい？",[["新月から つぎの 新月まで","約29.5日","月の 満ち欠けの 周期",{o:9},["約27.3日","約24日"]],["月が 地球を 1周する 時間","約27.3日","満ち欠けの 周期より 短い",{o:9},["約29.5日","約365日"]],["月の 出が 1日に おそくなる 時間","約50分","",{o:9},["約4分","約2時間"]]]],
+ ["どの 月の とき？",[["日食が おきる","新月","太陽・月・地球の 順に ならぶ",{o:0},["満月","上弦の月"]],["月食が おきる","満月","太陽・地球・月の 順に ならぶ",{o:3},["新月","下弦の月"]]]]]},
+{id:"hoshi",sub:"理科",name:"星と 太陽",sets:[["どの 星座の 星？",[
+ ["ベガ","こと座","夏の 大三角。おりひめ星",{s:["natsu",1]}],["アルタイル","わし座","夏の 大三角。ひこ星",{s:["natsu",2]}],["デネブ","はくちょう座","夏の 大三角。天の川の 中",{s:["natsu",0]}],["ベテルギウス","オリオン座","冬の 大三角。赤い 星",{s:["fuyu",1]}],["シリウス","おおいぬ座","冬の 大三角。夜空で いちばん 明るい 恒星",{s:["fuyu",2]}],["プロキオン","こいぬ座","冬の 大三角",{s:["fuyu",0]}],
+ ["リゲル","オリオン座","青白い 星。温度が 高い",{s:["orion",1]}],["アンタレス","さそり座","夏の 南の 空。赤い 星",{s:["one","#ff5a4a"]}],["北極星","こぐま座","真北に あり、ほとんど 動かない",{s:["one","#fff3b0"]}]]],
+ ["どれくらい？",[["星が 1時間に 動いて 見える 角度","15度","1日で 約360度",{n:"1時間"},["30度","1度"]],["同じ 時こくの 星座が 1か月に ずれる 角度","30度","1年で 360度",{n:"1か月"},["15度","90度"]],["北緯35度で 見る 北極星の 高さ","35度","その 土地の 緯度と 同じ",{n:"北緯35度"},["55度","90度"]]]],
+ ["北緯35度での 太陽の 南中高度は？",[["春分・秋分の 日","55度","90 − 緯度",{h:1}],["夏至の 日","78.4度","90 − 緯度 ＋ 23.4",{h:2}],["冬至の 日","31.6度","90 − 緯度 − 23.4",{h:0}]]]]},
+{id:"iwa",sub:"理科",name:"化石と 岩石",sets:[["どの 時代の 化石？",[
+ ["サンヨウチュウ","古生代","海の 底で くらしていた",{f:"tri"}],["フズリナ","古生代","石灰岩の 中に 見つかる",{f:"fuz"}],["アンモナイト","中生代","恐竜と 同じ 時代",{f:"amm"}],["恐竜","中生代","",{e:"🦖"}],["始祖鳥","中生代","鳥と は虫類の 特徴を もつ",{e:"🐦"}],["ナウマンゾウ","新生代","日本にも いた ゾウ",{e:"🐘"}],["ビカリア","新生代","細長い まき貝",{f:"bik"}]]],
+ ["その 地層が できた ころの ようすは？",[["サンゴ","あたたかくて 浅い 海","",{f:"cor"}],["シジミ","湖や 川の 河口","",{f:"shi"}],["ブナの 葉","少し 寒い 気候の 土地","",{f:"lea"}]]],
+ ["何が かたまった 岩？",[["れき岩","れき（2mm以上の つぶ）","",{z:3}],["砂岩","砂","",{z:2}],["でい岩","どろ","つぶが いちばん 小さい",{z:1}],["凝灰岩","火山灰","火山の ふん火が あった しるし",{e:"🌋"}],["石灰岩","サンゴや 貝がら","塩酸を かけると 二酸化炭素が 出る",{f:"cor"}]]],
+ ["この 火成岩は？",[["火山岩で 白っぽい","流紋岩","急に 冷えて かたまった",{k:0}],["火山岩で 中間の 色","安山岩","日本の 火山に 多い",{k:1}],["火山岩で 黒っぽい","玄武岩","ねばりけの 弱い よう岩",{k:2}],["深成岩で 白っぽい","花こう岩","みかげ石。ゆっくり 冷えた",{k:3}],["深成岩で 中間の 色","せん緑岩","",{k:4}],["深成岩で 黒っぽい","はんれい岩","",{k:5}]]]]},
+{id:"mushi",sub:"理科",name:"虫の 育ち方",sets:[["どの すがたで 冬を こす？",[
+ ["オオカマキリ","卵","あわのような 入れ物の 中",{f:"egg"}],["コオロギ","卵","土の 中",{f:"egg"}],["トノサマバッタ","卵","土の 中",{f:"egg"}],["カブトムシ","幼虫","土の 中",{e:"🐛"}],["オニヤンマ","幼虫","水の 中の やご",{e:"🐛"}],
+ ["モンシロチョウ","さなぎ","",{f:"pup"}],["アゲハ","さなぎ","",{f:"pup"}],["ナナホシテントウ","成虫","落ち葉の 下など",{e:"🐞"}],["ミツバチ","成虫","巣の 中で 集まる",{e:"🐝"}],["クロオオアリ","成虫","土の 中の 巣",{e:"🐜"},["卵","さなぎ"]]]],
+ ["さなぎに なる？",[["カブトムシ","なる","完全変態",{q:1}],["チョウ","なる","完全変態",{e:"🦋"}],["ハチ","なる","完全変態",{e:"🐝"}],["アリ","なる","完全変態",{e:"🐜"}],["テントウムシ","なる","完全変態",{e:"🐞"}],["バッタ","ならない","不完全変態",{q:1}],["セミ","ならない","不完全変態",{q:1}],["トンボ","ならない","不完全変態",{q:1}],["カマキリ","ならない","不完全変態",{q:1}],["コオロギ","ならない","不完全変態",{e:"🦗"}]]]]},
+{id:"shoku",sub:"理科",name:"植物",sets:[["どの 部分を 食べている？",[
+ ["サツマイモ","根","",{e:"🍠"}],["ジャガイモ","くき","地下の くきが 太った もの",{e:"🥔"}],["ニンジン","根","",{e:"🥕"}],["ゴボウ","根","",{q:1}],["レンコン","くき","ハスの 地下の くき",{q:1}],["サトイモ","くき","",{q:1}],["タマネギ","葉","葉が 重なって 太った もの",{e:"🧅"}],["キャベツ","葉","",{e:"🥬"}],["ブロッコリー","つぼみ","",{e:"🥦"},["葉","根"]],["ナス","実","",{e:"🍆"}],["キュウリ","実","",{e:"🥒"}],["ラッカセイ","たね","",{e:"🥜"}]]],
+ ["花粉を 運ぶのは？",[["アブラナ","虫","虫媒花",{e:"🌼"}],["ヘチマ","虫","虫媒花",{e:"🌼"}],["スギ","風","風媒花",{e:"🌲"}],["マツ","風","花粉に 空気の ふくろが ある",{e:"🌲"}],["トウモロコシ","風","風媒花",{e:"🌽"}],["イネ","風","風媒花",{e:"🌾"}],["ツバキ","鳥","鳥媒花",{e:"🌺"}]]],
+ ["発芽の 養分は どこに ある？",[["インゲンマメ","子葉","",{q:1}],["アサガオ","子葉","",{q:1}],["クリ","子葉","",{e:"🌰"}],["イネ","はい乳","",{e:"🌾"}],["トウモロコシ","はい乳","",{e:"🌽"}],["カキ","はい乳","",{q:1}]]]]},
+{id:"karada",sub:"理科",name:"人の からだ",sets:[["おもな はたらきは？",[
+ ["肺","酸素を 取り入れ、二酸化炭素を 出す","肺ほうが たくさん ある",{b:"hai"}],["心臓","血液を 全身に 送り出す","",{b:"shin"}],["かん臓","たんじゅうを つくり、養分を たくわえる","いちばん 大きい 臓器",{b:"kan"}],["胃","たんぱく質の 消化を 始める","胃液を 出す",{b:"i"}],["小腸","養分を 吸収する","じゅう毛で 表面積が 広い",{b:"sho"}],["大腸","のこった 水分を 吸収する","",{b:"dai"}],["じん臓","血液の 不要物から にょうを つくる","せなかがわに 2つ",{b:"jin"}]]],
+ ["心臓の どの 部屋？（正面から 見た 図）",[["全身から もどる 血液が 入る","右心房","大静脈から",{v:0}],["肺へ 血液を 送り出す","右心室","肺動脈へ",{v:1}],["肺から もどる 血液が 入る","左心房","肺静脈から",{v:2}],["全身へ 血液を 送り出す","左心室","かべが いちばん 厚い",{v:3}]]],
+ ["血液の どれ？",[["酸素を 運ぶ","赤血球","ヘモグロビンを ふくむ",{e:"🔴"}],["体に 入った 細きんを たおす","白血球","",{e:"🛡️"}],["出血を 止める","血小板","",{e:"🩹"}],["養分や 二酸化炭素を 運ぶ 液体","血しょう","",{e:"💧"}]]]]},
+{id:"kitai",sub:"理科",name:"気体",sets:[["この 気体は？",[
+ ["石灰水を 白く にごらせる","二酸化炭素","",{e:"🧪"}],["ものを 燃やす はたらきが ある","酸素","酸素じたいは 燃えない",{e:"🔥"}],["いちばん 軽い 気体","水素","",{e:"🎈"}],["火を つけると ポンと 燃える","水素","燃えると 水が できる",{e:"💥"}],["鼻を さす においで、水に とても よく とける","アンモニア","水よう液は アルカリ性",{e:"👃"}],
+ ["空気の 約8わり（体積）","ちっ素","約78％",{a:78}],["空気の 約2わり（体積）","酸素","約21％",{a:21}],["植物が 光合成で 出す","酸素","",{e:"🌿"}],["水に とけると 炭酸水に なる","二酸化炭素","炭酸水は 弱い 酸性",{e:"🥤"}],
+ ["二酸化マンガン ＋ 過酸化水素水","酸素","二酸化マンガンは 変化しない",{e:"🧪"}],["石灰石 ＋ うすい 塩酸","二酸化炭素","",{e:"🧪"}],["鉄や 亜鉛 ＋ うすい 塩酸","水素","",{e:"🧪"}]]],
+ ["ふつう、どうやって 集める？",[["酸素","水上置換法","水に とけにくい",{c:"水に とけにくい",e:"💧"},["上方置換法","下方置換法"]],["水素","水上置換法","水に とけにくい",{c:"水に とけにくい",e:"💧"},["上方置換法","下方置換法"]],["アンモニア","上方置換法","水に よく とけ、空気より 軽い",{c:"空気より 軽い",e:"⬆️"},["水上置換法","下方置換法"]]]]]},
+/* ---------- 国語 ---------- */
+{id:"kotowaza",sub:"国語",name:"ことわざ",sets:[["どんな 意味？",[
+ ["猿も 木から 落ちる","名人でも 失敗する ことが ある","弘法にも 筆の 誤り も 同じ",{e:"🐒"}],["石の上にも 三年","がまんして 続ければ むくわれる","",{q:"石"}],["馬の耳に 念仏","いくら 言っても ききめが ない","馬耳東風 も 近い",{e:"🐴"}],["善は 急げ","よい ことは すぐに する","",{e:"🏃"}],
+ ["花より だんご","見た目より 役に 立つ ものを 選ぶ","",{e:"🍡"}],["灯台もと 暗し","身近な ことは かえって 気づかない","灯台は 昔の 明かりの 台",{e:"🕯️"}],["急がば 回れ","あわてず 確かな 方法を とる","",{e:"🐢"}],["ちりも 積もれば 山と なる","小さな ものも 集まれば 大きく なる","",{e:"⛰️"}],
+ ["どんぐりの 背くらべ","どれも 同じくらいで、すぐれた ものが ない","",{e:"🌰"}],["情けは 人の ためならず","親切は めぐって 自分に 返る","「相手の ために ならない」は 誤り",{e:"🤝"}],["転ばぬ 先の つえ","失敗しないように 前もって 用意する","",{e:"☂️"}],["泣きっ面に はち","悪い ことが 重なる","弱り目に たたり目 も 同じ",{e:"🐝"}],
+ ["たなから ぼたもち","思いがけない 幸運に 出会う","",{q:"棚"}],["井の中の かわず 大海を 知らず","せまい 考えしか もっていない","かわず は かえる",{e:"🐸"}],["能ある たかは つめを かくす","実力の ある 人は 見せびらかさない","",{e:"🦅"}],["立つ鳥 あとを にごさず","去る ときは きれいに 始末する","",{e:"🦆"}],
+ ["出る くいは 打たれる","目立つ 人は にくまれやすい","",{e:"🔨"}],["焼け石に 水","少しの 助けでは 役に 立たない","",{e:"💧"}],["百聞は 一見に しかず","聞くより 自分で 見る ほうが よく 分かる","",{e:"👀"}],["えびで たいを つる","少ない 元手で 大きな 得を する","",{e:"🦐"}]]]]},
+{id:"yoji",sub:"国語",name:"四字熟語",sets:[["どんな 意味？",[
+ ["一石二鳥","1つの ことで 2つの 得を する","一挙両得 も 同じ",{j:1}],["以心伝心","言わなくても 心が 通じ合う","",{j:1}],["十人十色","好みや 考えは 人 それぞれ","",{j:1}],["一期一会","一生に 一度の 出会いを 大切に する","茶道の 言葉から",{j:1}],["温故知新","昔の ことから 新しい ことを 学ぶ","論語の 言葉から",{j:1}],
+ ["自業自得","自分の した ことの むくいを 受ける","",{j:1}],["臨機応変","その場に 合わせて うまく 動く","",{j:1}],["弱肉強食","弱い ものが 強い ものに 食われる","",{j:1}],["試行錯誤","ためして 失敗しながら 近づく","",{j:1}],["起死回生","だめに なりかけた ものを 立て直す","",{j:1}],
+ ["五里霧中","ようすが 分からず まよう","「夢中」と 書かない",{j:1}],["半信半疑","信じる 気持ちと 疑う 気持ちが 半分ずつ","",{j:1}],["大器晩成","大きな 人物は おそく 完成する","",{j:1}],["馬耳東風","人の 意見を 聞き流す","",{j:1}],["本末転倒","大切な ことと そうでない ことが 逆に なる","",{j:1}],
+ ["単刀直入","前おき なしに 本題に 入る","「短刀」と 書かない",{j:1}],["針小棒大","小さな ことを 大げさに 言う","",{j:1}],["我田引水","自分に 都合よく ものごとを 進める","",{j:1}],["一朝一夕","ほんの 短い 時間","「一朝一夕には できない」",{j:1}],["異口同音","みんなが 同じ ことを 言う","「異句」と 書かない",{j:1}]]]]},
+{id:"kanyo",sub:"国語",name:"体の 慣用句",sets:[["□に 入る 体の 部分は？",[
+ ["□が 広い（知り合いが 多い）","顔","",{i:"kao"}],["□から 火が 出る（とても はずかしい）","顔","",{i:"kao"}],["□が 高い（じまんに 思う）","鼻","",{i:"hana"}],["□が 痛い（弱点を 言われて 聞くのが つらい）","耳","",{i:"mimi"}],["□に たこが できる（同じ 話を 何度も 聞かされる）","耳","",{i:"mimi"}],
+ ["□が ない（とても 好きだ）","目","",{i:"me"}],["□が 軽い（ひみつを すぐ 話す）","口","",{i:"kuchi"}],["□を まく（すばらしさに おどろく）","舌","",{i:"kuchi"}],["□が 立たない（強くて かなわない）","歯","",{i:"kuchi"}],["□を 長く する（今か 今かと 待つ）","首","",{i:"kubi"}],
+ ["□を 落とす（がっかりする）","肩","",{i:"kata"}],["□を なでおろす（ほっと 安心する）","胸","",{i:"mune"}],["□を 割る（本心を 打ち明ける）","腹","",{i:"hara"},["肩","足"]],["□に あせを にぎる（はらはらする）","手","",{i:"te"}],["□が 下がる（心から 感心する）","頭","",{i:"atama"}],
+ ["□が 出る（予算を こえる）","足","",{i:"ashi"}],["□を ひっぱる（じゃまを する）","足","",{i:"ashi"}],["□が 棒に なる（歩きつかれる）","足","",{i:"ashi"}]]]]},
+{id:"sakuhin",sub:"国語",name:"作品と 作者",sets:[["作者は だれ？",[
+ ["走れメロス","太宰治","「人間失格」",{bk:1}],["坊っちゃん","夏目漱石","「吾輩は猫である」",{bk:1}],["羅生門","芥川龍之介","「蜘蛛の糸」「鼻」",{bk:1}],["ごんぎつね","新美南吉","「手袋を買いに」",{bk:1}],["注文の多い料理店","宮沢賢治","「銀河鉄道の夜」",{bk:1}],["伊豆の踊子","川端康成","「雪国」。ノーベル文学賞",{bk:1}],
+ ["舞姫","森鴎外","「高瀬舟」",{bk:1},["夏目漱石","島崎藤村"]],["一房の葡萄","有島武郎","「生れ出づる悩み」",{bk:1}],["小僧の神様","志賀直哉","「暗夜行路」",{bk:1}],["友情","武者小路実篤","白樺派",{bk:1}],["破戒","島崎藤村","「夜明け前」",{bk:1}],["たけくらべ","樋口一葉","明治の 女性作家",{bk:1}],
+ ["路傍の石","山本有三","",{bk:1}],["次郎物語","下村湖人","",{bk:1}],["野菊の墓","伊藤左千夫","",{bk:1}],["二十四の瞳","壺井栄","小豆島が 舞台",{bk:1}],["赤い蝋燭と人魚","小川未明","「野ばら」",{bk:1}],
+ ["枕草子","清少納言","平安時代の 随筆",{bk:1}],["源氏物語","紫式部","平安時代の 物語",{bk:1}],["方丈記","鴨長明","鎌倉時代の 随筆",{bk:1}],["徒然草","兼好法師","鎌倉時代の 随筆",{bk:1}],["おくのほそ道","松尾芭蕉","江戸時代の 紀行文",{bk:1}]]]]},
+/* ---------- 算数 ---------- */
+{id:"pai",sub:"算数",name:"3.14の かけ算",sets:[["答えは？",[
+ ["3.14 × 2","6.28","",{r1:["直径",2]}],["3.14 × 3","9.42","",{r1:["直径",3]}],["3.14 × 4","12.56","",{r1:["直径",4]}],["3.14 × 5","15.7","",{r1:["直径",5]}],["3.14 × 6","18.84","",{r1:["直径",6]}],["3.14 × 7","21.98","",{r1:["直径",7]}],["3.14 × 8","25.12","",{r1:["直径",8]}],["3.14 × 9","28.26","",{r1:["直径",9]}],
+ ["3.14 × 12","37.68","",{r1:["直径",12]},["36.68","37.62"]],["3.14 × 16","50.24","半径 4の 円の 面積",{r1:["半径",4]},["50.14","48.24"]],["3.14 × 25","78.5","半径 5の 円の 面積",{r1:["半径",5]},["75.8","78.15"]],["3.14 × 36","113.04","半径 6の 円の 面積",{r1:["半径",6]},["113.4","103.04"]],["3.14 × 49","153.86","半径 7の 円の 面積",{r1:["半径",7]},["153.68","143.86"]],["3.14 × 64","200.96","半径 8の 円の 面積",{r1:["半径",8]},["200.69","210.96"]]]]]},
+{id:"bunsu",sub:"算数",name:"分数と 小数",sets:[["小数に すると？",[
+ ["1/2","0.5","",{x:[1,2]}],["1/4","0.25","",{x:[1,4]}],["3/4","0.75","",{x:[3,4]}],["1/5","0.2","",{x:[1,5]}],["2/5","0.4","",{x:[2,5]}],["3/5","0.6","",{x:[3,5]}],["4/5","0.8","",{x:[4,5]}],["1/8","0.125","1/4の 半分",{x:[1,8]}],["3/8","0.375","0.125 × 3",{x:[3,8]}],["5/8","0.625","0.125 × 5",{x:[5,8]}],["7/8","0.875","1 − 0.125",{x:[7,8]}],["1/20","0.05","",{x:[1,20]}],["1/25","0.04","",{x:[1,25]}],["1/16","0.0625","1/8の 半分",{x:[1,16]}]]]]},
+{id:"heiho",sub:"算数",name:"同じ数の かけ算",sets:[["答えは？",[
+ ["11 × 11","121","",{g:11}],["12 × 12","144","",{g:12}],["13 × 13","169","",{g:13}],["14 × 14","196","",{g:14}],["15 × 15","225","",{g:15}],["16 × 16","256","",{g:16}],["17 × 17","289","",{g:17}],["18 × 18","324","",{g:18}],["19 × 19","361","",{g:19}],["25 × 25","625","",{g:25}]]]]},
+{id:"koshiki",sub:"算数",name:"公式",sets:[["求め方は？",[
+ ["三角形の 面積","底辺 × 高さ ÷ 2","",{u:"tri"}],["平行四辺形の 面積","底辺 × 高さ","",{u:"par"},["底辺 × 高さ ÷ 2","対角線 × 対角線 ÷ 2"]],["台形の 面積","（上底 ＋ 下底）× 高さ ÷ 2","",{u:"tra"}],["ひし形の 面積","対角線 × 対角線 ÷ 2","正方形にも 使える",{u:"rho"},["対角線 × 対角線","底辺 × 高さ ÷ 2"]],["円の 面積","半径 × 半径 × 3.14","",{u:"cir"}],["円周の 長さ","直径 × 3.14","",{u:"cir2"}],["おうぎ形の 面積","半径 × 半径 × 3.14 × 中心角 ÷ 360","",{u:"fan"}],
+ ["角柱・円柱の 体積","底面積 × 高さ","",{u:"cyl"}],["円すい・角すいの 体積","底面積 × 高さ ÷ 3","円柱・角柱の 3分の1",{u:"con"}]]],
+ ["求め方は？",[["速さ","道のり ÷ 時間","",{n:"速さ"}],["道のり","速さ × 時間","",{n:"道のり"}],["時間","道のり ÷ 速さ","",{n:"時間"}]]],
+ ["求め方は？",[["食塩水の こさ（％）","食塩 ÷ 食塩水 × 100","食塩水 ＝ 食塩 ＋ 水",{n:"食塩水"},["食塩 ÷ 水 × 100","食塩水 ÷ 食塩 × 100"]],["□角形の 内角の 和","180 ×（□ − 2）","五角形は 540度",{n:"多角形"},["180 × □","360 ÷ □"]],["□角形の 対角線の 数","（□ − 3）× □ ÷ 2","五角形は 5本",{n:"多角形"},["（□ − 2）× □ ÷ 2","□ × □ ÷ 2"]]]]]}
+];
+/* 受験ちしき専用の読み。語:よみ。［ ］は「次に この字が来るとき」。推測はしない（足りない字は know-test.js が見つける） */
+const KNOW_YOMI=`
+石狩川:いしかりがわ 石狩平野:いしかりへいや 十勝川:とかちがわ 十勝平野:とかちへいや 岩木川:いわきがわ 津軽平野:つがるへいや 北上川:きたかみがわ 仙台平野:せんだいへいや 雄物川:おものがわ 秋田平野:あきたへいや 最上川:もがみがわ 庄内平野:しょうないへいや 利根川:とねがわ 関東平野:かんとうへいや 信濃川:しなのがわ 越後平野:えちごへいや 神通川:じんづうがわ 富山平野:とやまへいや 木曽川:きそがわ 濃尾平野:のうびへいや 淀川:よどがわ 大阪平野:おおさかへいや 吉野川:よしのがわ 徳島平野:とくしまへいや 太田川:おおたがわ 広島平野:ひろしまへいや 筑後川:ちくごがわ 筑紫平野:つくしへいや 球磨川:くまがわ 八代平野:やつしろへいや 大淀川:おおよどがわ 宮崎平野:みやざきへいや 千曲川:ちくまがわ
+奥羽山脈:おううさんみゃく 日高山脈:ひだかさんみゃく 北上高地:きたかみこうち 出羽山地:でわさんち 白神山地:しらかみさんち 越後山脈:えちごさんみゃく 飛騨山脈:ひださんみゃく 木曽山脈:きそさんみゃく 赤石山脈:あかいしさんみゃく 関東山地:かんとうさんち 紀伊山地:きいさんち 中国山地:ちゅうごくさんち 四国山地:しこくさんち 九州山地:きゅうしゅうさんち 石鎚山:いしづちさん 浅間山:あさまやま 槍ヶ岳:やりがたけ 北岳:きただけ 富士山:ふじさん 山脈:さんみゃく 山地:さんち 平野:へいや 甲府盆地:こうふぼんち 扇状地:せんじょうち 三角州:さんかくす 輪中:わじゅう 流域面積:りゅういきめんせき 流域:りゅういき 下流:かりゅう 川口:かわぐち 河口:かこう
+札幌市:さっぽろし 盛岡市:もりおかし 仙台市:せんだいし 水戸市:みとし 宇都宮市:うつのみやし 前橋市:まえばしし 高崎市:たかさきし 横浜市:よこはまし 金沢市:かなざわし 甲府市:こうふし 名古屋市:なごやし 津市:つし 大津市:おおつし 神戸市:こうべし 松江市:まつえし 高松市:たかまつし 松山市:まつやまし 那覇市:なはし 明石市:あかしし 大阪市:おおさかし さいたま市:さいたまし 県庁所在地:けんちょうしょざいち 県庁:けんちょう 道庁:どうちょう
+北海道:ほっかいどう 青森県:あおもりけん 岩手県:いわてけん 宮城県:みやぎけん 秋田県:あきたけん 山形県:やまがたけん 福島県:ふくしまけん 茨城県:いばらきけん 栃木県:とちぎけん 群馬県:ぐんまけん 埼玉県:さいたまけん 千葉県:ちばけん 東京都:とうきょうと 東京:とうきょう 神奈川県:かながわけん 新潟県:にいがたけん 富山県:とやまけん 石川県:いしかわけん 山梨県:やまなしけん 長野県:ながのけん 岐阜県:ぎふけん 静岡県:しずおかけん 愛知県:あいちけん 三重県:みえけん 滋賀県:しがけん 大阪府:おおさかふ 兵庫県:ひょうごけん 奈良県:ならけん 和歌山県:わかやまけん 鳥取県:とっとりけん 島根県:しまねけん 広島県:ひろしまけん 香川県:かがわけん 愛媛県:えひめけん 高知県:こうちけん 福岡県:ふくおかけん 熊本県:くまもとけん 宮崎県:みやざきけん 鹿児島県:かごしまけん 沖縄県:おきなわけん 沖縄:おきなわ 広島:ひろしま 長崎:ながさき 奈良:なら 都道府県:とどうふけん
+東北地方:とうほくちほう 中国地方:ちゅうごくちほう 四国:しこく 九州:きゅうしゅう 西日本:にしにほん 日本海:にほんかい 太平洋:たいへいよう 日本三急流:にほんさんきゅうりゅう 日本一:にほんいち 日本最大:にほんさいだい 日本地図:にほんちず 日本:にほん 四国三郎:しこくさぶろう 筑紫次郎:つくしじろう 琵琶湖:びわこ 霞ヶ浦:かすみがうら 浜名湖:はまなこ 十和田湖:とわだこ 田沢湖:たざわこ 諏訪湖:すわこ 択捉島:えとろふとう 国後島:くなしりとう 宗谷岬:そうやみさき えりも岬:えりもみさき 南鳥島:みなみとりしま 沖ノ鳥島:おきのとりしま 与那国島:よなぐにじま 石垣島:いしがきじま 対馬:つしま 小豆島:しょうどしま 種子島:たねがしま 北方領土:ほっぽうりょうど 標準時:ひょうじゅんじ 東経:とうけい 北緯:ほくい 緯度:いど 流氷:りゅうひょう 季節風:きせつふう 林業:りんぎょう 農業:のうぎょう 高原:こうげん 産地:さんち 促成栽培:そくせいさいばい 生産量:せいさんりょう 全国:ぜんこく 材料:ざいりょう い草:いぐさ しゃ面:しゃめん 地理:ちり 面積:めんせき 人口:じんこう 工事:こうじ 米づくり:こめづくり イタイイタイ病:イタイイタイびょう
+知床:しれとこ 小笠原諸島:おがさわらしょとう 屋久島:やくしま 縄文杉:じょうもんすぎ 平泉:ひらいずみ 中尊寺:ちゅうそんじ 金色堂:こんじきどう 奥州藤原氏:おうしゅうふじわらし 日光:にっこう 社寺:しゃじ 東照宮:とうしょうぐう 富岡製糸場:とみおかせいしじょう 官営:かんえい 工場:こうじょう 佐渡島:さどしま 金山:きんざん 白川郷:しらかわごう 五箇山:ごかやま 合掌造り:がっしょうづくり 法隆寺:ほうりゅうじ 飛鳥:あすか 藤原(?!道|氏):ふじわら 宮都:きゅうと 百舌鳥:もず 古市古墳群:ふるいちこふんぐん 大仙古墳:だいせんこふん 姫路城:ひめじじょう 白鷺城:はくろじょう 石見銀山:いわみぎんざん 原爆:げんばく 厳島神社:いつくしまじんじゃ 沖ノ島:おきのしま 首里城跡:しゅりじょうあと 琉球王国:りゅうきゅうおうこく 世界自然遺産:せかいしぜんいさん 世界遺産:せかいいさん 世界最古:せかいさいこ 世界:せかい 自然遺産:しぜんいさん 文化遺産:ぶんかいさん 遺産:いさん 登録:とうろく 独自:どくじ 進化:しんか 生き物:いきもの 木造建築:もくぞうけんちく 平和条約:へいわじょうやく 平和:へいわ 鳥居:とりい 別名:べつめい
+聖徳太子:しょうとくたいし 推古天皇:すいこてんのう 摂政:せっしょう 小野妹子:おののいもこ 隋:ずい 魏:ぎ 遣隋使:けんずいし 遣唐使:けんとうし 大化:たいか 改新:かいしん 無事故:むじこ 平城京:へいじょうきょう 平安京:へいあんきょう 平安時代:へいあんじだい 白紙:はくし 守護:しゅご 地頭:じとう 源頼朝:みなもとのよりとも 征夷大将軍:せいいたいしょうぐん 将軍:しょうぐん 承久:じょうきゅう 不意:ふい 一味:いちみ 応仁:おうにん 鉄砲:てっぽう ポルトガル人:ポルトガルじん キリスト教:キリストきょう 以後:いご 本能寺:ほんのうじ 豊臣秀吉:とよとみひでよし 小田原:おだわら 北条氏:ほうじょうし 統一:とういつ 関ヶ原:せきがはら 天下分け目:てんかわけめ 徳川家康:とくがわいえやす 徳川家光:とくがわいえみつ 徳川吉宗:とくがわよしむね 江戸幕府:えどばくふ 江戸時代:えどじだい 江戸:えど 鎌倉幕府:かまくらばくふ 鎌倉時代:かまくらじだい 島原:しまばら 天草一揆:あまくさいっき 天草四郎:あまくさしろう 中心角:ちゅうしんかく 中心:ちゅうしん 幕末:ばくまつ 昭和:しょうわ 年号:ねんごう 信長:のぶなが
+浦賀:うらが 日米和親条約:にちべいわしんじょうやく 日米修好通商条約:にちべいしゅうこうつうしょうじょうやく 不平等条約:ふびょうどうじょうやく 下田:しもだ 函館:はこだて 大政奉還:たいせいほうかん 一夜:いちや 明治維新:めいじいしん 明治:めいじ 五箇条:ごかじょう 御誓文:ごせいもん 大日本帝国憲法:だいにっぽんていこくけんぽう 発布:はっぷ 日清戦争:にっしんせんそう 日露戦争:にちろせんそう 第一次世界大戦:だいいちじせかいたいせん 意志:いし 関東大震災:かんとうだいしんさい 防災:ぼうさい 普通選挙法:ふつうせんきょほう 歳以上:さいいじょう 男子:だんし 選挙権:せんきょけん 満州事変:まんしゅうじへん 日中戦争:にっちゅうせんそう 太平洋戦争:たいへいようせんそう 真珠湾:しんじゅわん 宣言:せんげん 日本国憲法:にほんこくけんぽう 公布:こうふ 文化:ぶんか 独立:どくりつ 回復:かいふく 国際連合:こくさいれんごう 加盟:かめい 日ソ共同宣言:にっソきょうどうせんげん 東海道新幹線:とうかいどうしんかんせん 高度経済成長:こうどけいざいせいちょう 復帰:ふっき 日中共同声明:にっちゅうきょうどうせいめい よく年:よくねん
+邪馬台国:やまたいこく 女王:じょおう 卑弥呼:ひみこ 十七条:じゅうしちじょう 憲法改正:けんぽうかいせい 憲法記念日:けんぽうきねんび 憲法:けんぽう 大仏:だいぶつ 聖武天皇:しょうむてんのう 国分寺:こくぶんじ 源氏物語:げんじものがたり 紫式部:むらさきしきぶ 文字:もじ 物語:ものがたり 枕草子:まくらのそうし 清少納言:せいしょうなごん 藤原道長:ふじわらのみちなが 摂関政治:せっかんせいじ 全盛期:ぜんせいき 武士:ぶし 太政大臣:だいじょうだいじん 平清盛:たいらのきよもり 日宋貿易:にっそうぼうえき 御恩:ごおん 奉公:ほうこう 金閣:きんかく 銀閣:ぎんかく 足利義満:あしかがよしみつ 足利義政:あしかがよしまさ 勘合貿易:かんごうぼうえき 楽市:らくいち 楽座:らくざ 織田信長:おだのぶなが 安土城:あづちじょう 太閤検地:たいこうけんち 刀狩:かたながり 兵農分離:へいのうぶんり 参勤交代:さんきんこうたい 制度:せいど 代将軍:だいしょうぐん 目安箱:めやすばこ 享保:きょうほう 寛政:かんせい 天保:てんぽう 改革:かいかく 松平定信:まつだいらさだのぶ 解体新書:かいたいしんしょ 杉田玄白:すぎたげんぱく 前野良沢:まえのりょうたく 伊能忠敬:いのうただたか 学問:がくもん 福沢諭吉:ふくざわゆきち 内閣総理大臣:ないかくそうりだいじん 伊藤博文:いとうひろぶみ 領事裁判権:りょうじさいばんけん 陸奥宗光:むつむねみつ 関税自主権:かんぜいじしゅけん 小村寿太郎:こむらじゅたろう 人物:じんぶつ 歴史:れきし
+政治:せいじ 仕事:しごと 法律:ほうりつ 国会:こっかい 立法権:りっぽうけん 予算:よさん 内閣:ないかく 条約:じょうやく 承認:しょうにん 指名:しめい 任命:にんめい 天皇:てんのう 弾劾裁判所:だんがいさいばんしょ 裁判官:さいばんかん 裁判員:さいばんいん 裁判所:さいばんしょ 裁判:さいばん 行政権:ぎょうせいけん 最高裁判所:さいこうさいばんしょ 長官:ちょうかん 国事行為:こくじこうい 助言:じょげん 司法権:しほうけん 違憲審査権:いけんしんさけん 衆議院議員:しゅうぎいんぎいん 参議院議員:さんぎいんぎいん 衆議院:しゅうぎいん 参議院:さんぎいん 任期:にんき 解散:かいさん 投票:とうひょう 立候補:りっこうほ 知事:ちじ 事件:じけん 三審制:さんしんせい 発議:はつぎ 必要:ひつよう 賛成:さんせい 総議員:そうぎいん 国民投票:こくみんとうひょう 過半数:かはんすう 施行:しこう 通常国会:つうじょうこっかい 特別国会:とくべつこっかい 会期:かいき 毎年:まいとし 総選挙:そうせんきょ 選挙:せんきょ 日以内:にちいない 以内:いない 以上:いじょう 安全保障理事会:あんぜんほしょうりじかい 常任理事国:じょうにんりじこく か国:かこく 年れい:ねんれい
+変化:へんか 何色:なにいろ 青色:あおいろ 赤色:あかいろ 黄色:きいろ 緑色:みどりいろ 白色:しろいろ 黒色:くろいろ 茶色:ちゃいろ 無色:むしょく 青むらさき色:あおむらさきいろ むらさき色:むらさきいろ リトマス紙:リトマスし コバルト紙:コバルトし 塩化:えんか 酸性:さんせい アルカリ性:アルカリせい 中性:ちゅうせい 塩酸:えんさん 石灰水:せっかいすい 石灰石:せっかいせき アンモニア水:アンモニアすい 食塩水:しょくえんすい 食塩:しょくえん さとう水:さとうすい ヨウ素液:ヨウそえき 二酸化炭素:にさんかたんそ 二酸化:にさんか 酸化銅:さんかどう 空気中:くうきちゅう 空気:くうき
+新月:しんげつ 満月:まんげつ 三日月:みかづき 上弦:じょうげん 下弦:かげん 地球:ちきゅう 太陽:たいよう 方向:ほうこう 真夜中:まよなか 右半分:みぎはんぶん 左半分:ひだりはんぶん 反対:はんたい 明け方:あけがた 夕方:ゆうがた 正午:しょうご 満ち欠け:みちかけ 周期:しゅうき 時間:じかん か月:かげつ 日食:にっしょく 月食:げっしょく 真南:まみなみ 真北:まきた 大三角:だいさんかく 星座:せいざ 天の川:あまのがわ 恒星:こうせい 夜空:よぞら 温度:おんど 北極星:ほっきょくせい 角度:かくど 時こく:じこく 土地:とち 南中高度:なんちゅうこうど 春分:しゅんぶん 秋分:しゅうぶん 夏至:げし 冬至:とうじ 青白い:あおじろい
+化石:かせき 岩石:がんせき 古生代:こせいだい 中生代:ちゅうせいだい 新生代:しんせいだい 時代:じだい 石灰岩:せっかいがん 恐竜:きょうりゅう 始祖鳥:しそちょう は虫類:はちゅうるい 特徴:とくちょう 細長い:ほそながい まき貝:まきがい 地層:ちそう 気候:きこう れき岩:れきがん 砂岩:さがん でい岩:でいがん 凝灰岩:ぎょうかいがん 火山灰:かざんばい 火山岩:かざんがん 火成岩:かせいがん 火山:かざん 流紋岩:りゅうもんがん 安山岩:あんざんがん 玄武岩:げんぶがん 深成岩:しんせいがん 花こう岩:かこうがん せん緑岩:せんりょくがん はんれい岩:はんれいがん よう岩:ようがん 中間:ちゅうかん
+幼虫:ようちゅう 成虫:せいちゅう 育ち方:そだちかた 入れ物:いれもの 落ち葉:おちば 完全変態:かんぜんへんたい 不完全変態:ふかんぜんへんたい 植物:しょくぶつ 部分:ぶぶん 地下:ちか 花粉:かふん 虫媒花:ちゅうばいか 風媒花:ふうばいか 鳥媒花:ちょうばいか 発芽:はつが 養分:ようぶん 子葉:しよう はい乳:はいにゅう
+酸素:さんそ 肺ほう:はいほう 肺動脈:はいどうみゃく 肺静脈:はいじょうみゃく 大静脈:だいじょうみゃく 心臓:しんぞう 血液:けつえき 全身:ぜんしん かん臓:かんぞう じん臓:じんぞう 臓器:ぞうき たんぱく質:たんぱくしつ 消化:しょうか 胃液:いえき 小腸:しょうちょう 大腸:だいちょう 吸収:きゅうしゅう じゅう毛:じゅうもう 表面積:ひょうめんせき 水分:すいぶん 不要物:ふようぶつ 部屋:へや 正面:しょうめん 右心房:うしんぼう 右心室:うしんしつ 左心房:さしんぼう 左心室:さしんしつ 赤血球:せっけっきゅう 白血球:はっけっきゅう 血小板:けっしょうばん 血しょう:けっしょう 出血:しゅっけつ 細きん:さいきん 液体:えきたい
+気体:きたい 水素:すいそ 水よう液:すいようえき 体積:たいせき ちっ素:ちっそ 光合成:こうごうせい 炭酸水:たんさんすい 過酸化水素水:かさんかすいそすい 亜鉛:あえん 水上置換法:すいじょうちかんほう 上方置換法:じょうほうちかんほう 下方置換法:かほうちかんほう
+意味:いみ 名人:めいじん 失敗:しっぱい 弘法:こうぼう 筆:ふで 誤り:あやまり 三年:さんねん 念仏:ねんぶつ 馬耳東風:ばじとうふう 見た目:みため 灯台:とうだい 身近:みぢか 方法:ほうほう 相手:あいて 用意:ようい 泣きっ面:なきっつら 弱り目:よわりめ 幸運:こううん 出会い:であい 出会う:であう 大海:たいかい 実力:じつりょく 始末:しまつ 百聞:ひゃくぶん 一見:いっけん 元手:もとで 自分:じぶん 親切:しんせつ
+四字熟語:よじじゅくご 一石二鳥:いっせきにちょう 一挙両得:いっきょりょうとく 以心伝心:いしんでんしん 十人十色:じゅうにんといろ 一期一会:いちごいちえ 一生:いっしょう 一度:いちど 大切:たいせつ 茶道:さどう 言葉:ことば 温故知新:おんこちしん 論語:ろんご 自業自得:じごうじとく 臨機応変:りんきおうへん 弱肉強食:じゃくにくきょうしょく 試行錯誤:しこうさくご 起死回生:きしかいせい 五里霧中:ごりむちゅう 夢中:むちゅう 半信半疑:はんしんはんぎ 気持ち:きもち 半分:はんぶん 大器晩成:たいきばんせい 完成:かんせい 意見:いけん 本末転倒:ほんまつてんとう 単刀直入:たんとうちょくにゅう 短刀:たんとう 本題:ほんだい 針小棒大:しんしょうぼうだい 我田引水:がでんいんすい 都合:つごう 一朝一夕:いっちょういっせき 異口同音:いくどうおん 異句:いく
+慣用句:かんようく 知り合い:しりあい 弱点:じゃくてん 何度:なんど 安心:あんしん 本心:ほんしん 打ち明け:うちあけ 感心:かんしん 聞き流:ききなが
+作品:さくひん 作者:さくしゃ 太宰治:だざいおさむ 人間失格:にんげんしっかく 坊っちゃん:ぼっちゃん 夏目漱石:なつめそうせき 吾輩:わがはい 猫:ねこ 羅生門:らしょうもん 芥川龍之介:あくたがわりゅうのすけ 蜘蛛:くも 糸:いと 新美南吉:にいみなんきち 手袋:てぶくろ 注文:ちゅうもん 料理店:りょうりてん 宮沢賢治:みやざわけんじ 銀河鉄道:ぎんがてつどう 伊豆:いず 踊子:おどりこ 川端康成:かわばたやすなり 雪国:ゆきぐに 文学賞:ぶんがくしょう 舞姫:まいひめ 森鴎外:もりおうがい 高瀬舟:たかせぶね 一房:ひとふさ 葡萄:ぶどう 有島武郎:ありしまたけお 生れ出づる悩み:うまれいづるなやみ 小僧:こぞう 神様:かみさま 志賀直哉:しがなおや 暗夜行路:あんやこうろ 友情:ゆうじょう 武者小路実篤:むしゃのこうじさねあつ 白樺派:しらかばは 破戒:はかい 島崎藤村:しまざきとうそん 夜明け前:よあけまえ 樋口一葉:ひぐちいちよう 女性作家:じょせいさっか 路傍:ろぼう 山本有三:やまもとゆうぞう 次郎物語:じろうものがたり 下村湖人:しもむらこじん 野菊:のぎく 墓:はか 伊藤左千夫:いとうさちお 二十四の瞳:にじゅうしのひとみ 壺井栄:つぼいさかえ 舞台:ぶたい 赤い蝋燭:あかいろうそく 人魚:にんぎょ 小川未明:おがわみめい 野ばら:のばら 随筆:ずいひつ 方丈記:ほうじょうき 鴨長明:かものちょうめい 徒然草:つれづれぐさ 兼好法師:けんこうほうし おくのほそ道:おくのほそみち 松尾芭蕉:まつおばしょう 紀行文:きこうぶん
+かけ算:かけざん 直径:ちょっけい 半径:はんけい 分数:ぶんすう 小数:しょうすう 同じ数:おなじかず 公式:こうしき 求め方:もとめかた 三角形:さんかくけい 平行四辺形:へいこうしへんけい 台形:だいけい ひし形:ひしがた 正方形:せいほうけい おうぎ形:おうぎがた 五角形:ごかくけい 多角形:たかくけい 角形:かくけい 底辺:ていへん 上底:じょうてい 下底:かてい 対角線:たいかくせん 円周:えんしゅう 円柱:えんちゅう 角柱:かくちゅう 円すい:えんすい 角すい:かくすい 底面積:ていめんせき 内角:ないかく 道のり:みちのり
+あだ名:あだな ふん火:ふんか 夜空:よぞら 走る:はしる 戦い:たたかい 長:なが 使[いえ]:つか 中国:ちゅうごく 光:ひかり 回れ:まわれ 背くらべ:せいくらべ 考え:かんがえ その場:そのば 和:わ 群れ:むれ 人群れ:ひとむれ 番目:ばんめ 小麦:こむぎ 有名:ゆうめい 名前:なまえ 中央:ちゅうおう 東西:とうざい 南北:なんぼく まん中:まんなか 身近:みぢか 今[もか]:いま 何[がを]:なに 大げさ:おおげさ 米(?=・英):べい 英:えい 仏:ふつ
+行[うっ]:おこな 行く:いく 来る:くる 来た:きた 開[くい]:ひら 出[すし]:だ 出[るてたが]:で 続[くけ]:つづ 打[たち]:う 割る:わる 立[つてた]:た 入[るっ]:はい 入れ:いれ 大き:おおき 小さ:ちいさ 少し:すこし 少な:すくな 長[いくび]:なが 高[いさ]:たか 広[いがま]:ひろ 太っ:ふとっ 細く:ほそく 重な:かさな 近[いくづ]:ちか 返る:かえる 冷え:ひえ 変わ:かわ 聞[くか]:き 調べ:しらべ 知[らり]:し 言[うっわ]:い 話す:はなす 話:はなし 歩[いき]:ある 通る:とおる 通じ:つうじ 合[うっわ]:あ 思[ういわ]:おも 取り:とり 受け:うけ 待つ:まつ 守っ:まもっ 好き:すき 好み:このみ 悪い:わるい 強[いく]:つよ 弱[い]:よわ 軽い:かるい 深い:ふかい 浅い:あさい 厚い:あつい 寒い:さむい 明るい:あかるい 明かり:あかり 暗し:くらし 新し:あたらし 苦し:くるし 痛い:いたい 早く:はやく 速さ:はやさ 急[げが]:いそ 急に:きゅうに 進[んめ]:すす 始[まめ]:はじ 集[まめ]:あつ 決め:きめ 選ぶ:えらぶ 結ぶ:むすぶ 建て:たて 造ら:つくら 書[いかく]:か 助け:たすけ 定め:さだめ 食べ:たべ 食わ:くわ 燃[えや]:も 熱する:ねっする 去る:さる 渡る:わたる 伝わ:つたわ 運ぶ:はこぶ 送[るりっ]:おく 流[れす]:なが 動[くいか]:うご 止め:とめ 直す:なおす 落[ちと]:お 転ば:ころば 焼け:やけ 積も:つも 争い:あらそい 疑う:うたがう 信じ:しんじ 訳し:やくし 育て:そだて 見[えるたせつ]:み 光る:ひかる 学[ぶん]:まな 勝っ:かっ 答え:こたえ 逆に:ぎゃくに 確か:たしか 鳴く:なく 分か:わか 目立:めだ 下が:さが 赤い:あかい 青く:あおく 白[いくっ]:しろ 黒っ:くろっ 気づ:きづ 多[いく]:おお 短い:みじかい 情け:なさけ 似:に 同じ:おなじ 走れ:はしれ 買い:かい 買っ:かっ 守[っる]:まも
+米:こめ 川:かわ 山:やま 海:うみ 空:そら 星:ほし 月:つき 日:ひ 年:とし 岩:いわ 石:いし 砂:すな 湖:みずうみ 島:しま 国:くに 都:みやこ 城:しろ 市:し 森:もり 雨:あめ 雪:ゆき 春:はる 夏:なつ 冬:ふゆ 家:いえ 箱:はこ 店:みせ 畑:はたけ 境:さかい 中:なか 上:うえ 下:した 前:まえ 先:さき 東:ひがし 西:にし 南:みなみ 北:きた 右:みぎ 左:ひだり 人:ひと 物:もの 方:ほう 神:かみ 心:こころ 体:からだ 顔:かお 鼻:はな 耳:みみ 目:め 口:くち 舌:した 歯:は 首:くび 肩:かた 胸:むね 腹:はら 手:て 頭:あたま 足:あし 肺:はい 胃:い 水:みず 火:ひ 土:つち 風:かぜ 木:き 根:ね 葉:は 花:はな 実:み 虫:むし 鳥:とり 卵:たまご 巣:す 紙:かみ 形:かたち 色:いろ 数:かず 円:えん 線:せん 図:ず 底:そこ 液:えき 法:ほう 罪:つみ 案:あん 歌:うた 世:よ 乱:らん 変:へん 鉄:てつ 銅:どう 銀:ぎん 金:きん 約:やく 猿:さる 馬:うま 善:ぜん 台:だい 井:い 能:のう 棒:ぼう 役:やく 得:とく 息:いき 糸:いと 夜:よる 昔:むかし 天:てん 棚:たな 順:じゅん 貝:かい 座:ざ
+`;
+const kanaEq=(a,b)=>a===b||a.charCodeAt(0)-96===b.charCodeAt(0)||b.charCodeAt(0)-96===a.charCodeAt(0);
+const KNOW_RE=(()=>{ const L=KNOW_YOMI.trim().split(/\s+/).map(x=>{ const i=x.lastIndexOf(":"), k=x.slice(0,i), y=x.slice(i+1), m=k.match(/^(.+?)\[(.+)\]$/), n=k.match(/^(.+?)(\(\?.+\))$/); const w=m?m[1]:n?n[1]:k; return {w,y,la:m?`(?=[${m[2]}])`:n?n[2]:"",one:w.length===1}; });
+  L.sort((a,b)=>(b.w.length+(b.la?.5:0))-(a.w.length+(a.la?.5:0)));
+  return {L,re:new RegExp(L.map(x=>"("+(x.one?"(?<![0-9一-鿿])":"")+x.w+x.la+(x.one&&!x.la?"(?![一-鿿])":"")+")").join("|"),"g")}; })();
+const KU=s=>String(s).replace(KNOW_RE.re,(m,...g)=>{ let y=KNOW_RE.L[g.findIndex((x,k)=>k<KNOW_RE.L.length&&x!==undefined)].y, a=0, b=0;
+  while(a<m.length&&/[ぁ-ゖァ-ヶー]/.test(m[a])&&kanaEq(m[a],y[a])) a++;
+  while(b<m.length-a&&/[ぁ-ゖァ-ヶー]/.test(m[m.length-1-b])&&kanaEq(m[m.length-1-b],y[y.length-1-b])) b++;
+  return m.slice(0,a)+"<ruby>"+m.slice(a,m.length-b)+"<rt>"+y.slice(a,y.length-b)+"</rt></ruby>"+(b?m.slice(-b):""); });
+/* =====================================================
+   受験ちしき：8まいを パッと見て（2しゅう）→ もんだいで 思い出す → 日をあけて もう一度
+===================================================== */
+const K_SUBS=["社会","理科","国語","算数"], K_N=8, K_DAYS=[1,3,7,14,30];
+KNOW.forEach(d=>{ d.cards=d.sets.flatMap(([ask,cs],si)=>cs.map(([q,a,note,v,w],i)=>({id:`${d.id}.${si}.${q}`,d,si,i,ask,q,a,note,v,w}))); });
+const K_ALL=KNOW.flatMap(d=>d.cards), K_LATE={meisan:1,ichiban:1}; // 地図の場所そのものが答えになる組は、答えと いっしょに出す
+document.body.insertAdjacentHTML("beforeend",`<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="jp" viewBox="0 0 420 470">${JP_BASE}</symbol></svg>`);
+
+/* ---------- 図 ---------- */
+const kSvg=(w,h,b,c)=>`<svg class="ks ${c||""}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${b}</svg>`;
+const K_ERA=[["飛鳥",592,710],["奈良",710,794],["平安",794,1185],["鎌倉",1185,1334],["室町",1334,1573],["安土桃山",1573,1603],["江戸",1603,1868],["明治",1868,1912],["大正",1912,1926],["昭和",1926,1989]];
+const K_FIG={ // 化石・虫など。形の特徴だけの かんたんな図
+ tri:`<path class="a" d="M100 20C150 20 165 60 160 100C158 150 130 185 100 185C70 185 42 150 40 100C35 60 50 20 100 20Z"/><path class="l" d="M42 78Q100 60 158 78M80 74V180M120 74V180M46 98H154M50 116H150M56 134H144M64 152H136M76 168H124"/><circle class="k" cx="72" cy="50" r="7"/><circle class="k" cx="128" cy="50" r="7"/>`,
+ amm:`<circle class="a" cx="100" cy="102" r="82"/><path class="l" d="M100 102C104 92 116 98 112 110C106 126 80 122 80 100C80 74 112 64 130 82C152 106 134 146 98 146C58 144 44 104 62 72C82 40 132 36 158 66C172 84 180 104 176 132"/><path class="l" d="M36 60L58 78M24 104L50 106M38 150L62 134M82 182L88 146M130 178L118 142M168 146L142 126"/>`,
+ fuz:[[60,60,-20],[130,50,15],[95,105,5],[45,140,30],[145,145,-15]].map(([x,y,r])=>`<g transform="translate(${x} ${y}) rotate(${r})"><ellipse class="a" rx="36" ry="17"/><path class="l" d="M-28 0H28M-14 -14V14M0 -16V16M14 -14V14"/></g>`).join(""),
+ bik:`<path class="a" d="M100 14L142 150Q138 186 100 186Q62 186 58 150Z"/><path class="l" d="M90 48L112 54M82 74L120 82M74 100L128 110M66 126L136 138M60 150L140 162"/>`,
+ cor:`<path class="b" d="M100 186V120M100 150L60 110V60M60 90L36 66M100 130L140 96V46M140 80L166 56M100 120V40M100 70L80 46"/>`,
+ shi:`<path class="a" d="M100 40C160 40 184 90 176 130C160 170 40 170 24 130C16 90 40 40 100 40Z"/><path class="l" d="M50 128C66 74 134 74 150 128M72 134C84 104 116 104 128 134M34 122C48 48 152 48 166 122"/>`,
+ lea:`<path class="a" d="M100 16C150 50 160 110 100 168C40 110 50 50 100 16Z"/><path class="l" d="M100 30V190M100 60L128 46M100 60L72 46M100 86L138 70M100 86L62 70M100 112L134 96M100 112L66 96M100 136L122 124M100 136L78 124"/>`,
+ egg:[[70,70],[116,62],[92,104],[138,106],[62,120],[108,146]].map(([x,y])=>`<ellipse class="a" cx="${x}" cy="${y}" rx="17" ry="25" transform="rotate(12 ${x} ${y})"/>`).join(""),
+ pup:`<path class="b br" d="M30 30L170 14"/><path class="a" d="M112 26C146 60 146 130 104 184C76 150 66 90 82 44Z"/><path class="l" d="M80 76L134 72M78 98L134 98M82 122L128 124M90 146L118 148"/>`};
+const K_STAR={natsu:{p:[[110,70],[290,100],[190,250]],l:[[0,1],[1,2],[2,0]]},fuyu:{p:[[110,110],[290,80],[200,260]],l:[[0,1],[1,2],[2,0]]},orion:{p:[[130,50],[275,245],[262,66],[178,150],[200,145],[222,140],[150,240]],l:[[0,2],[0,3],[2,5],[3,6],[5,1],[3,4],[4,5]]}};
+const K_ORG={ // 正面から見た からだ（向かって左が 体の右がわ）
+ hai:`<path d="M92 70C66 76 58 120 62 150Q82 152 92 140Z"/><path d="M108 70C134 76 142 120 138 150Q118 152 108 140Z"/>`, shin:`<path d="M106 104C120 98 132 110 126 126C122 138 112 146 104 150C96 138 94 112 106 104Z"/>`,
+ kan:`<path d="M64 158Q100 146 122 160Q108 182 68 184Z"/>`, i:`<path d="M112 160C140 158 144 182 130 194C118 202 106 196 104 186C116 184 116 172 112 160Z"/>`,
+ jin:`<ellipse cx="76" cy="190" rx="10" ry="16"/><ellipse cx="124" cy="187" rx="10" ry="16"/>`, sho:`<path d="M84 208H116Q122 214 116 220H86Q80 226 86 232H114Q120 238 112 244H88" class="o"/>`, dai:`<path d="M72 250V204Q72 198 80 198H120Q128 198 128 204V240Q128 254 104 256" class="o"/>`};
+const K_SPOT={atama:[100,28,34,14],kao:[100,62,46,42],me:[100,60,34,9],hana:[100,72,9,9],kuchi:[100,87,18,9],mimi:[100,66,56,12,1],kubi:[100,114,14,10],kata:[100,132,48,12,1],mune:[100,150,24,14],hara:[100,186,22,16],te:[100,204,62,13,1],ashi:[100,262,22,24]};
+const K_SHAPE={tri:`<path class="s" d="M40 170L110 40L190 170Z"/><path class="g" d="M110 40V170M110 156H124V170"/>`,par:`<path class="s" d="M66 50H200L154 160H20Z"/><path class="g" d="M66 50V160M66 146H80V160"/>`,tra:`<path class="s" d="M74 50H150L196 160H30Z"/><path class="g" d="M74 50V160M74 146H88V160"/>`,rho:`<path class="s" d="M110 24L190 104L110 184L30 104Z"/><path class="g" d="M110 24V184M30 104H190"/>`,cir:`<circle class="s" cx="110" cy="104" r="80"/><path class="g" d="M110 104H190"/>`,cir2:`<circle class="s c" cx="110" cy="104" r="80"/><path class="g" d="M30 104H190"/>`,fan:`<path class="s" d="M110 176L40 58A138 138 0 0 1 180 58Z"/><path class="g" d="M97 154A26 26 0 0 1 123 154"/>`,
+ cyl:`<path class="s" d="M50 50V160A60 20 0 0 0 170 160V50"/><ellipse class="s y" cx="110" cy="50" rx="60" ry="20"/><path class="g" d="M110 50V160"/>`,con:`<path class="s" d="M110 24L50 160A60 20 0 0 0 170 160Z"/><path class="g" d="M110 24V160M50 160A60 20 0 0 1 170 160"/>`};
+const kPie=(p,n)=>{ const at=t=>[100+82*Math.sin(t*2*Math.PI),100-82*Math.cos(t*2*Math.PI)].map(v=>v.toFixed(1)).join(" "); return `<circle class="s" cx="100" cy="100" r="82"/><path class="y" d="M100 100L${at(0)}A82 82 0 ${p>.5?1:0} 1 ${at(p)}Z"/>${n?Array.from({length:n},(_,i)=>`<path class="g" d="M100 100L${at(i/n)}"/>`).join(""):""}`; };
+function kMap(v,show,pre,zoom){
+  let b=`<use href="#jp" width="420" height="470"/>`; const q=(p,f)=>{ const [x,y]=jpXY(...p); return f(x,y); };
+  if(v.p&&show) b+=q(v.p,(x,y)=>`<ellipse class="pl" cx="${x}" cy="${y}" rx="${v.p[3]*20+5}" ry="${v.p[2]*25+5}"/>`);
+  if(v.l) b+=q([30,v.l],x=>`<path class="mr" d="M${x} 20V460"/>`);
+  if(v.r&&pre) b+=`<path class="rw" d="${jpPath(v.r)}"/><path class="rv" d="${jpPath(v.r)}"/>`;
+  if(v.m){ const P=jpPts(v.m); let acc=[]; P.slice(1).forEach((p,i)=>{ const o=P[i], L=Math.hypot(p[0]-o[0],p[1]-o[1]), n=Math.max(1,Math.round(L/13)); for(let k=0;k<n;k++) acc.push([o[0]+(p[0]-o[0])*k/n,o[1]+(p[1]-o[1])*k/n]); }); acc.push(P[P.length-1]); b+=`<path class="mh ${show?"y":""}" d="${jpPath(v.m)}"/>`+acc.map(([x,y])=>`<path class="mt" d="M${x} ${y-9}l8 14h-16z"/>`).join(""); }
+  if(v.d&&pre) v.d.split(" ").forEach(s=>{ b+=q(s.split(",").map(Number),(x,y)=>`<circle class="dh" cx="${x}" cy="${y}" r="17"/><circle class="dt2" cx="${x}" cy="${y}" r="7.5"/>`); });
+  if(v.e) b+=`<text class="em" x="318" y="420">${v.e}</text>`;
+  if(!zoom) return kSvg(420,470,b,"mp");
+  const A=v.m?jpPts(v.m):v.r?jpPts(v.r):v.d?v.d.split(" ").map(s=>jpXY(...s.split(",").map(Number))):[jpXY(...v.p)], X=A.map(p=>p[0]), Y=A.map(p=>p[1]), W=280, H=175, x=Math.max(-10,Math.min(430-W,(Math.min(...X)+Math.max(...X)-W)/2)), y=Math.max(-5,Math.min(475-H,(Math.min(...Y)+Math.max(...Y)-H)/2));
+  return `<svg class="ks mp" viewBox="${x.toFixed(0)} ${y.toFixed(0)} ${W} ${H}" aria-hidden="true">${b.replace(/<text class="em"[^>]*>/,`<text class="em" x="${(x+W-52).toFixed(0)}" y="${(y+H-20).toFixed(0)}" style="font-size:74px">`)}</svg>`;
+}
+function KV(c,show,zoom){
+  const v=c.v, pre=show||!K_LATE[c.d.id], big=t=>`<span class="kt" style="font-size:${t.length>8?"17cqmin":`min(30cqmin,${Math.floor(86/t.length)}cqw)`}">${KU(t)}</span>`;
+  if(v.p||v.r||v.m||v.d) return kMap(v,show,pre,zoom);
+  if(v.y){ const e=K_ERA.find(x=>v.y>=x[1]&&v.y<x[2]); return `<span class="ky"><b>${v.y}</b><span class="kb">${K_ERA.map(x=>`<i class="${x===e?"on":""}" style="flex:${Math.max(x[2]-x[1],40)}"></i>`).join("")}</span><em>${KE(e[0])}時代</em></span>`; }
+  if(v.c||(v.e&&!v.d)) return `<span class="ke">${v.e}${v.c?`<em>${KU(v.c)}</em>`:""}</span>`;
+  if(v.w) return `<span class="kw"><i style="background:${v.w[0]}"></i><b>→</b><i style="${show?`background:${v.w[1]}`:""}" class="${show?"":"q"}">${show?"":"？"}</i></span>`;
+  if(v.o!=null){ const M=[`<circle class="nm" cx="100" cy="100" r="80"/>`,`<path d="M100 20A80 80 0 0 1 100 180A58 80 0 0 0 100 20Z"/>`,`<path d="M100 20A80 80 0 0 1 100 180Z"/>`,`<circle cx="100" cy="100" r="80"/>`,`<path d="M100 20A80 80 0 0 0 100 180Z"/>`];
+    return v.o===9?kSvg(500,120,M.map((m,i)=>`<g transform="translate(${i*100+2} 12) scale(.48)"><circle class="dk0" cx="100" cy="100" r="80"/>${m}</g>`).join(""),"mn"):kSvg(200,200,`<circle class="dk0" cx="100" cy="100" r="80"/>${M[v.o]}`,"mn"); }
+  if(v.s){ if(v.s[0]==="one") return kSvg(400,320,[[60,60],[330,50],[90,250],[350,230],[210,40],[40,160],[290,290]].map(([x,y])=>`<circle class="st" cx="${x}" cy="${y}" r="3.500"/>`).join("")+`<circle cx="200" cy="165" r="46" fill="${v.s[1]}" opacity=".25"/><circle cx="200" cy="165" r="22" fill="${v.s[1]}"/>`,"sk");
+    const P=K_STAR[v.s[0]]; return kSvg(400,320,P.l.map(([a,b])=>`<path class="sl" d="M${P.p[a]}L${P.p[b]}"/>`).join("")+P.p.map(([x,y],i)=>`<circle class="st" cx="${x}" cy="${y}" r="${i===v.s[1]?15:8}"/>${i===v.s[1]?`<circle class="sr" cx="${x}" cy="${y}" r="29"/>`:""}`).join(""),"sk"); }
+  if(v.h!=null){ const a=[31.6,55,78.4][v.h]*Math.PI/180, x=90+230*Math.cos(a), y=280-230*Math.sin(a); return kSvg(400,320,`<path class="g" d="M20 280H380"/><path class="g d" d="M90 280L${x} ${y}"/><path class="g" d="M150 280A60 60 0 0 0 ${90+60*Math.cos(a)} ${280-60*Math.sin(a)}"/><circle class="sun" cx="${x}" cy="${y}" r="26"/><circle class="k" cx="90" cy="280" r="9"/><text class="tx" x="352" y="312">南</text>`,"fg"); }
+  if(v.t!=null) return `<span class="k3">${["国会","内閣","裁判所"].map((n,i)=>`<i class="${show&&i===v.t?"on":""}"><span>${KU(n)}</span></i>`).join("")}</span>`;
+  if(v.f) return kSvg(200,200,K_FIG[v.f],"fo");
+  if(v.z) return kSvg(200,200,[[56,58],[120,50],[128,62],[90,110],[52,130],[130,155],[104,152],[165,160],[158,122]].map(([x,y],i)=>v.z===3?(i%2?"":`<ellipse class="a" cx="${x}" cy="${y}" rx="${[31,34,27,33,28][i/2]}" ry="26" transform="rotate(${i*24} ${x} ${y})"/>`):Array.from({length:v.z===2?3:7},(_,k)=>`<circle class="a" cx="${x+[0,16,-12,8,-6,20,-18][k]}" cy="${y+[0,12,16,-14,-10,2,4][k]}" r="${v.z===2?7:2.4}"/>`).join("")).join(""),"fo");
+  if(v.k!=null) return `<span class="kr"><em></em><em>白っぽい</em><em></em><em>黒っぽい</em>${[0,1].map(r=>`<em>${KU(r?"深成岩":"火山岩")}</em>`+[0,1,2].map(i=>{ const on=r*3+i===v.k; return `<i class="c${i} ${on?"on":""}">${on?`<span>${show?KU(c.a):"？"}</span>`:""}</i>`; }).join("")).join("")}</span>`;
+  if(v.b) return kSvg(200,290,`<circle class="bd" cx="100" cy="28" r="22"/><path class="bd" d="M100 52C60 54 46 66 44 96V270H156V96C154 66 140 54 100 52Z"/>${Object.keys(K_ORG).filter(k=>k!==v.b).map(k=>`<g class="or">${K_ORG[k]}</g>`).join("")}<g class="or on">${K_ORG[v.b]}</g>`,"bo");
+  if(v.v!=null) return `<span class="kh">${[0,2,1,3].map(i=>`<i class="${i===v.v?"on":""}">${i===v.v?`<span>${show?KU(c.a):"？"}</span>`:""}</i>`).join("")}</span>`;
+  if(v.a) return kSvg(200,200,kPie(v.a/100),"fg");
+  if(v.j) return `<span class="kj">${[...c.q].map(x=>`<i>${x}</i>`).join("")}</span>`;
+  if(v.i){ const [x,y,rx,ry,two]=K_SPOT[v.i]; const s=(cx,w)=>`<ellipse class="sp2" cx="${cx}" cy="${y}" rx="${w}" ry="${ry}"/>`;
+    return kSvg(200,290,`<path class="bd" d="M86 104H114V130H86ZM36 176L52 180L46 210L30 204ZM164 176L148 180L154 210L170 204ZM70 236H96V284H72ZM104 236H130L128 284H104Z"/><path class="wr" d="M84 122Q100 134 116 122Q150 124 156 146L166 184L148 190L138 160V214H62V160L52 190L34 184L44 146Q50 124 84 122Z"/><path class="wr p" d="M62 212H138L134 246H103L100 226L97 246H66Z"/><circle class="bd" cx="46" cy="66" r="11"/><circle class="bd" cx="154" cy="66" r="11"/><circle class="bd" cx="100" cy="62" r="50"/><path class="hr" d="M50 58A50 50 0 0 1 150 58Q126 30 100 34Q74 30 50 58Z"/><circle class="k" cx="82" cy="62" r="5"/><circle class="k" cx="118" cy="62" r="5"/><path class="l" d="M100 66L96 76H102M86 86Q100 98 114 86"/>${show?(two?s(100-rx,ry+4)+s(100+rx,ry+4):s(x,rx)):""}`,"bo"); }
+  if(v.bk) return `<span class="kk"><b>${c.q}</b></span>`;
+  if(v.r1) return kSvg(220,210,`<circle class="s" cx="110" cy="104" r="86"/><path class="g" d="M${v.r1[0]==="半径"?110:24} 104H196"/><text class="tx" x="${v.r1[0]==="半径"?153:110}" y="92">${v.r1[0]} ${v.r1[1]}</text>`,"fg");
+  if(v.x) return kSvg(200,200,kPie(v.x[0]/v.x[1],v.x[1]),"fg");
+  if(v.g){ const n=v.g, s=170/n; return kSvg(220,215,`<rect class="s" x="38" y="8" width="170" height="170"/><path class="gr" d="${Array.from({length:n-1},(_,i)=>`M${38+s*(i+1)} 8V178M38 ${8+s*(i+1)}H208`).join("")}"/><text class="tx" x="123" y="204">${n}</text><text class="tx" x="18" y="100">${n}</text>`,"fg"); }
+  if(v.u) return kSvg(220,208,K_SHAPE[v.u],"fg");
+  return big(v.n||(typeof v.q==="string"?v.q:c.q));
+}
+const KE=n=>`<ruby>${n}<rt>${{飛鳥:"あすか",奈良:"なら",平安:"へいあん",鎌倉:"かまくら",室町:"むろまち",安土桃山:"あづちももやま",江戸:"えど",明治:"めいじ",大正:"たいしょう",昭和:"しょうわ"}[n]}</rt></ruby>`;
+/* ---------- カード ---------- */
+const kTxt=s=>KU(s).replace(/(^|[^\d])(\d+)\/(\d+)/g,(m,p,a,b)=>`${p}<span class="fr"><i>${a}</i><i>${b}</i></span>`);
+const kInPic=c=>c.v.y||c.v.j||c.v.bk||c.v.q===1; // 図の中に 表の言葉が もう出ているもの
+function kCard(c,show){
+  const m=c.q.match(/^(.+?)（(.+)）$/), q=m?m[1]:c.q, n=c.a.length, dark=c.v.o!=null||c.v.s;
+  return `<div class="kc ${show?"show":""}"><div class="kv ${dark?"dk":""}">${KV(c,show)}</div><div class="kx"><p class="kq ${kInPic(c)?"in":""} ${q.length>16?"s":q.length>9?"m":""}">${kTxt(q)}${m?`<small>${kTxt(m[2])}</small>`:""}</p><p class="ka ${n>15?"s":n>8?"m":""}">${show?`<b>${kTxt(c.a)}</b>`:"<i>？</i>"}</p><p class="kn">${show?kTxt(c.note):""}</p></div></div>`;
+}
+/* ---------- 記録と えらび方 ---------- */
+const kGot=c=>(S.know[c.id]||[0])[0]>0, kGotN=cs=>cs.filter(kGot).length, kDue=cs=>cs.filter(c=>S.know[c.id]&&S.know[c.id][1]<=isoToday());
+const kDeck=id=>KNOW.find(d=>d.id===id), kFresh=d=>d.cards.filter(c=>!S.know[c.id]);
+const kNow=()=>{ const d=kDeck(S.knowDeck); return d&&kFresh(d).length?d:KNOW.find(d=>kFresh(d).length)||null; };
+function kPickSet(d){ // ふくしゅう → 新しいカード → おぼえ方の弱い順
+  const src=d?d.cards:K_ALL, due=kDue(src), now=d||kNow(), fresh=now?kFresh(now):[], set=shuffle(due).slice(0,fresh.length>=3?5:K_N).concat(fresh).slice(0,K_N);
+  if(set.length<K_N) set.push(...src.filter(c=>!set.includes(c)&&S.know[c.id]).sort((a,b)=>S.know[a.id][0]-S.know[b.id][0]||(S.know[a.id][1]<S.know[b.id][1]?-1:1)).slice(0,K_N-set.length));
+  return set;
+}
+function kScore(c,ok){ const s=S.know[c.id]; if(!ok) S.know[c.id]=[0,addDays(isoToday(),1)]; else if(!s||s[0]===0||s[1]<=isoToday()){ const b=Math.min((s?s[0]:0)+1,K_DAYS.length); S.know[c.id]=[b,addDays(isoToday(),K_DAYS[b-1])]; } save(); }
+const kMs=()=>S.knowMs[S.level]||(S.knowMs[S.level]={low:3000,mid:2400,adult:1800}[S.level]);
+const kSetMs=v=>{ S.knowMs[S.level]=Math.max(800,Math.min(6000,Math.round(v/200)*200)); save(); };
+const kSec=()=>`${(kMs()/1000).toFixed(1)}秒`;
+const kDur=c=>kMs()*Math.min(2,Math.max(1,(c.q.length+c.a.length)/13)); // 字の多いカードは 長く見せる
+
+/* ---------- コーナーの入り口 ---------- */
+let kSub="社会", kDemoT=null;
+window.setKsub=k=>{ kSub=k; sfx("tap"); renderKnow(); };
+function renderKnow(){
+  const now=kNow(), due=kDue(K_ALL).length, got=kGotN(K_ALL), set=kPickSet();
+  $("tab-know").innerHTML=`<div class="hero2 kn-hero"><div class="hero-t"><p class="kick">受験ちしき　短期マスター</p><h1 class="m">パッと 見て、<br>パッと おぼえる</h1><p class="sub">${due?`ふくしゅう ${Math.min(due,now&&kFresh(now).length>=3?5:K_N)}まいと、`:""}${now?`「${KU(now.name)}」の ${due?"つづき":K_N+"まい"}。`:"おぼえた カードの ふくしゅう。"}<br>約1分。さいごに もんだいが 出ます。</p><button class="big-btn go" onclick="startKnow()">はじめる</button></div><div class="hero-a"><div class="kdemo" id="kdemo"></div></div></div>
+  <div class="kn-sum"><b>${got}</b><small>/ ${K_ALL.length}まい おぼえた</small><div class="meter"><i style="width:${got/K_ALL.length*100}%"></i></div></div>
+  <div class="seg2" role="tablist">${K_SUBS.map(s=>`<button role="tab" aria-selected="${s===kSub}" onclick="setKsub('${s}')">${KSUBR[s]}</button>`).join("")}</div>
+  <div class="tiles kn-tiles">${KNOW.filter(d=>d.sub===kSub).map(d=>{ const n=kGotN(d.cards), c=d.cards[0]; return `<button class="tile" onclick="openDeck('${d.id}')"><span class="kv ${c.v.o!=null||c.v.s?"dk":""}">${KV(d.id==="tsuki"?d.cards[1]:c,true,true)}</span><b>${kTxt(d.name)}</b><small>${n===d.cards.length?"ぜんぶ おぼえた":`${n} / ${d.cards.length}まい`}</small><span class="meter"><i style="width:${n/d.cards.length*100}%"></i></span></button>`; }).join("")}</div>`;
+  kDemo(set.slice(0,4));
+}
+const KSUBR={社会:"<ruby>社会<rt>しゃかい</rt></ruby>",理科:"<ruby>理科<rt>りか</rt></ruby>",国語:"<ruby>国語<rt>こくご</rt></ruby>",算数:"<ruby>算数<rt>さんすう</rt></ruby>"};
+function kDemo(cs){ // 入り口の見本：問い → 答え を ゆっくり くり返す
+  clearInterval(kDemoT); let k=0; const still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const draw=()=>{ const el=$("kdemo"); if(!el||currentScreen!=="screen-home"||homeTab!=="know") return clearInterval(kDemoT); el.innerHTML=kCard(cs[(k>>1)%cs.length],still||k%2===1); k++; };
+  draw(); if(!still) kDemoT=setInterval(draw,1700);
+}
+/* 1つの組：速さを決めて始める。下に 中身を ぜんぶ見せる */
+function openDeck(id){
+  const d=kDeck(id), n=kGotN(d.cards); sfx("tap"); openPlay("#fff"); plTop().innerHTML=`<button class="pl-quit" onclick="showScreen('screen-home')">もどる</button>`;
+  plBody().innerHTML=`<div class="kd"><div class="kd-h"><h2>${kTxt(d.name)}</h2><p>${n} / ${d.cards.length}まい おぼえた</p><div class="meter"><i style="width:${n/d.cards.length*100}%"></i></div></div>
+   <div class="speed-panel"><button class="spd-btn" id="kd-dn">おそく</button><div class="speed-value">1まい<b id="kd-v">${kSec()}</b></div><button class="spd-btn" id="kd-up">はやく</button></div><button class="big-btn" id="kd-go">スタート</button></div>
+   ${d.sets.map(([ask],si)=>`<h3 class="kl-h">${KU(ask)}</h3><div class="kl">${d.cards.filter(c=>c.si===si).map(c=>{ const m=c.q.match(/^(.+?)（(.+)）$/); return `<div class="${kGot(c)?"got":""}"><span class="kv ${c.v.o!=null||c.v.s?"dk":""}">${KV(c,true)}</span><p>${kTxt(m?m[1]:c.q)}${m?`<small>${kTxt(m[2])}</small>`:""}</p><b>${kTxt(c.a)}</b>${c.note?`<small>${kTxt(c.note)}</small>`:""}</div>`; }).join("")}</div>`).join("")}`;
+  const sp=v=>{ kSetMs(v); $("kd-v").textContent=kSec(); sfx("tap"); };
+  $("kd-dn").onclick=()=>sp(kMs()+200); $("kd-up").onclick=()=>sp(kMs()-200); $("kd-go").onclick=()=>startKnow(id);
+}
+/* ---------- フラッシュ → もんだい ---------- */
+function startKnow(id){
+  const d=id?kDeck(id):null, set=kPickSet(d); S.knowDeck=(d||kNow()||{}).id||S.knowDeck; save(); sfx("tap"); openPlay("#fff");
+  const names=["見る","もう1しゅう","もんだい"], go=()=>kQuiz(set,id);
+  stepBar(names,0); $("pl-top").insertAdjacentHTML("beforeend",`<button class="kn-skip" id="kn-skip">もんだいへ</button>`);
+  $("kn-skip").onclick=()=>{ sfx("tap"); KF.end(); go(); };
+  kFlash(set,1,()=>{ stepBar(names,1); $("pl-top").insertAdjacentHTML("beforeend",`<button class="kn-skip" id="kn-skip">もんだいへ</button>`); $("kn-skip").onclick=()=>{ sfx("tap"); KF.end(); go(); };
+    $("kf").innerHTML=`<p class="kf-msg">もう 1しゅう。<br>こんどは はやく！</p>`; KF.wait(()=>kFlash(shuffle(set),2,go),1300); });
+}
+let KF={end(){},wait(){}};
+function kFlash(cs,lap,next){ // 1しゅう目は 問い→答え、2しゅう目は いっしょに 速く
+  const tk=playToken; let i=0, t=null, stop=false, dead=false; const at=(f,ms)=>{ t=later(()=>{ if(!dead&&tk===playToken) f(); },ms); };
+  if(!$("kf")) plBody().innerHTML=`<div id="kf"></div><div class="kf-dots" id="kf-dots"></div><div class="rdbar"><button id="kf-dn">おそく</button><b id="kf-v"></b><button id="kf-up">はやく</button><button class="w" id="kf-st">とめる</button></div>`;
+  const bar=()=>{ $("kf-v").textContent=kSec(); $("kf-st").textContent=stop?"つづける":"とめる"; }, draw=show=>{ $("kf").innerHTML=kCard(cs[i],show); $("kf-dots").innerHTML=cs.map((_,k)=>`<i class="${k<i?"ok":k===i?"on":""}"></i>`).join(""); };
+  const run=()=>{ if(i>=cs.length){ dead=true; return next(); } const ms=kDur(cs[i])*(lap===2?.55:1);
+    if(lap===2){ draw(true); beatSound(true); return at(()=>{ i++; run(); },Math.max(650,ms)); }
+    draw(false); beatSound(false); at(()=>{ draw(true); beatSound(true); at(()=>{ i++; run(); },ms*.6); },ms*.4); };
+  $("kf-dn").onclick=()=>{ kSetMs(kMs()+200); bar(); }; $("kf-up").onclick=()=>{ kSetMs(kMs()-200); bar(); };
+  $("kf-st").onclick=()=>{ sfx("tap"); stop=!stop; bar(); clearTimeout(t); if(stop) draw(true); else { i++; run(); } };
+  KF={end(){ dead=true; clearTimeout(t); },wait(f,ms){ dead=false; at(f,ms); }}; bar(); run();
+}
+function kChoices(c){ if(c.w) return shuffle([c.a,...c.w]); const pool=[...new Set(c.d.cards.filter(x=>x.si===c.si).sort((a,b)=>Math.abs(a.i-c.i)-Math.abs(b.i-c.i)).map(x=>x.a))].filter(a=>a!==c.a); return shuffle([c.a,...pick(pool.slice(0,6),2)]); }
+function kQuiz(set,id){
+  const tk=playToken, q=shuffle(set), first=new Map(), names=["見る","もう1しゅう","もんだい"]; stepBar(names,2);
+  const next=()=>{ if(tk!==playToken) return; const c=q.shift(); if(!c) return kEnd(set,first,id);
+    const cs=kChoices(c); plBody().innerHTML=`<div class="kqz"><div id="kq-c">${kCard(c,false)}</div><div><p class="kq-ask">${KU(c.ask)}</p><div class="chips col">${cs.map((a,i)=>`<button class="chip" data-i="${i}">${kTxt(a)}</button>`).join("")}</div><div id="kq-n"></div></div></div>`;
+    const bs=[...plBody().querySelectorAll(".chip")];
+    bs.forEach((b,i)=>b.onclick=()=>{ const ok=cs[i]===c.a; lockButtons(b.parentNode); const g=bs[cs.indexOf(c.a)]; g.classList.add("good"); g.insertAdjacentHTML("beforeend",RED_O); $("kq-c").innerHTML=kCard(c,true);
+      if(!first.has(c)){ first.set(c,ok); kScore(c,ok); }
+      if(ok){ sfx("correct"); later(next,1000); } else { sfx("wrong"); b.classList.add("bad"); q.push(c); $("kq-n").innerHTML=`<button class="big-btn">つぎへ</button>`; $("kq-n").firstChild.onclick=next; } });
+  }; next();
+}
+function kEnd(set,first,id){
+  const ok=set.filter(c=>first.get(c)).length, all=ok===set.length, d=id&&kDeck(id); finishSession("know"); addXp(10+ok*3); sfx("finish"); if(all) confetti(50); plTop().innerHTML=quitBtn;
+  plBody().innerHTML=`<div class="res">${all?hanamaru():""}<div class="num">${ok}<small> / ${set.length}まい</small></div><p class="say">${all?"ぜんぶ 1回で 思い出せました。":"まちがえた カードは、あした もう一度 出ます。"}${d?`<br>「${KU(d.name)}」は ${kGotN(d.cards)} / ${d.cards.length}まい おぼえた。`:""}</p>
+   ${afterBtns(`startKnow(${id?`'${id}'`:""})`,`つぎの ${K_N}まい`)}<ul class="kend">${set.map(c=>`<li class="${first.get(c)?"ok":""}"><i>${first.get(c)?"○":"もう一度"}</i><span>${kTxt(c.q)}</span><b>${kTxt(c.a)}</b></li>`).join("")}</ul></div>`; window.scrollTo(0,0);
+}
+Object.assign(window,{startKnow,openDeck});
 
 /* ---------------- 初期化 ---------------- */
 function init(){
