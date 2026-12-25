@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>よむよむクエスト｜分かったまま、速く読む</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&display=swap">
 <meta name="description" content="分かったまま、速く読む。入試の国語につながる読解トレーニング。">
 <style>
 :root{
@@ -407,7 +407,7 @@ h2.mode-title{font-size:22px; margin:0 0 4px;}
   --primary:#ff4a2e; --primary-deep:#d92f14; --violet:#1b2ce8; --green:#00976d; --pink:#e5264f;
   --gold:#ffe100; --sky:#1b2ce8; --ultra:#1b2ce8; --ultra-d:#0f1a9e; --marker:#ffe100; --red:#ff4a2e;
   --radius:14px; --shadow:0 2px 0 rgba(16,20,46,.14);
-  --disp:"Dela Gothic One","BIZ UDPGothic","Hiragino Sans","Yu Gothic UI",sans-serif;
+  --disp:"M PLUS Rounded 1c","BIZ UDPGothic","Hiragino Sans","Yu Gothic UI",sans-serif;
   --mincho:"Hiragino Mincho ProN","Yu Mincho","BIZ UDPMincho","Noto Serif JP",serif;
 }
 body{font-family:"BIZ UDPGothic","Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif; background:var(--bg1); overflow-x:hidden;}
@@ -433,7 +433,7 @@ button:focus-visible,a:focus-visible,input:focus-visible+.knob{outline:4px solid
 /* スタート画面 */
 #screen-start.active{display:grid; grid-template-columns:1.1fr 1fr; min-height:100vh;}
 .st-left{background:var(--ultra); color:#fff; padding:clamp(28px,6vw,88px); display:flex; flex-direction:column; justify-content:center;}
-.st-left h1{font:400 clamp(44px,7vw,104px)/1.12 var(--disp); margin:0 0 20px;}
+.st-left h1{font:800 clamp(44px,7vw,104px)/1.12 var(--disp); margin:0 0 20px;}
 .st-left p{font-weight:700; font-size:clamp(16px,1.5vw,20px); max-width:26em; margin:0;}
 .st-left mark,.hero mark{background:linear-gradient(transparent 58%,rgba(255,225,0,.95) 58%); color:inherit;}
 .st-left mark,.hero mark{background:var(--marker); color:var(--ink); padding:0 .12em;}
@@ -442,7 +442,7 @@ button:focus-visible,a:focus-visible,input:focus-visible+.knob{outline:4px solid
 .toggle-row{border:2px solid #cfd5ec; box-shadow:none;}
 /* 帯 */
 .band{padding:clamp(36px,5vw,72px) clamp(16px,4vw,56px);}
-.band h2{font:400 clamp(26px,3vw,42px)/1.25 var(--disp); margin:0 0 6px;}
+.band h2{font:800 clamp(26px,3vw,42px)/1.25 var(--disp); margin:0 0 6px;}
 .band .lead{margin:0 0 24px; color:var(--ink-soft); font-weight:700;}
 .games{display:grid; grid-template-columns:repeat(4,1fr); gap:14px;}
 .gtile{border:none; cursor:pointer; text-align:left; border-radius:var(--radius); padding:0; overflow:hidden; color:var(--ink); display:flex; flex-direction:column; min-height:330px; font-family:inherit; transition:transform .15s;}
@@ -450,7 +450,7 @@ button:focus-visible,a:focus-visible,input:focus-visible+.knob{outline:4px solid
 .gtile.g0{background:var(--marker);} .gtile.g1{background:#ff7a63;} .gtile.g2{background:#5fe0bb;} .gtile.g3{background:#aeb8ff;}
 .demo{flex:1; padding:22px 20px 8px; font-weight:700; font-size:17px; line-height:2; position:relative;}
 .demo span{display:inline-block; padding:0 6px;}
-.gt-foot{padding:12px 20px 18px;} .gt-foot b{display:block; font:400 24px/1.35 var(--disp);} .gt-foot small{font-size:14px; font-weight:700;}
+.gt-foot{padding:12px 20px 18px;} .gt-foot b{display:block; font:800 24px/1.35 var(--disp);} .gt-foot small{font-size:14px; font-weight:700;}
 .d-odd{animation:odd 4s infinite;} @keyframes odd{0%,40%{box-shadow:0 0 0 0 transparent;}55%,90%{box-shadow:0 0 0 4px var(--red); border-radius:20px;}}
 .d-slot{background:#fff; border-radius:6px; min-width:4.6em; text-align:center; position:relative; height:1.9em; vertical-align:bottom; overflow:hidden;}
 .d-slot em{position:absolute; inset:0; font-style:normal; animation:slotA 4s infinite;} .d-slot em+em{animation-name:slotB;}
@@ -471,7 +471,7 @@ body.playing #hud{display:none;}
 #screen-play.active{min-height:100vh; display:flex; flex-direction:column; background:var(--field,#f3f5fb); --field:#f3f5fb;}
 .pl-top{display:flex; align-items:center; gap:18px; padding:12px clamp(14px,3vw,40px);}
 .pl-quit{border:2px solid var(--ink); background:#fff; color:var(--ink); border-radius:10px; min-width:48px; height:48px; font-weight:700; font-size:16px; padding:0 14px; cursor:pointer; font-family:inherit; white-space:nowrap;}
-.pl-score{font:400 34px/1 var(--disp); min-width:2.2em; text-align:right;}
+.pl-score{font:800 34px/1 var(--disp); min-width:2.2em; text-align:right;}
 .pencil{flex:1; height:22px; position:relative;}
 .pencil .body{position:absolute; left:0; top:0; bottom:0; width:100%; background:linear-gradient(#00976d 33%,#00b885 33% 66%,#00714f 66%); border-radius:4px 0 0 4px;}
 .pencil .body::after{content:""; position:absolute; left:100%; top:0; border:11px solid transparent; border-left:22px solid #f3d3a4; border-right:0;}
@@ -479,7 +479,7 @@ body.playing #hud{display:none;}
 .pencil.hurry .body{filter:hue-rotate(200deg) saturate(2);}
 .steps{flex:1; display:flex; gap:6px;} .steps span{flex:1; font-size:14px; font-weight:700; border-top:8px solid #cfd5ec; padding-top:4px; color:var(--ink-soft);} .steps span.on{border-color:var(--red); color:var(--ink);} .steps span.ok{border-color:var(--ultra);}
 .pl-body{flex:1; display:flex; flex-direction:column; justify-content:center; padding:8px clamp(14px,5vw,80px) 40px; width:100%; max-width:1240px; margin:0 auto;}
-.pl-ask{font:400 clamp(24px,3.4vw,46px)/1.4 var(--disp); text-align:center; margin:0 0 22px;} .pl-ask rt{font-family:"BIZ UDPGothic",sans-serif;}
+.pl-ask{font:800 clamp(24px,3.4vw,46px)/1.4 var(--disp); text-align:center; margin:0 0 22px;} .pl-ask rt{font-family:"BIZ UDPGothic",sans-serif;}
 .pl-note{text-align:center; font-weight:700; margin:0 0 18px;}
 .sline{display:block; width:100%; border:none; background:#fff; color:var(--ink); font-family:inherit; font-weight:700; font-size:clamp(17px,1.7vw,22px); line-height:1.95; text-align:left; padding:8px 20px; margin:0 0 6px; border-radius:8px; cursor:pointer; position:relative;}
 .sline.good,.chip.good{box-shadow:0 0 0 5px var(--red);} .sline.bad,.chip.bad{opacity:.45; animation:shake .3s;}
@@ -491,7 +491,7 @@ body.playing #hud{display:none;}
 .hunt{background:#fff; border-radius:12px; padding:clamp(18px,3vw,40px); font-size:clamp(18px,1.8vw,24px); line-height:2.2;} .hunt [data-w]{cursor:pointer;} .hunt .hit{background:var(--marker);} .hunt .miss{background:#ffc4ba;}
 .aka{position:absolute; right:14px; top:50%; width:58px; height:58px; margin-top:-29px; pointer-events:none;} .aka path{fill:none; stroke:var(--red); stroke-width:7; stroke-linecap:round; stroke-dasharray:1; stroke-dashoffset:1; animation:draw .35s ease-out forwards;} @keyframes draw{to{stroke-dashoffset:0;}}
 .hanamaru{width:min(300px,56vw); display:block; margin:0 auto 6px; overflow:visible;} .hanamaru path{fill:none; stroke:var(--red); stroke-width:7; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:1; animation:draw 1.5s ease-in-out .1s forwards;}
-.res{text-align:center;} .res .num{font:400 clamp(60px,10vw,130px)/1.05 var(--disp);} .res .num small{font-size:.25em;} .res .say{font-weight:700; font-size:19px; margin:8px auto 24px; max-width:32em;}
+.res{text-align:center;} .res .num{font:800 clamp(60px,10vw,130px)/1.05 var(--disp);} .res .num small{font-size:.25em;} .res .say{font-weight:700; font-size:19px; margin:8px auto 24px; max-width:32em;}
 .res .btns{display:flex; gap:14px; justify-content:center; flex-wrap:wrap;} .res .btns .big-btn{width:auto; min-width:210px;}
 /* 縦書きの読解面 */
 .sheet{background:#fff; border:2px solid var(--ink); font-family:var(--mincho); font-size:22px; line-height:2.15; padding:26px 30px; position:relative;}
@@ -503,11 +503,11 @@ body.playing #hud{display:none;}
 .rtools{display:flex; gap:10px; align-items:center; margin:0 0 10px; flex-wrap:wrap;} .rtools .sp{flex:1; font-weight:700;}
 .rtools button{border:2px solid var(--ink); background:#fff; color:var(--ink); border-radius:10px; min-height:44px; padding:0 16px; font-family:inherit; font-weight:700; font-size:15px; cursor:pointer;}
 .pl-body>.big-btn{max-width:520px; margin:18px auto 0;}
-.tf{display:grid; grid-template-columns:1fr 1fr; gap:16px;} .tf .chip{min-height:110px; font:400 clamp(24px,3vw,40px)/1.2 var(--disp);} .tf .chip:first-child{background:var(--ultra); color:#fff;} .tf .chip:last-child{background:var(--ink); color:#fff;}
+.tf{display:grid; grid-template-columns:1fr 1fr; gap:16px;} .tf .chip{min-height:110px; font:800 clamp(24px,3vw,40px)/1.2 var(--disp);} .tf .chip:first-child{background:var(--ultra); color:#fff;} .tf .chip:last-child{background:var(--ink); color:#fff;}
 .why{text-align:left; font-weight:700; background:#fff; padding:14px 20px; border-radius:10px; border:2px solid var(--red); margin-top:16px;}
 /* 記録 */
 .rec-top{display:grid; grid-template-columns:repeat(4,1fr); gap:0; border:2px solid var(--ink); background:#fff; border-radius:var(--radius); margin:12px 0 28px;}
-.rec-top div{padding:20px; border-left:1px solid #cfd5ec; font-weight:700; font-size:15px;} .rec-top div:first-child{border-left:none;} .rec-top b{display:block; font:400 clamp(28px,3.6vw,50px)/1.15 var(--disp);}
+.rec-top div{padding:20px; border-left:1px solid #cfd5ec; font-weight:700; font-size:15px;} .rec-top div:first-child{border-left:none;} .rec-top b{display:block; font:800 clamp(28px,3.6vw,50px)/1.15 var(--disp);}
 #chart{height:300px; box-shadow:none; border:2px solid var(--ink);} .badge-grid{grid-template-columns:repeat(auto-fill,minmax(110px,1fr));} .badge-tile{box-shadow:none; border:2px solid #cfd5ec;} .badge-tile .b-name{font-size:13px;}
 .read-pane{background:#fff; border:2px solid var(--ink);} .modal{border-radius:18px;}
 @media (max-width:900px){
@@ -522,52 +522,11 @@ body.playing #hud{display:none;}
 @media (max-width:900px){.demo{font-size:15px;}}
 #toast-zone{top:auto; bottom:18px; flex-direction:column-reverse;}
 @media (max-width:900px){.rtools button{padding:0 10px; font-size:14px;} .rtools .sp{white-space:nowrap;}}
-/* ===== ホーム（毎日使う画面なので静かに） ===== */
-#screen-home{max-width:1240px; margin:0 auto; padding:24px clamp(14px,3vw,40px) 60px;}
-#screen-home h2{font:700 22px/1.4 "BIZ UDPGothic","Hiragino Sans",sans-serif; margin:0;} #screen-home h2 rt{font-size:.45em;}
-#hud{border-bottom:1px solid #d5daee;} .hud-logo{font-size:17px;}
-.today{display:grid; grid-template-columns:1.25fr 1fr; gap:clamp(20px,3vw,44px); background:#fff; border:1px solid #d5daee; border-radius:16px; padding:clamp(16px,2.4vw,30px);}
-#screen-home #today-title{font-size:26px;} .plan{list-style:none; margin:10px 0 16px; padding:0;}
-.plan li{border-top:1px solid #e3e7f5;} .plan button{display:flex; align-items:center; gap:14px; width:100%; min-height:58px; background:none; border:none; font:700 17px/1.5 inherit; font-family:inherit; font-size:17px; font-weight:700; color:var(--ink); text-align:left; cursor:pointer; padding:8px 4px;}
-.plan button>span:nth-child(2){flex:1;} .plan small{color:var(--ink-soft); font-size:14px; white-space:nowrap;} .plan button:hover{background:#f3f5fb;}
-.tick{position:relative; width:30px; height:30px; flex:none; border:2px solid #b9c0de; border-radius:50%;} .plan .next .tick{border-color:var(--ultra); border-width:4px;} .plan .ok .tick{border-color:transparent;} .plan .ok button{color:var(--ink-soft);}
-.tick .aka{width:32px; height:32px; right:-3px; margin-top:-16px;}
-.cal-h{display:flex; justify-content:space-between; align-items:baseline; gap:10px; font-size:14px; font-weight:700; color:var(--ink-soft); margin-bottom:8px;} .cal-h b{font-size:20px; color:var(--ink);}
-.cal-g{display:grid; grid-template-columns:repeat(7,1fr); gap:2px;} .cal-g em{font-style:normal; font-size:13px; font-weight:700; color:var(--ink-soft); text-align:center;}
-.cal-g span{position:relative; height:42px; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:15px; border-radius:8px;} .cal-g .now{background:#e4e8ff;}
-.cal-g .aka{width:36px; height:36px; right:calc(50% - 18px); margin-top:-18px;} .cal-g .aka path{stroke-width:4;} .cal-g .hanamaru{position:absolute; width:46px; height:46px; left:calc(50% - 23px); top:-2px; margin:0;} .cal-g .hanamaru path{stroke-width:11; opacity:.75;}
-.sec{margin-top:34px;} .sec-h{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px 20px; margin-bottom:12px;}
-.spd{display:flex; align-items:center; gap:8px; font-weight:700; font-size:15px;} .spd b{font-size:22px; min-width:2.4em; text-align:center;} .spd button{width:44px; height:44px; border:1px solid #b9c0de; border-radius:10px; background:#fff; font-size:22px; font-weight:700; color:var(--ink); cursor:pointer;}
-.drills{display:grid; grid-template-columns:repeat(auto-fill,minmax(185px,1fr)); gap:12px;} .drills.four{grid-template-columns:repeat(4,1fr);}
-.drill{border:1px solid #d5daee; background:#fff; border-radius:14px; padding:10px 10px 12px; text-align:left; cursor:pointer; font-family:inherit; color:var(--ink); display:flex; flex-direction:column;}
-.drill:hover{border-color:var(--ultra); box-shadow:0 0 0 1px var(--ultra);} .drill b{font-size:17px; line-height:1.5; padding:8px 4px 0;} .drill small{font-size:14px; line-height:1.6; color:var(--ink-soft); font-weight:700; padding:0 4px;}
-.dm{display:flex; flex-direction:column; justify-content:center; height:112px; border-radius:8px; background:#f3f5fb; padding:0 14px; font-weight:700; font-size:14px; line-height:1.7; overflow:hidden; position:relative;} .dm i{font-style:normal; align-self:flex-start; border-radius:3px; padding:0 3px;} .dm b{padding:0; font-size:14px; line-height:1.7;}
-.dm.vanish i{animation:dv 5s calc(var(--k)*.8s - 5s) infinite both;} @keyframes dv{0%,10%{opacity:1;}22%,80%{opacity:0;}92%,100%{opacity:1;}}
-.dm.line i{animation:dl 3.2s calc(var(--k)*.8s - 3.2s) infinite both;} @keyframes dl{0%,24%{background:var(--marker);}25%,100%{background:transparent;}}
-.dm.chunk i{animation:dc 4s calc(var(--k)*.45s - 4s) infinite both;} @keyframes dc{0%,11%{background:var(--marker);}12%,100%{background:transparent;}}
-.dm.block i{animation:db 3.2s infinite both;} .dm.block i:nth-child(n+3){animation-delay:-1.6s;} @keyframes db{0%,48%{background:var(--marker);}49%,100%{background:transparent;}}
-.dm.page i{animation:dp 3.6s infinite both;} @keyframes dp{0%,45%{opacity:1;}50%,95%{opacity:0;}}
-.stage-d{background:#20264a; color:#fff;} .stage-d i{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; text-align:center; font-size:15px; opacity:0;} .stage-d.five i{font-size:12px; line-height:1.55;} .stage-d.big i{font-size:28px;}
-.stage-d.one i{animation:d1 3.2s calc(var(--k)*.8s - 3.2s) infinite both;} @keyframes d1{0%,24%{opacity:1;}25%,100%{opacity:0;}}
-.stage-d.one i:nth-child(1):nth-last-child(2),.stage-d.one i:nth-child(1):nth-last-child(2)+i{animation:db2 3.2s calc(var(--k)*1.6s - 3.2s) infinite both;} @keyframes db2{0%,49%{opacity:1;}50%,100%{opacity:0;}}
-.stage-d.slide i{animation:ds 4.8s calc(var(--k)*1.2s - 4.8s) linear infinite both;} @keyframes ds{0%{opacity:1; transform:translateX(70%);}30%{opacity:1; transform:translateX(-70%);}31%,100%{opacity:0; transform:translateX(-70%);}}
-.stage-d.rise i{animation:dr 4.8s calc(var(--k)*1.2s - 4.8s) linear infinite both;} @keyframes dr{0%{opacity:1; transform:translateY(60%);}30%{opacity:1; transform:translateY(-60%);}31%,100%{opacity:0; transform:translateY(-60%);}}
-.drill .demo{flex:none; height:150px; border-radius:8px; padding:8px 10px; font-size:14px; line-height:2.1; overflow:hidden;} .g0 .demo{background:#fff6b3;} .g1 .demo{background:#ffd9d1;} .g2 .demo{background:#d0f5e8;} .g3 .demo{background:#e0e4ff;}
-.rows,#tool-groups{display:grid; grid-template-columns:1fr 1fr; gap:12px;} #tool-groups{gap:20px 32px;} .tools{margin:0;} .tool{border:1px solid #d5daee; border-radius:14px;} .tool b,.tool small{display:block;} .tool small{font-size:14px; color:var(--ink-soft);} .tool.due{border-color:var(--ultra); box-shadow:0 0 0 1px var(--ultra);}
-.more{margin-top:12px; background:#fff; border:1px solid #d5daee; border-radius:14px;} .more summary{padding:16px 18px; font-weight:700; font-size:17px; cursor:pointer;} #dojo-list{padding:0 18px 8px;} .work{border-top:1px solid #e3e7f5;} .work h3 small{color:var(--ink-soft);} .part{background:#e4e8ff; color:var(--ink);} .part small{color:var(--ink-soft);} .part:hover{background:#cfd6ff;}
-@media (max-width:900px){.today{grid-template-columns:1fr;} .cal-g span:not(.wk){display:none;} .drills,.drills.four{grid-template-columns:1fr 1fr; gap:10px;} .rows,#tool-groups{grid-template-columns:1fr;} .drill .demo{font-size:13px;}}
-.dm i,.dm b{white-space:nowrap;} .stage-d i{align-self:stretch;} .cal-g .hanamaru path{opacity:.55;}
-@media (max-width:900px){.dm{padding:0 6px;} .dm:not(.stage-d) i,.dm b{font-size:12.5px;} .dm.chunk i{padding:0 1px;}}
 /* 速読ステップ */
-.ladder{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(8,1fr); gap:8px;} .ladder button{width:100%; min-height:72px; border:1px solid #d5daee; background:#fff; border-radius:12px; font-family:inherit; color:var(--ink); cursor:pointer; padding:8px 4px;} .ladder b,.ladder small{display:block;} .ladder b{font-size:16px;} .ladder small{font-size:14px; color:var(--ink-soft); font-weight:700;}
-.ladder .now button{background:var(--ultra); color:#fff; border-color:var(--ultra);} .ladder .now small{color:#fff; letter-spacing:.15em;} .ladder .ok button{background:#e4e8ff;} .ladder button:disabled{cursor:default; background:transparent; color:var(--ink-soft);} .hint{font-weight:700; font-size:14px; color:var(--ink-soft);} .res .ladder{margin:0 0 22px; width:100%;}
 .sheet.pager{overflow:hidden; width:100%; padding:22px 26px; height:min(66vh,620px); max-height:none;} .pager .flow{position:relative;} .pager.tate .flow{height:100%; width:max-content;} .pager .t{visibility:hidden;} .pager .t.here{visibility:visible;}
 .pager.areas .t.here{opacity:.13;} .pager.areas .t.on{opacity:1;} .pager.dry .t.here{opacity:0;} .pager.veil .flow{visibility:hidden!important;}
 .fx{position:absolute; width:7px; height:7px; border-radius:50%; background:#b9c0de; transform:translate(-50%,0);} .tate .fx{transform:translate(0,-50%);} .fx.live{width:15px; height:15px; background:var(--red,#ff4a2e); margin:-4px 0 0;} .tate .fx.live{margin:0 -4px 0 0;}
-.count{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; writing-mode:horizontal-tb; font:400 84px/1 var(--disp); color:var(--ultra); background:rgba(255,255,255,.82);}
-.dm.dotd b{line-height:1.7;} .dm.dotd>i{position:absolute; width:11px; height:11px; padding:0; border-radius:50%; background:#ff4a2e; animation:dd 4.8s steps(1) infinite;} @keyframes dd{0%{left:22%;top:26px;}12.5%{left:58%;top:26px;}25%{left:22%;top:50px;}37.5%{left:58%;top:50px;}50%{left:22%;top:74px;}62.5%{left:58%;top:74px;}75%{left:22%;top:97px;}87.5%{left:58%;top:97px;}}
-.dm.aread b{display:flex; gap:10px;} .dm.aread i{opacity:.15; animation:da 2.8s calc(var(--k)*.7s - 2.8s) steps(1) infinite;} @keyframes da{0%{opacity:1;}25%,100%{opacity:.15;}}
-@media (max-width:900px){.ladder{grid-template-columns:repeat(4,1fr);} .ladder b{font-size:15px;}}
+.count{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; writing-mode:horizontal-tb; font:800 84px/1 var(--disp); color:var(--ultra); background:rgba(255,255,255,.82);}
 .pager{font-size:26px; line-height:2.1;} .pager.size-l{font-size:31px;} .pager.yoko{width:calc(var(--len)*1em + 60px); max-width:100%;} .pager.tate{height:min(66vh,calc(var(--len)*1em + 52px)); width:auto; max-width:100%; min-width:min(100%,560px); margin:0 auto;}
 @media (max-width:900px){.pager{font-size:21px;} .pager.size-l{font-size:25px;} .sheet.pager{padding:18px 16px;}}
 .rtools:has(#sp-dn){flex-wrap:nowrap;} @media (max-width:900px){.rtools:has(#sp-dn) .sp{white-space:normal; font-size:14px;} .rtools #sp-dn,.rtools #sp-up{white-space:nowrap; padding:0 12px;}}
@@ -581,25 +540,93 @@ body.playing #hud{display:none;}
 .ev{display:block; position:relative; width:100%; text-align:left; background:none; border:none; border-top:1px solid rgba(16,20,46,.16); font-family:inherit; font-size:18px; line-height:1.9; color:var(--ink)!important; padding:9px 10px; min-height:48px; cursor:pointer; opacity:1!important;} .ev:hover{background:rgba(27,44,232,.07);} .ev.on{background:var(--ultra); color:#fff!important; border-radius:8px;}
 .case-bar{position:fixed; left:0; right:0; bottom:0; background:#fff; border-top:2px solid var(--ink); display:flex; align-items:center; justify-content:center; gap:20px; padding:12px 20px; z-index:5;} .case-bar p{margin:0; font-weight:700;} .case-bar .big-btn{width:auto; margin:0; padding:12px 28px;} .case-bar .big-btn:disabled{opacity:.4;}
 .slots{display:flex; gap:6px; justify-content:center; margin:6px 0 16px; flex-wrap:wrap;} .slots span{width:42px; height:54px; display:flex; align-items:center; justify-content:center; border:2px dashed #aab2d6; border-radius:8px; font-size:22px; color:var(--ink-soft); font-weight:700;} .slots .got{border:2px solid var(--ink); background:#fff; color:var(--red); font-family:var(--disp); font-weight:400;}
-.case-home{display:grid; grid-template-columns:1.1fr 1fr; gap:24px; background:#e4e8f8; border-radius:16px; padding:22px; align-items:center;} .case-ttl{font-size:22px; font-weight:700; margin:0;} .case-lead{margin:6px 0 14px; line-height:1.9; font-weight:700;} .case-home .big-btn{max-width:340px; margin:0;} .case-old{display:flex; flex-wrap:wrap; gap:6px;} .case-old button{border:1px solid #aab2d6; background:#fff; border-radius:8px; min-height:44px; padding:0 12px; font-family:inherit; font-size:14px; font-weight:700; color:var(--ink); cursor:pointer;} .zk-btn{min-height:44px; padding:6px 16px;}
 .zukan{width:100%; align-self:start;} .zukan details{background:#fff; border:1px solid #d5daee; border-radius:14px; margin-bottom:10px; padding:0 16px;} .zukan summary{padding:14px 0; font-size:18px; font-weight:700; cursor:pointer;} .zukan summary small{margin-left:12px; color:var(--ink-soft);} .zk{display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:8px; padding-bottom:16px;} .zk button{border:2px dashed #b9c0de; background:#f3f5fb; border-radius:10px; padding:10px 12px; text-align:left; font-family:inherit; font-size:15px; line-height:1.8; font-weight:700; color:var(--ink); cursor:pointer;} .zk button b{display:block; color:var(--ultra); font-size:17px;} .zk .got{border:2px solid var(--ultra); background:#fff;} .zk .gold{background:#fff1a6; border-color:#b98a00;}
 @media (max-width:900px){.nazo3{grid-template-columns:1fr; gap:8px;} .nazo,.pl-body .nazo{min-height:64px; padding:10px 14px; font-size:17px;} .case,.case-home{grid-template-columns:1fr;} .case-bar{flex-direction:column; gap:6px; padding:8px 14px 12px;} .case{padding-bottom:130px;} .slots span{width:30px; height:42px; font-size:18px;} .solved b{font-size:21px;}}
 .ev.on rt{color:#fff!important;}
+/* =====================================================
+   画面の見た目（2026-12 ホーム整理）
+   枠線を減らし、色は 青=おす・黄=いま見る所・赤=点と花丸 の3役だけ
+===================================================== */
+:root{--tint:#eef2ff; --edge:#dfe5f8; --radius:20px;}
+body{background:#fff; font-family:"M PLUS Rounded 1c","BIZ UDPGothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic UI",sans-serif;}
+button,input,select{font-family:inherit;}
+.big-btn,.big-btn.violet,.big-btn.green{background:var(--ultra); color:#fff; box-shadow:0 4px 0 var(--ultra-d); border-radius:18px; font-weight:800;} .big-btn:active{transform:translateY(3px); box-shadow:0 1px 0 var(--ultra-d);}
+.big-btn.ghost{background:#fff; color:var(--ultra); border:2px solid #c9d3f8; box-shadow:0 4px 0 #c9d3f8;}
+.big-btn rt{color:inherit; opacity:.9;}
+/* 上のバーとタブ */
+#hud{border:none; padding:12px 0; background:#fff;} .hud-row{max-width:1200px; margin:0 auto; gap:20px; padding:0 clamp(16px,4vw,48px);} .hud-avatar,.hud-mid{display:none;}
+.hud-logo{font-size:20px; font-weight:800; color:var(--ultra);} .hud-right{margin-left:auto;}
+.streak-chip{background:none; font-size:15px; font-weight:800; color:var(--ink-soft); padding:0;} .streak-chip span{font-size:22px; color:var(--ink); margin:0 3px;} .gear-btn{background:none; color:var(--ink-soft); display:flex; align-items:center; justify-content:center;} .gear-btn svg{width:26px; height:26px;}
+#tabs{display:flex; gap:4px; margin-left:16px;} #tabs button{display:flex; align-items:center; gap:8px; min-height:48px; padding:0 18px; border:none; background:none; border-radius:16px; font-size:17px; font-weight:800; color:var(--ink-soft); cursor:pointer;} #tabs button:hover{background:#f5f7ff;} #tabs svg{width:24px; height:24px;} #tabs [aria-current]{background:var(--tint); color:var(--ultra);}
+#screen-home,#screen-progress{max-width:1200px; margin:0 auto; padding:4px clamp(16px,4vw,48px) 20px;} [hidden]{display:none!important;}
+/* きょう */
+.hero2{background:var(--tint); border-radius:32px; display:grid; grid-template-columns:1.25fr 1fr; gap:24px; align-items:center; padding:clamp(24px,2.6vw,36px) clamp(24px,4vw,56px); min-height:326px;}
+.kick{margin:0 0 6px; font-size:18px; font-weight:800; color:var(--ultra);} .hero2 h1{margin:0; font-weight:800; font-size:clamp(38px,4.4vw,58px); line-height:1.5; text-wrap:balance;} .hero2 h1.m{font-size:clamp(30px,3.4vw,44px);} .hero2 h1.s{font-size:clamp(25px,2.6vw,34px); line-height:1.65;} .hero2 h1 rt{font-size:.38em;}
+.hero2 .sub{margin:10px 0 22px; font-size:18px; line-height:1.9; font-weight:700; color:#454c73; max-width:26em;} .big-btn.go{width:auto; min-width:280px; font-size:24px; padding:18px 40px; margin:0;}
+.hero-t .link{margin:10px 0 0; padding:0; text-align:left; display:block; text-decoration:none;} .link:hover{text-decoration:underline;}
+.hero-a{display:flex; justify-content:center; align-items:center;} .page-art{width:min(100%,300px); height:auto;} .big-ic{background:#fff; border-radius:28px; padding:36px 40px; width:min(100%,340px);} .big-ic .ic{width:100%; display:block;} .hm .hanamaru{width:220px; height:220px;}
+.hero-a .slots{display:grid; grid-template-columns:repeat(3,72px); gap:10px; margin:0;} .slots span{border:none; background:rgba(255,255,255,.75); border-radius:14px; color:#9aa5d6; font-weight:800;} .hero-a .slots span{width:72px; height:84px; font-size:30px;} .slots .got{border:none; background:#fff; color:var(--red); font-weight:800; font-family:inherit;} .zk-top .slots span,.res .slots span{background:var(--tint);} .zk-top .slots .got,.res .slots .got{background:var(--marker); color:var(--ink);}
+.path{list-style:none; margin:18px auto 0; padding:0; display:flex; max-width:860px;} .path li{flex:1; text-align:center; position:relative; font-size:17px; color:var(--ink-soft);} .path li+li::before{content:""; position:absolute; top:24px; right:calc(50% + 34px); left:calc(-50% + 34px); height:5px; border-radius:3px; background:#e4e9fa;} .path li.ok+li::before{background:var(--ultra);}
+.path i{position:relative; width:52px; height:52px; margin:0 auto 6px; border-radius:50%; background:#e9edfb; color:#6d77a3; display:flex; align-items:center; justify-content:center; font-style:normal; font-weight:800; font-size:21px;} .path .now i{background:var(--ultra); color:#fff; box-shadow:0 0 0 7px #dbe2ff;} .path .ok i{background:var(--ultra);} .path i svg{width:28px;} .path b{display:block; font-weight:800; line-height:1.5;} .path .now b{color:var(--ink);} .path small{font-size:14px; font-weight:700;}
+.path .goal i{background:none;} .path .goal .hanamaru{width:56px; height:56px; margin:0; opacity:.28; filter:grayscale(1);} .path .goal.ok .hanamaru{opacity:1; filter:none;} .path .hanamaru path,.week .hanamaru path{animation:none; stroke-dashoffset:0;}
+.grow{display:grid; grid-template-columns:repeat(3,1fr); gap:20px clamp(24px,5vw,72px); margin-top:12px; padding-top:12px; border-top:2px solid #f0f3fd;} .grow h3{margin:0 0 4px; font-size:16px; font-weight:800; color:var(--ink-soft);} .n{margin:0; font-size:38px; font-weight:800; line-height:1.3;} .n small{font-size:16px; margin-left:6px; color:var(--ink-soft);} .d{margin:2px 0 0; font-size:15px; font-weight:700; color:var(--ink-soft);}
+.mini{margin-top:8px; min-height:44px; border:none; border-radius:14px; background:var(--tint); color:var(--ultra); font-weight:800; font-size:15px; padding:0 16px; cursor:pointer;}
+.ticks{display:flex; gap:5px; margin:4px 0 6px;} .ticks i{flex:1; height:9px; border-radius:5px; background:#e4e9fa;} .ticks .ok{background:var(--ultra);} .ticks .now{background:var(--marker);}
+.week{display:flex; justify-content:space-between; margin-top:10px;} .week span{text-align:center;} .week em{display:block; font-style:normal; font-size:14px; font-weight:800; color:var(--ink-soft); margin-bottom:6px;} .week .now em{color:var(--ultra);} .week i{display:block; width:34px; height:34px; border-radius:50%; background:#eef1fb; position:relative;} .week .now i{box-shadow:inset 0 0 0 3px var(--ultra);} .week .some{background:#ffc9bf;} .week .full{background:none; box-shadow:none!important;} .week .hanamaru{width:40px; height:40px; position:absolute; left:-3px; top:-3px; margin:0;}
+/* れんしゅう・ずかん */
+.seg2{display:flex; gap:4px; background:var(--tint); padding:5px; border-radius:18px; margin:6px 0 8px; width:fit-content; max-width:100%;} .seg2 button{border:none; background:none; min-height:46px; padding:0 22px; border-radius:14px; font-size:16px; font-weight:800; color:var(--ink-soft); cursor:pointer; line-height:1.4;} .seg2 [aria-selected=true]{background:#fff; color:var(--ultra); box-shadow:0 1px 4px rgba(27,44,232,.14);}
+#screen-home h2{font-size:22px; font-weight:800; margin:34px 0 10px;} #screen-home h2+.d{margin:-6px 0 14px;} .h-row{display:flex; justify-content:space-between; align-items:flex-end; gap:12px; flex-wrap:wrap;}
+.tiles{display:grid; grid-template-columns:repeat(auto-fill,minmax(168px,1fr)); gap:14px;} .tiles.big{grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); margin-top:22px;} .tile{border:none; background:none; padding:0 0 6px; text-align:left; cursor:pointer; color:var(--ink); border-radius:20px;} .ti{display:flex; align-items:center; justify-content:center; background:#f4f6fe; border-radius:20px; padding:22px; margin-bottom:8px; transition:background .15s;} .tile:hover .ti{background:#e3e9ff;} .ti .ic{width:96px; height:64px;} .tiles.big .ti{padding:38px;} .tiles.big .ic{width:132px; height:88px;} .tile b,.tile small{display:block; padding:0 4px; line-height:1.6;} .tile b{font-size:17px; font-weight:800;} .tile small{font-size:14px; font-weight:700; color:var(--ink-soft);}
+.ladder{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(8,1fr); gap:8px;} .ladder button{width:100%; border:none; background:none; padding:4px 0; cursor:pointer; color:var(--ink);} .ladder i{display:flex; align-items:center; justify-content:center; width:52px; height:52px; margin:0 auto 6px; border-radius:50%; background:#e9edfb; color:#6d77a3; font-style:normal; font-weight:800; font-size:20px;} .ladder b{font-size:15px; font-weight:800;} .ladder .ok i{background:var(--ultra); color:#fff;} .ladder .now i{background:var(--marker); color:var(--ink);} .ladder button:disabled{cursor:default; color:var(--ink-soft);}
+.spd{display:flex; align-items:center; gap:8px; font-weight:800; font-size:15px; margin-bottom:10px;} .spd b{font-size:22px; min-width:2.4em; text-align:center;} .spd button{width:44px; height:44px; border:none; border-radius:14px; background:var(--tint); font-size:22px; font-weight:800; color:var(--ultra); cursor:pointer;}
+.rows2{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:22px;} .rows2 button,.cases>*{border:none; background:#f4f6fe; border-radius:20px; padding:18px 20px; text-align:left; color:var(--ink); cursor:pointer;} .rows2 button:hover,.cases button:hover{background:#e3e9ff;} .rows2 b,.rows2 small{display:block; line-height:1.7;} .rows2 b{font-size:19px; font-weight:800;} .rows2 small{font-size:14px; font-weight:700; color:var(--ink-soft);}
+.work2{display:grid; grid-template-columns:230px 1fr; gap:14px; align-items:center; padding:14px 0; border-top:2px solid #f0f3fd;} .work2 h3{margin:0; font-size:18px; font-weight:800;} .work2 h3 small{display:block; font-size:14px; color:var(--ink-soft);} .work2>div{display:flex; gap:8px; flex-wrap:wrap;} .work2 button{border:none; border-radius:14px; background:var(--tint); color:var(--ink); min-height:54px; padding:6px 18px; font-size:16px; font-weight:800; cursor:pointer;} .work2 button small{display:block; font-size:13px; color:var(--ink-soft);} .work2 .done{background:var(--marker);}
+.zk-top{margin:18px 0 20px;} .zk-top .slots{justify-content:flex-start;} .meter{height:12px; border-radius:6px; background:#e9edfb; overflow:hidden; max-width:520px; margin-top:6px;} .meter i{display:block; height:100%; border-radius:6px; background:var(--ultra);}
+.zukan details{border:none; background:none; border-top:2px solid #f0f3fd; border-radius:0; margin:0; padding:0;} .zukan summary{font-weight:800; min-height:56px;} .zk{gap:12px;} .zk button{border:none; background:#f4f6fe; border-radius:18px; padding:14px 16px; color:#4b5279;} .zk .got{border:none; background:#fff; box-shadow:inset 0 0 0 2px var(--ultra); color:var(--ink);} .zk .gold{background:#fff6d0; box-shadow:inset 0 0 0 2px #e0ae00;}
+.cases{display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:12px;} .cases>*{display:grid; grid-template-columns:44px 1fr; align-items:center; column-gap:12px; min-height:84px;} .cases i{grid-row:span 2; width:42px; height:42px; border-radius:50%; background:#fff; display:flex; align-items:center; justify-content:center; font-style:normal; font-weight:800; color:var(--ultra);} .cases b{font-size:18px; font-weight:800; line-height:1.6;} .cases small{font-size:14px; font-weight:700; color:var(--ink-soft);} .cases .now{background:var(--tint); box-shadow:inset 0 0 0 3px var(--ultra);} .cases div{cursor:default; color:#8a93b8;}
+/* きろく */
+.rec-lv{display:flex; align-items:center; gap:14px; margin:4px 0 18px; font-weight:800; font-size:18px;} .rec-lv span{font-size:34px;} .rec-lv .xp-bar{flex:1; max-width:280px;} #screen-progress .rec-top{border:none; background:var(--tint); border-radius:28px;} #screen-progress canvas{border:none; background:#f8f9ff; border-radius:24px;} #cal{max-width:560px; margin:0 0 34px;} .cal-h{display:flex; justify-content:space-between; align-items:baseline; font-weight:800; margin-bottom:8px;} .cal-h b{font-size:20px;} .cal-h span{font-size:14px; color:var(--ink-soft);} .cal-g{display:grid; grid-template-columns:repeat(7,1fr); gap:2px;} .cal-g em{font-style:normal; font-size:14px; font-weight:800; color:var(--ink-soft); text-align:center;} .cal-g span{position:relative; height:44px; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:16px; border-radius:12px;} .cal-g .now{background:var(--tint);} .cal-g .some{background:#ffe1db;} .cal-g .hanamaru{position:absolute; width:46px; height:46px; left:calc(50% - 23px); top:-1px; margin:0; opacity:.6;} .cal-g .hanamaru path{animation:none; stroke-dashoffset:0;}
+/* 練習中の画面 */
+#screen-play.active{background:var(--field,#fff);} .pl-quit{border:none; background:var(--tint); color:var(--ink-soft); border-radius:14px; font-weight:800;} .pl-ask{font-weight:800; line-height:1.6;} .pl-ask rt{font-family:inherit;} .steps span{border-top-width:7px; border-color:#e4e9fa;} .steps span.on{border-color:var(--ultra);} .steps span.ok{border-color:#a9b6f5;}
+.sheet{border:2px solid var(--edge); border-radius:20px;} .rtools button{border:none; background:var(--tint); color:var(--ultra); border-radius:14px; font-weight:800;} .chips.col .chip{border:2px solid var(--edge); border-radius:18px;} .chips.col .chip:hover:not(:disabled){border-color:var(--ultra);}
+.solved{border:none; background:var(--tint); border-radius:24px;} .wit{border:none; border-radius:20px;} .memo{border-radius:20px;} .case-bar{border:none; box-shadow:0 -4px 20px rgba(16,20,46,.1);} .ev{border-top-color:rgba(16,20,46,.1);}
+.dots3{display:flex; align-items:center; justify-content:center; gap:8px; margin:0 0 24px; font-weight:800; font-size:16px; color:var(--ink-soft);} .dots3 i{width:16px; height:16px; border-radius:50%; background:#dde3f8;} .dots3 .ok{background:var(--ultra);}
+.coach{display:grid; grid-template-columns:1fr 1.1fr; gap:clamp(20px,4vw,56px); align-items:center; background:var(--tint); border-radius:32px; padding:clamp(22px,4vw,52px); width:100%;} .coach>div:first-child{display:flex; justify-content:center;} .coach h2{margin:0 0 12px; font-size:clamp(26px,3vw,38px); font-weight:800; line-height:1.6;} .coach p{margin:0 0 6px; font-size:18px; font-weight:700; line-height:1.9;} .coach .big-btn{margin-top:20px; max-width:320px;}
+.moving .sg{animation:sg 9.6s calc(var(--k)*.8s - 9.6s) infinite both;} .moving .dt{animation:dt 9.6s calc(var(--k)*.8s - 9.6s) infinite both;} @keyframes sg{0%,8.2%{fill:#ffd43b;}8.4%,100%{fill:#d5dcf6;}} @keyframes dt{0%,8.2%{opacity:1;}8.4%,100%{opacity:0;}}
+/* さいしょの画面 */
+#screen-start.active{grid-template-columns:1.1fr 1fr;} .st-left{background:var(--tint); color:var(--ink); padding:clamp(24px,5vw,72px); align-items:flex-start;} .st-left h1{font-weight:800; font-size:clamp(30px,3.7vw,54px); line-height:1.75; white-space:nowrap; margin:0 0 10px;} .st-left .logo{color:var(--ultra); font-size:20px; font-weight:800; margin:0 0 18px;} .st-left p{font-size:19px; line-height:1.9;} .st-left .page-art{margin-top:26px; width:min(100%,340px);}
+.level-card{border:none; background:#f4f6fe; box-shadow:none; border-radius:20px;} .level-card.selected{background:var(--tint); box-shadow:inset 0 0 0 4px var(--ultra);} .toggle-row{border:none; background:none; padding-left:4px;}
+@media (max-width:900px){
+ #hud{padding:8px 0;} #tabs{position:fixed; left:0; right:0; bottom:0; margin:0; z-index:60; background:#fff; box-shadow:0 -2px 14px rgba(16,20,46,.08); padding:6px 8px calc(6px + env(safe-area-inset-bottom)); gap:0;} #tabs button{flex:1; flex-direction:column; justify-content:center; gap:1px; padding:4px 0; font-size:13px; min-height:54px;} #tabs [aria-current]{background:none;}
+ #screen-home,#screen-progress{padding:0 16px 96px;} .screen:not(#screen-home):not(#screen-progress):not(#screen-play):not(#screen-start){padding-bottom:96px;}
+ .hero2{grid-template-columns:1fr; padding:18px 22px 20px; border-radius:28px; gap:0; min-height:0;} .hero-a{order:-1; margin-bottom:10px;} .page-art{height:132px; width:auto;} .big-ic{width:190px; padding:20px 24px; border-radius:22px;} .hm .hanamaru{width:130px; height:130px;} .hero-a .slots{grid-template-columns:repeat(9,1fr); gap:4px; width:100%;} .hero-a .slots span{width:auto; height:42px; font-size:17px; border-radius:9px;}
+ .hero2 h1{font-size:34px;} .hero2 h1.m{font-size:27px;} .hero2 h1.s{font-size:22px;} .kick{font-size:16px; margin-bottom:2px;} .hero2 .sub{font-size:16px; line-height:1.8; margin:6px 0 14px;} .big-btn.go{width:100%; min-width:0; font-size:21px; padding:15px;} .hero-t .link{margin:4px auto 0; text-align:center;}
+ .path{margin-top:22px;} .path li{font-size:14px;} .path i{width:44px; height:44px; font-size:18px;} .path li+li::before{top:20px; right:calc(50% + 28px); left:calc(-50% + 28px);} .path small{font-size:13px;} .path .goal .hanamaru{width:46px; height:46px;}
+ .grow{grid-template-columns:1fr; gap:26px; margin-top:26px; padding-top:22px;} .seg2{width:100%;} .seg2 button{flex:1; padding:4px 4px; font-size:14px;} .tiles{grid-template-columns:1fr 1fr;} .tiles.big{grid-template-columns:1fr 1fr;} .ti{padding:18px 10px;} .tiles.big .ti{padding:24px 10px;} .tiles.big .ic{width:102px; height:68px;} .ladder{grid-template-columns:repeat(4,1fr); gap:12px 6px;} .rows2,.work2{grid-template-columns:1fr;}
+ .coach{grid-template-columns:1fr; text-align:center; gap:14px;} .coach .big-btn{margin:16px auto 0;} .coach .page-art{height:170px;}
+ #screen-start.active{grid-template-columns:1fr;} .st-left{padding:22px 22px 18px;} .st-left .logo{margin-bottom:6px;} .st-left h1{font-size:27px;} .st-left p{font-size:16px;} .st-left .page-art{height:120px; margin:12px auto 0;}
+}
+@media (prefers-reduced-motion:reduce){.moving .sg,.moving .dt{animation:none;}}
+ruby{ruby-align:center;}
+.hero2 .sub ruby,.coach p ruby{white-space:nowrap;}
+@media (max-width:900px){.st-left{padding:16px 22px 14px;} .st-left .page-art{height:96px; margin-top:8px;} .st-right{padding-top:16px;} .st-right .level-card{padding-top:10px; padding-bottom:10px; margin-bottom:8px;} .toggle-row{margin:6px 0 10px;}}
+.dry rt,.dry ruby{color:transparent!important;}
 </style>
 </head>
 <body>
 
 <div id="hud">
   <div class="hud-row">
-    <button class="hud-logo" onclick="showScreen('screen-home')">よむよむクエスト</button>
+    <button class="hud-logo" onclick="go('today')">よむよむクエスト</button>
+    <nav id="tabs" aria-label="メニュー"><button data-t="today" onclick="go('today')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z"/></svg>きょう</button><button data-t="prac" onclick="go('prac')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 20 1-5L16 4l4 4L9 19z"/></svg>れんしゅう</button><button data-t="zukan" onclick="go('zukan')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-1.500v14c3-.5 6-.1 8 1.500 2-1.600 5-2 8-1.500v-14c-3-.5-6-.1-8 1.500zM12 6v14"/></svg>ずかん</button><button data-t="rec" onclick="go('rec')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>きろく</button></nav>
     <div class="hud-avatar" id="hud-avatar">🥚</div>
     <div class="hud-mid">
       <div class="hud-title"><span id="hud-title">よみのたまご</span> <small>Lv.<span id="hud-lv">1</span></small></div>
       <div class="xp-bar"><div class="xp-fill" id="hud-xp"></div></div>
     </div>
     <div class="hud-right">
-      <div class="streak-chip">🔥<span id="hud-streak">0</span></div>
-      <button class="gear-btn" id="btn-settings" title="せってい">⚙️</button>
+      <div class="streak-chip">れんぞく<span id="hud-streak">0</span>日</div>
+      <button class="gear-btn" id="btn-settings" title="せってい" aria-label="せってい"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h9M19 8h1M4 16h1M11 16h9"/><circle cx="16" cy="8" r="2.800"/><circle cx="8" cy="16" r="2.800"/></svg></button>
     </div>
   </div>
 </div>
@@ -610,11 +637,13 @@ body.playing #hud{display:none;}
   <!-- JSが動く前でも真っ白にならないよう、最初の画面だけ active を付けておく -->
   <section class="screen active" id="screen-start">
     <div class="st-left">
-      <h1>よむよむ<br>クエスト</h1>
-      <p><mark>分かったまま、速く。</mark><br>読む力を、ゲームと入試の形できたえます。</p>
+      <p class="logo">よむよむクエスト</p>
+      <h1>なぞを ときながら、<br><ruby>速<rt>はや</rt></ruby>く <ruby>読<rt>よ</rt></ruby>む <ruby>練習<rt>れんしゅう</rt></ruby>。</h1>
+      <p>1<ruby>日<rt>にち</rt></ruby> 7<ruby>分<rt>ふん</rt></ruby>。<ruby>赤<rt>あか</rt></ruby>い<ruby>点<rt>てん</rt></ruby>を <ruby>追<rt>お</rt></ruby>って <ruby>読<rt>よ</rt></ruby>むだけ。</p>
+      <svg class="page-art moving" viewBox="0 0 320 280" aria-hidden="true"><rect x="8" y="8" width="304" height="264" rx="22" fill="#fff"/><rect class="sg" style="--k:0" x="262" y="38" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:0" cx="249" cy="86" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:1" x="262" y="144" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:1" cx="249" cy="192" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:2" x="218" y="38" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:2" cx="205" cy="86" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:3" x="218" y="144" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:3" cx="205" cy="192" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:4" x="174" y="38" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:4" cx="161" cy="86" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:5" x="174" y="144" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:5" cx="161" cy="192" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:6" x="130" y="38" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:6" cx="117" cy="86" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:7" x="130" y="144" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:7" cx="117" cy="192" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:8" x="86" y="38" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:8" cx="73" cy="86" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:9" x="86" y="144" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:9" cx="73" cy="192" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:10" x="42" y="38" width="16" height="96" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:10" cx="29" cy="86" r="8" fill="#ff4a2e" opacity="0"/><rect class="sg" style="--k:11" x="42" y="144" width="16" height="54" rx="8" fill="#d5dcf6"/><circle class="dt" style="--k:11" cx="29" cy="171" r="8" fill="#ff4a2e" opacity="0"/></svg>
     </div>
     <div class="st-right">
-      <p style="font-weight:700; font-size:20px; margin:0 0 14px;">だれが よみますか？</p>
+      <p style="font-weight:800; font-size:21px; margin:0 0 14px;">だれが よみますか？</p>
       <div id="level-cards"></div>
       <div class="toggle-row">
         <span>ふりがなを つける</span>
@@ -626,37 +655,9 @@ body.playing #hud{display:none;}
 
   <!-- ============ HOME ============ -->
   <section class="screen" id="screen-home">
-    <div class="today">
-      <div class="today-main">
-        <h2 id="today-title"></h2>
-        <ol class="plan" id="plan"></ol>
-        <div id="plan-go"></div>
-      </div>
-      <div class="cal" id="cal"></div>
-    </div>
-    <div class="sec">
-      <div class="sec-h"><h2><ruby>事件<rt>じけん</rt></ruby>ファイル</h2><button class="tool zk-btn" onclick="startZukan()"><span><ruby>謎<rt>なぞ</rt></ruby>ずかん　<b id="zk-n" style="display:inline"></b></span></button></div>
-      <div id="case-area"></div>
-    </div>
-    <div class="sec">
-      <div class="sec-h"><h2><ruby>速読<rt>そくどく</rt></ruby>ステップ</h2><span class="hint">8わり <ruby>分<rt>わ</rt></ruby>かった <ruby>回<rt>かい</rt></ruby>が 3つで つぎの <ruby>段<rt>だん</rt></ruby>へ</span></div>
-      <div id="ladder"></div>
-    </div>
-    <div class="sec">
-      <div class="sec-h"><h2><ruby>読<rt>よ</rt></ruby>む しかけ</h2><div class="spd" id="spd"></div></div>
-      <div class="drills" id="drills"></div>
-    </div>
-    <div class="sec">
-      <div class="sec-h"><h2>1<ruby>分<rt>ぷん</rt></ruby>ゲーム</h2></div>
-      <div class="drills four" id="games"></div>
-    </div>
-    <div class="sec">
-      <div class="sec-h"><h2>じっくり<ruby>読<rt>よ</rt></ruby>む</h2></div>
-      <div class="rows" id="deep"></div>
-      <details class="more"><summary><ruby>長文道場<rt>ちょうぶんどうじょう</rt></ruby>（<ruby>名作<rt>めいさく</rt></ruby>の<ruby>原文<rt>げんぶん</rt></ruby>）</summary><div id="dojo-list"></div></details>
-    </div>
-    <div class="sec" id="tool-groups"></div>
-    <div class="sec"><button class="tool" id="btn-progress" style="width:100%; justify-content:center;"><span>きろくと バッジを <ruby>見<rt>み</rt></ruby>る</span></button></div>
+    <div id="tab-today"></div>
+    <div id="tab-prac" hidden></div>
+    <div id="tab-zukan" hidden></div>
   </section>
 
   <!-- ============ PLAY（ゲーム・コース・実力テスト・道場） ============ -->
@@ -852,8 +853,8 @@ body.playing #hud{display:none;}
 
   <!-- ============ PROGRESS ============ -->
   <section class="screen" id="screen-progress">
-    <button class="back-btn" data-back>← もどる</button>
-    <h2 class="mode-title" style="font-family:var(--disp); font-weight:400; font-size:36px;">きろく</h2>
+    <div class="rec-lv" id="rec-lv"></div>
+    <div id="cal"></div>
     <div class="rec-top" id="rec-top"></div>
     <canvas id="chart" width="1200" height="300"></canvas>
     <p class="small" style="margin:8px 2px 28px; font-size:14px;">● <ruby>実力<rt>じつりょく</rt></ruby>テスト　○ コースで はじめて<ruby>読<rt>よ</rt></ruby>んだ<ruby>文章<rt>ぶんしょう</rt></ruby>。<ruby>内容<rt>ないよう</rt></ruby>が <ruby>分<rt>わ</rt></ruby>かっていた ときだけ のります。<span id="rec-old"></span></p>
@@ -1495,7 +1496,7 @@ const DEFAULT_STATE = () => ({
  totals:{all:0, flash:0, chunk:0, pace:0, schulte:0, photo:0, eye:0, check:0},
  daily:{day:"", quests:[], counts:{}, claimed:[]},
  fontScale:0,
- measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, plan:null, stamps:{}, ladder:{}, zukan:{}, cases:{n:0,day:null}, tate:true, big:false
+ measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, plan:null, stamps:{}, ladder:{}, seen:{}, zukan:{}, cases:{n:0,day:null}, tate:true, big:false
 });
 let S = DEFAULT_STATE();
 try{
@@ -1624,7 +1625,7 @@ const AUTO_RUBY_VERB = {
  const seen={}; // 本文のどこかで付けた読みが1通りだけの熟語は、ほかの場所でも使う
  for(const l in TEXTS) for(const t of TEXTS[l]) for(const m of (t.html+JSON.stringify(t.quiz)).matchAll(/<ruby>([一-鿿々]{2,})<rt>([^<]+)<\/rt>/g)) (seen[m[1]]=seen[m[1]]||new Set()).add(m[2]);
  for(const k in seen) if(seen[k].size===1) add(AUTO_RUBY,{[k]:[...seen[k]][0]});
- add(AUTO_RUBY,{事件:"じけん",証言:"しょうげん",現場:"げんば",解決:"かいけつ",一年:"いちねん",筆者:"ひっしゃ",登録:"とうろく",遺産:"いさん",世界遺産:"せかいいさん",特徴:"とくちょう",古代:"こだい",気持:"きも",見分:"みわ",土地:"とち",仕事:"しごと",最古:"さいこ",正体:"しょうたい",物質:"ぶっしつ",母親:"ははおや",利用:"りよう",代表:"だいひょう",友達:"ともだち",星座:"せいざ",反転:"はんてん",目立:"めだ",地面:"じめん",同時:"どうじ",青色:"あおいろ",上流:"じょうりゅう",下流:"かりゅう",土砂:"どしゃ",国内:"こくない",祖母:"そぼ",祖父:"そふ",遠回:"とおまわ",夕焼:"ゆうや",位置:"いち",表現:"ひょうげん",中学受験:"ちゅうがくじゅけん",放出:"ほうしゅつ",見直:"みなお",政府:"せいふ",最終的:"さいしゅうてき",寿命:"じゅみょう",他人:"たにん",名前:"なまえ",協力:"きょうりょく",目印:"めじるし",単位:"たんい",最大:"さいだい",最大級:"さいだいきゅう",反応:"はんのう",南東:"なんとう",動作:"どうさ",国民:"こくみん",短歌:"たんか",日光:"にっこう",時期:"じき",過半数:"かはんすう",評価:"ひょうか",草食:"そうしょく",飛騨:"ひだ",赤石:"あかいし",倍率:"ばいりつ",完成:"かんせい",東京:"とうきょう",王将:"おうしょう",玉将:"ぎょくしょう",裏側:"うらがわ",表側:"おもてがわ",確認:"かくにん",過程:"かてい",電球:"でんきゅう",宝物:"たからもの",夢中:"むちゅう",黄色:"きいろ",実力:"じつりょく",横書:"よこが",縦書:"たてが",見本:"みほん",最高記録:"さいこうきろく",記録:"きろく",内容:"ないよう",正解:"せいかい",以上:"いじょう",前回:"ぜんかい",週間後:"しゅうかんご",競走:"きょうそう",練習:"れんしゅう",運動:"うんどう",算数:"さんすう",原稿用紙:"げんこうようし",長文道場:"ちょうぶんどうじょう",接続語:"せつぞくご",指示語:"しじご",逆接:"ぎゃくせつ",順接:"じゅんせつ",例示:"れいじ",理由:"りゆう",対比:"たいひ",補足:"ほそく",転換:"てんかん",添加:"てんか",選択:"せんたく",前半:"ぜんはん",後半:"こうはん",野:"の",兵士:"へいし",石碑:"せきひ",将棋:"しょうぎ",旅人:"たびびと",罪人:"ざいにん",極楽:"ごくらく",地獄:"じごく",紳士:"しんし",猟師:"りょうし",手袋:"てぶくろ",料理店:"りょうりてん"});
+ add(AUTO_RUBY,{近畿:"きんき",事件:"じけん",証言:"しょうげん",現場:"げんば",解決:"かいけつ",一年:"いちねん",筆者:"ひっしゃ",登録:"とうろく",遺産:"いさん",世界遺産:"せかいいさん",特徴:"とくちょう",古代:"こだい",気持:"きも",見分:"みわ",土地:"とち",仕事:"しごと",最古:"さいこ",正体:"しょうたい",物質:"ぶっしつ",母親:"ははおや",利用:"りよう",代表:"だいひょう",友達:"ともだち",星座:"せいざ",反転:"はんてん",目立:"めだ",地面:"じめん",同時:"どうじ",青色:"あおいろ",上流:"じょうりゅう",下流:"かりゅう",土砂:"どしゃ",国内:"こくない",祖母:"そぼ",祖父:"そふ",遠回:"とおまわ",夕焼:"ゆうや",位置:"いち",表現:"ひょうげん",中学受験:"ちゅうがくじゅけん",放出:"ほうしゅつ",見直:"みなお",政府:"せいふ",最終的:"さいしゅうてき",寿命:"じゅみょう",他人:"たにん",名前:"なまえ",協力:"きょうりょく",目印:"めじるし",単位:"たんい",最大:"さいだい",最大級:"さいだいきゅう",反応:"はんのう",南東:"なんとう",動作:"どうさ",国民:"こくみん",短歌:"たんか",日光:"にっこう",時期:"じき",過半数:"かはんすう",評価:"ひょうか",草食:"そうしょく",飛騨:"ひだ",赤石:"あかいし",倍率:"ばいりつ",完成:"かんせい",東京:"とうきょう",王将:"おうしょう",玉将:"ぎょくしょう",裏側:"うらがわ",表側:"おもてがわ",確認:"かくにん",過程:"かてい",電球:"でんきゅう",宝物:"たからもの",夢中:"むちゅう",黄色:"きいろ",実力:"じつりょく",横書:"よこが",縦書:"たてが",見本:"みほん",最高記録:"さいこうきろく",記録:"きろく",内容:"ないよう",正解:"せいかい",以上:"いじょう",前回:"ぜんかい",週間後:"しゅうかんご",競走:"きょうそう",練習:"れんしゅう",運動:"うんどう",算数:"さんすう",原稿用紙:"げんこうようし",長文道場:"ちょうぶんどうじょう",接続語:"せつぞくご",指示語:"しじご",逆接:"ぎゃくせつ",順接:"じゅんせつ",例示:"れいじ",理由:"りゆう",対比:"たいひ",補足:"ほそく",転換:"てんかん",添加:"てんか",選択:"せんたく",前半:"ぜんはん",後半:"こうはん",野:"の",兵士:"へいし",石碑:"せきひ",将棋:"しょうぎ",旅人:"たびびと",罪人:"ざいにん",極楽:"ごくらく",地獄:"じごく",紳士:"しんし",猟師:"りょうし",手袋:"てぶくろ",料理店:"りょうりてん"});
  delete AUTO_RUBY.野;
  add(AUTO_RUBY_VERB,{何:[["なに","がをもか"],["なん","のとだ"]],上:[["あ","がげ"],["うえ","にのをはでへ"]],下:[["さ","がげ"],["お","りろ"],["くだ","ら"],["した","にのをはでへ"]],述:[["の","べ"]],初:[["はじ","め"]],分:[["わ","けかっ"]],育:[["そだ","てつちっ"]],運:[["はこ","ばびぶべぼん"]],暮:[["く","らし"]],必:[["かなら","ず"]],早:[["はや","いくさ"]],細:[["こま","か"],["ほそ","いく"]],吸:[["す","いうわえっ"]],建:[["た","てつっ"]],納:[["おさ","めま"]],最:[["もっと","も"]],若:[["わか","いく"]],悲:[["かな","し"]],定:[["さだ","めま"]],認:[["みと","めま"]],先:[["さき","にのへ"]],広:[["ひろ","まいくがげめ"]],助:[["たす","けか"]],来:[["き","てたま"],["く","る"],["こ","なよ"]],飲:[["の","みむまんめ"]],急:[["きゅう","なに"],["いそ","ぐいが"]],通:[["つう","じ"],["とお","るらりっ"],["かよ","うわえお"]],燃:[["も","えや"]],晴:[["は","れ"]],組:[["く","みむまん"]],問:[["と","いわう"]],求:[["もと","めま"]],挙:[["あ","げが"]],等:[["ひと","し"]],帰:[["かえ","るらりっれ"]],加:[["くわ","えわ"]],静:[["しず","か"]],表:[["あらわ","しすさせれ"],["おもて","のに"]],亡:[["な","く"]],売:[["う","るらりっれ"]],追:[["お","いうわっえ"]],増:[["ふ","やえ"],["ま","しす"]],働:[["はたら","くきいかけ"]],囲:[["かこ","まみむん"]],確:[["たし","か"]],連:[["つ","れ"],["つら","な"]],豊:[["ゆた","か"]],止:[["と","めままっ"]],回:[["まわ","るらりっし"]],渡:[["わた","るらりっし"]],結:[["むす","びぶばん"]],関:[["かか","わ"]],対:[["たい","しす"]],利:[["き","くきい"]],争:[["あらそ","いうわっ"]],焼:[["や","きくかいけ"]],着:[["つ","くきいけ"],["き","るてた"]],負:[["ま","けか"]],押:[["お","しすさせ"]],浮:[["う","かくきい"]],貧:[["まず","し"]],満:[["み","たちつ"]],支:[["ささ","え"]],教:[["おし","え"],["おそ","わ"]],立:[["た","たちつてっ"]],平:[["たい","ら"]],吹:[["ふ","きくかい"]],防:[["ふせ","ぐぎいが"]],栄:[["さか","え"]],戦:[["たたか","いうわっえ"]],応:[["おう","じ"]],開:[["ひら","くきいか"],["あ","け"]],縮:[["ちぢ","めまむ"]],寒:[["さむ","いくさ"]],休:[["やす","みむまん"]],珍:[["めずら","し"]],決:[["けっ","し"],["き","めま"]],住:[["す","むみまん"]],重:[["かさ","ねな"],["おも","いくさみ"]],成:[["な","りるらっ"]],明:[["あか","る"],["あき","ら"],["あ","け"]],願:[["ねが","いうわっ"]],打:[["う","ちつたっ"]],超:[["こ","え"]],涼:[["すず","し"]],沿:[["そ","っいう"]],直:[["なお","すしさせっ"]],映:[["うつ","すしるらっ"]],苦:[["くる","し"]],互:[["たが","い"]],浅:[["あさ","いく"]],黙:[["だま","っる"]],含:[["ふく","まむみん"]],混:[["ま","ぜざ"]],疑:[["うたが","いうわっ"]],閉:[["と","じざ"],["し","め"]],泣:[["な","きくかい"]],逃:[["に","げが"]],固:[["かた","まくいめ"]],適:[["てき","し"]],産:[["う","みむまん"]],隔:[["へだ","たて"]],進:[["すす","むまみんめ"]],厚:[["あつ","いく"]],過:[["す","ぎご"]],貸:[["か","しすさ"]],喜:[["よろこ","んぶびば"]],欠:[["か","けく"]],遅:[["おく","れ"],["おそ","いく"]],薄:[["うす","いくれ"]],比:[["くら","べ"]],暖:[["あたた","か"]],扱:[["あつか","っわいう"]],危:[["あぶ","な"]],選:[["えら","ぶびばんべ"]],始:[["はじ","めま"]],速:[["はや","いくさ"]],答:[["こた","え"]],前:[["まえ","にのはが"]],迷:[["まよ","っうわい"]],残:[["のこ","るりっしさ"]]});
  add(AUTO_RUBY_NOUN,{日:"ひ",葉:"は",物:"もの",金:"かね",彼:"かれ",次:"つぎ",村:"むら",町:"まち",形:"かたち",雲:"くも",別:"べつ",冬:"ふゆ",夏:"なつ",春:"はる",秋:"あき",点:"てん",糸:"いと",差:"さ",命:"いのち",曲:"きょく",味:"あじ",卵:"たまご",舌:"した",液:"えき",国:"くに",子:"こ",種:"たね",湯:"ゆ",口:"くち",底:"そこ",層:"そう",船:"ふね",鼻:"はな",波:"なみ",根:"ね",西:"にし",東:"ひがし",南:"みなみ",北:"きた",息:"いき",横:"よこ",岩:"いわ",元:"もと",妹:"いもうと",弟:"おとうと",兄:"あに",姉:"あね",母:"はは",父:"ちち",影:"かげ",姿:"すがた",神:"かみ",茎:"くき",鉄:"てつ",銅:"どう",桜:"さくら",客:"きゃく",算:"さん",量:"りょう",型:"かた",身:"み",砂:"すな",旅:"たび",字:"じ",本:"ほん",線:"せん",気:"き",後:"あと"});
@@ -1873,8 +1874,6 @@ const MODES = [
  {id:"calc",   screen:"screen-calc",   emoji:"🧮", tape:"#ffd23f", name:"<ruby>計算<rt>けいさん</rt></ruby>フラッシュ", desc:"けいさんを ぱっと おぼえる", midOnly:true},
  {id:"anzan",screen:"screen-anzan",emoji:"🧠", tape:"#f95d6a", name:"フラッシュ<ruby>暗算<rt>あんざん</rt></ruby>", desc:"<ruby>数字<rt>すうじ</rt></ruby>を <ruby>足<rt>た</rt></ruby>して <ruby>暗算力<rt>あんざんりょく</rt></ruby> アップ！", midOnly:true},
  {id:"numline",screen:"screen-numline",emoji:"📏", tape:"#2ec98e", name:"<ruby>数直線<rt>すうちょくせん</rt></ruby>チャレンジ", desc:"<ruby>数<rt>かず</rt></ruby>の <ruby>感覚<rt>かんかく</rt></ruby>を きたえる", midOnly:true}];
-
-$("btn-progress").addEventListener("click", ()=>{ sfx("tap"); showScreen("screen-progress"); });
 
 function prepMode(id){
   if(id==="flash"){ $("flash-stage").classList.remove("fs"); $("flash-stop").classList.remove("visible"); $("flash-display").className="stage-hint"; $("flash-display").innerHTML="じゅんびが できたら<br>スタート！"; $("flash-quiz").innerHTML=""; $("btn-flash-start").style.display="block"; $("flash-bar").style.width="0%"; updateFlashLabel(); renderFlashDiff(); renderFlashStyle(); }
@@ -3060,7 +3059,7 @@ function endGame(){
   finishSession("game"); addXp(xp); sfx("finish"); if(isBest) confetti(50);
   plBody().innerHTML=`<div class="res">${acc>=.8&&G.ok>=3?hanamaru():""}<div class="num">${G.score}<small> 点</small></div>
    <p class="say">${UI(`せいかい ${G.ok}、まちがい ${G.ng}。`)}${isBest?UI("自分の さいこう記録です！"):UI(`さいこう記録は ${r.best}点。`)}<br>${UI(acc<.6?"いそがず、さいごまで 読んでから えらぼう。":`つぎは むずかしさ ${G.d+1} から はじまります。`)}</p>
-   <div class="btns"><button class="big-btn" onclick="startGame('${id}')">もう1回</button><button class="big-btn ghost" onclick="showScreen('screen-home')">ホームへ</button></div></div>`;
+   ${afterBtns(`startGame('${id}')`)}</div>`;
 }
 function rMagire(){
   const n=Math.min(4+G.d,9), pool=TEXTS[S.level]; let a,b,run,odd;
@@ -3218,75 +3217,23 @@ function startOne(){
   openPlay(); const names=["読む","思い出す"], a=pickReadable(); stepBar(names,0);
   readStep(a,"1本 読もう",x=>{ stepBar(names,1); checkStep(a,(ok,m)=>{ const cpm=Math.round(x.chars/x.sec*60), good=ok>=m*.8&&cpm<=2500;
     if(good) S.reads.push({d:isoToday(),cpm,lv:S.level}); rememberText(a); save(); finishSession("one"); addXp(20+ok*6); sfx("finish"); plTop().innerHTML=quitBtn;
-    plBody().innerHTML=`<div class="res">${ok===m?hanamaru():""}<div class="num">${ok}/${m}</div><p class="say">${good?UI(`分かって 読めました。速さは ${cpm}字/分。`):UI("つぎは 少し ゆっくり 読んでみよう。")}<br>${UI("この 文章は、あした もう一度 聞きます。")}</p><div class="btns"><button class="big-btn" onclick="showScreen('screen-home')">ホームへ</button></div></div>`; }); });
+    plBody().innerHTML=`<div class="res">${ok===m?hanamaru():""}<div class="num">${ok}/${m}</div><p class="say">${good?UI(`分かって 読めました。速さは ${cpm}字/分。`):UI("つぎは 少し ゆっくり 読んでみよう。")}<br>${UI("この 文章は、あした もう一度 聞きます。")}</p>${afterBtns("startOne()")}</div>`; }); });
 }
 
-/* =====================================================
-   ホーム：きょうの練習・はんこ・しかけ一覧
-===================================================== */
-const LN=["むかし、ある 村に","小さな 池が あって","魚が たくさん","すんで いました。"];
-const dLines=c=>`<span class="dm ${c}">${LN.map((l,k)=>`<i style="--k:${k}">${l}</i>`).join("")}</span>`;
-const dChunk=()=>`<span class="dm chunk">${LN.map((l,k)=>`<b>${l.split(" ").map((w,q)=>`<i style="--k:${k*2+q}">${w}</i>`).join(" ")}</b>`).join("")}</span>`;
-const dStage=(c,ws)=>`<span class="dm stage-d ${c}">${ws.map((w,k)=>`<i style="--k:${k}">${w}</i>`).join("")}</span>`;
-const dDots=()=>`<span class="dm dotd">${LN.map((l,k)=>`<b>${l}</b>`).join("")}<i></i></span>`;
-const dArea=()=>`<span class="dm aread">${[0,1].map(r=>`<b>${[0,1].map(p=>`<i style="--k:${r*2+p}">${LN.slice(r*2,r*2+2).map(l=>l.split(" ").slice(p,p+1).join("")).join("<br>")}</i>`).join("")}</b>`).join("")}</span>`;
-const DRILLS=[
- {id:"dot",mode:"step",stage:1,name:"点の リズム",sub:"点を 追って リズムで 読む",demo:dDots},
- {id:"area",mode:"step",stage:3,name:"エリア読み",sub:"かたまりで パッパッと 見る",demo:dArea},
- {id:"vanish",mode:"pace",name:"きえていく",sub:"読んだ 行から 消える",demo:()=>dLines("vanish")},
- {id:"chunk",mode:"pace",name:"まとまり",sub:"ことばごとに 光が 進む",demo:dChunk},
- {id:"line",mode:"pace",name:"1行なぞり",sub:"1行ずつ 光る",demo:()=>dLines("line")},
- {id:"block",mode:"pace",name:"ブロック",sub:"数行を まとめて 見る",demo:()=>dLines("block")},
- {id:"page",mode:"pace",name:"ページフラッシュ",sub:"1ページを 数秒だけ",demo:()=>dLines("page")},
- {id:"1",mode:"chunk",name:"文章フラッシュ",sub:"1行ずつ 出てくる",demo:()=>dStage("one",LN)},
- {id:"3",mode:"chunk",name:"3行フラッシュ",sub:"3行 まとめて 出る",demo:()=>dStage("one",[LN.slice(0,3).join("<br>"),"魚が たくさん<br>すんで いました。<br>ある 日の こと、"])},
- {id:"5",mode:"chunk",name:"5行フラッシュ",sub:"5行を 一気に 見る",demo:()=>dStage("one five",[LN.concat("ある 日の こと、").join("<br>"),"きつねが 来て<br>水を のみました。<br>すると 池の<br>そこから 声が<br>聞こえました。"])},
- {id:"center",mode:"flash",name:"単語フラッシュ",sub:"まんなかに ぱっと",demo:()=>dStage("one big",["努力","発見","平和","未来"])},
- {id:"slide",mode:"flash",name:"ながれる単語",sub:"横に 流れる",demo:()=>dStage("slide big",["努力","発見","平和","未来"])},
- {id:"rise",mode:"flash",name:"のぼる単語",sub:"下から 上がる",demo:()=>dStage("rise big",["努力","発見","平和","未来"])}];
-function startDrill(id){
-  const d=DRILLS.find(x=>x.id===id); sfx("tap");
-  if(d.mode==="step") return startStep(d.stage);
-  if(d.mode==="pace") S.pacePrefs.pattern=id; else if(d.mode==="chunk") S.chunkLines=+id; else S.flashStyle=id;
-  save(); showScreen("screen-"+d.mode); prepMode(d.mode); $("btn-"+d.mode+"-start").click();
-}
-window.homeSpeed=v=>{ const c=Math.max(100,Math.min(2000,S.paceCpm[S.level]+v)); S.paceCpm[S.level]=c; S.chunkCpm[S.level]=c; save(); sfx("tap"); renderSpeed(); };
-function renderSpeed(){ $("spd").innerHTML=`<span>${UI("文章の 速さ")}</span><button onclick="homeSpeed(-50)" aria-label="ゆっくり">−</button><b>${S.paceCpm[S.level]}</b><span>${UI("字/分")}</span><button onclick="homeSpeed(50)" aria-label="はやく">＋</button>`; }
-function planSteps(){ // 日がわり。どのしかけ・ゲームをやっても、その段は「できた」になる
-  const n=dayGap("2026-01-01",isoToday()), g=GAMES[n%GAMES.length], due=srsDue().length;
-  const p=[{k:"drill",name:"なぞを 1つ とく",min:"3分",go:"chooseNazo()"},{k:"game",name:`1分ゲーム「${g.name}」`,min:"1分",go:`startGame('${g.id}')`},caseNo()<CASES.length||caseToday()?{k:"read",name:caseToday()?`事件ファイル「${CASES[caseNo()-1].t}」`:`事件ファイル「${CASES[caseNo()].t}」`,min:"3分",go:caseToday()?`startCase(${caseNo()-1})`:`startCase(${caseNo()})`}:{k:"read",name:"1本 読んで 思い出す",min:"3分",go:"startOne()"}];
-  if(due||S.plan.done.includes("review")) p.push({k:"review",name:"前に 読んだ 文章の ふくしゅう",min:"1分",go:"startReview()"});
-  return p;
-}
 function renderCal(){
   const t=isoToday(), [y,m,dd]=t.split("-").map(Number), first=new Date(y,m-1,1).getDay(), last=new Date(y,m,0).getDate(), wk=Math.floor((first+dd-1)/7);
   let c=""; for(let i=0;i<Math.ceil((first+last)/7)*7;i++){ const d=i-first+1, on=d>=1&&d<=last, iso=on?y+"-"+String(m).padStart(2,"0")+"-"+String(d).padStart(2,"0"):"", s=S.stamps[iso];
-    c+=`<span class="${iso===t?"now":""} ${Math.floor(i/7)===wk?"wk":""}" ${s?`aria-label="${d}日 ${s>=3?"はなまる":"れんしゅうした"}"`:""}>${on?d:""}${s?(s>=3?hanamaru():RED_O):""}</span>`; }
+    c+=`<span class="${iso===t?"now":""} ${s&&s<3?"some":""}" ${s?`aria-label="${d}日 ${s>=3?"はなまる":"れんしゅうした"}"`:""}>${on?d:""}${s?(s>=3?hanamaru():""):""}</span>`; }
   const days=Object.keys(S.stamps).length;
   $("cal").innerHTML=`<div class="cal-h"><b>${m}月</b><span>${UI(`れんしゅうした日 ${days}日`)}・${UI(`原稿用紙 ${Math.floor(S.chars/400)}まい`)}</span></div><div class="cal-g">${["日","月","火","水","木","金","土"].map(x=>`<em>${x}</em>`).join("")}${c}</div>`;
 }
-function renderHome(){
-  ensureDaily(); document.body.classList.remove("playing");
-  const ps=planSteps(), done=S.plan.done, next=ps.find(p=>!done.includes(p.k));
-  $("today-title").innerHTML=UI(next?"きょうの 練習":"きょうの 練習、ぜんぶ できました");
-  $("plan").innerHTML=ps.map(p=>{ const ok=done.includes(p.k); return `<li class="${ok?"ok":p===next?"next":""}"><button onclick="${p.go}"><span class="tick">${ok?RED_O:""}</span><span>${UI(p.name)}</span><small>${ok?"できた":p.min}</small></button></li>`; }).join("");
-  $("plan-go").innerHTML=next&&next.k==="drill"?`<p class="ask3">${UI("どれが 気になる？")}</p><div id="nazo-area">${nazoCards()}</div><button class="link" onclick="moreNazo()">${UI("ほかの なぞを 見る")}</button>`:next?`<button class="big-btn violet" onclick="${next.go}">${done.length?"つぎへ":"はじめる"}</button>`:`<button class="big-btn ghost" onclick="chooseNazo()">${UI("もう1つ なぞを とく")}</button>`;
-  renderCal(); renderSpeed(); $("ladder").innerHTML=ladderHtml(); $("case-area").innerHTML=caseHome(); $("zk-n").textContent=`${zukanCount()} / ${nazoPool().length}`;
-  $("drills").innerHTML=DRILLS.map(d=>`<button class="drill" onclick="startDrill('${d.id}')"><span aria-hidden="true">${d.demo()}</span><b>${UI(d.name)}</b><small>${UI(d.sub)}</small></button>`).join("");
-  $("games").innerHTML=GAMES.map((g,i)=>{ const r=S.game[g.id]; return `<button class="drill g${i}" onclick="startGame('${g.id}')"><span class="demo" aria-hidden="true">${UI(g.demo)}</span><b>${UI(g.name)}</b><small>${r&&r.best?UI(`さいこう ${r.best}点`):UI(g.skill)}</small></button>`; }).join("");
-  const l=measuresOf().slice(-1)[0];
-  $("deep").innerHTML=`<button class="tool" onclick="startCourse()"><span><b>じっくりコース</b><small>${UI("読む・思い出す・速く読み直す　約10分")}</small></span></button><button class="tool ${testDue()?"due":""}" onclick="startTest()"><span><b>${UI("実力テスト")}</b><small>${l?UI(`いま ${l.cpm}字/分`)+(testDue()?"・"+UI("そろそろ はかろう"):""):UI("自分の 速さを はかる　約5分")}</small></span></button>`;
-  $("dojo-list").innerHTML=DOJO.filter(w=>w.lv.includes(S.level)).map(w=>{ const tot=w.parts.reduce((a,p)=>a+p.chars,0); return `<div class="work"><h3>${UI(w.title)}<small>${w.author}・${tot.toLocaleString()}字</small></h3><div class="parts">${w.parts.map((p,k)=>{ const d=S.dojo[w.id+"."+k]; return `<button class="part ${d?"done":""}" style="flex:${p.chars} 1 0" onclick="startDojo('${w.id}',${k})">${UI(p.name)}<small>${d?"クリア":p.chars+"字"}</small></button>`; }).join("")}</div></div>`; }).join("");
-  const grp=[["じゅんび運動",["eye","schulte","photo"]],["算数コーナー",["calc","anzan","numline"]]];
-  $("tool-groups").innerHTML=grp.map(([n,ids])=>{ const ms=ids.map(i=>MODES.find(m=>m.id===i)).filter(m=>m&&(!m.midOnly||S.level==="mid")); return ms.length?`<div><div class="sec-h"><h2>${UI(n)}</h2></div><div class="tools">${ms.map(m=>`<button class="tool" onclick="sfx('tap');showScreen('${m.screen}');prepMode('${m.id}')"><i>${m.emoji}</i><span>${m.name}</span></button>`).join("")}</div></div>`:""; }).join("");
-}
-Object.assign(window,{startDrill,startOne});
 window.sfx=sfx;
 
 /* ---------------- きろく画面 ---------------- */
 function renderProgress(){
   const ms=measuresOf(), f=ms[0], l=ms[ms.length-1];
   $("rec-top").innerHTML=`<div>${UI("さいしょの 自分")}<b>${f?f.cpm:"–"}</b>${UI("字/分")}</div><div>${UI("いまの 自分")}<b>${l?l.cpm:"–"}</b>${UI("字/分")}</div><div>${UI("読んだ 原稿用紙")}<b>${Math.floor(S.chars/400)}</b>${UI("まい（400字）")}</div><div>${UI("れんぞく")}<b>${S.streak}</b>日</div>`;
+  markTab(); renderCal(); { const v=levelInfo(), t=titleFor(v.lv); $("rec-lv").innerHTML=`<span>${t[2]}</span>${UI(t[1])}　Lv.${v.lv}<div class="xp-bar"><div class="xp-fill" style="width:${Math.min(100,v.rest/v.need*100)}%"></div></div>`; }
   $("rec-old").textContent=S.history.length?"まえの「速読チェック」の きろくは、はかり方が ちがうので この グラフには 入れていません。":"";
   drawChart();
   $("badge-grid").innerHTML=BADGES.map(b=>{ const o=S.badges.includes(b.id); return `<div class="badge-tile ${o?"":"locked"}" title="${b.desc}"><span class="b-icon">${o?b.icon:"🔒"}</span><span class="b-name">${b.name}</span></div>`; }).join("");
@@ -3369,7 +3316,7 @@ function startStep(pick, raw){ // pickがあれば自由練習（段は動かな
   let cpm=L.cpm; const get=()=>cpm, set=v=>{ cpm=Math.max(80,Math.min(STEP_CAP[S.level],v)); };
   stepBar(names,0);
   const warm=next=>L.ok===0||free?runStops(t,{...STAGES[Math.min(n,2)]},get,set,true,next):next(); // 点だけの練習は、新しい段に入ったときだけ
-  guessStep(t,guess=>{ stepBar(names,1); warm(()=>{ stepBar(names,2); runStops(t,st,get,set,false,chars=>{ S.chars+=chars; save(); stepBar(names,3); checkStep(t,(ok,m)=>finishStep(t,n,free,cpm,ok,m,guess),nazoIdx(t)); }); }); });
+  guessStep(t,guess=>{ stepBar(names,1); coach(st.k,()=>warm(()=>{ stepBar(names,2); runStops(t,st,get,set,false,chars=>{ S.chars+=chars; save(); stepBar(names,3); checkStep(t,(ok,m)=>finishStep(t,n,free,cpm,ok,m,guess),nazoIdx(t)); }); })); });
 }
 function finishStep(t,n,free,cpm,ok,m,guess){
   const L=stepState(), good=ok>=m*.8, bad=ok<m*.6; let up=false, msg;
@@ -3377,9 +3324,8 @@ function finishStep(t,n,free,cpm,ok,m,guess){
   else if(good){ L.ok++; L.cpm=Math.min(STEP_CAP[S.level],Math.round(cpm*1.04)); if(L.ok>=STEP_GOAL&&L.n<STAGES.length-1){ L.n++; L.ok=0; up=true; msg=`つぎの 段「${STAGES[L.n].n}」に すすみます。`; } else msg=L.n===STAGES.length-1&&L.ok>=STEP_GOAL?`つぎは ${L.cpm}字/分で ためそう。`:`あと ${STEP_GOAL-L.ok}回で つぎの 段です。`; }
   else { L.cpm=bad?Math.max(80,Math.round(cpm*.9)):cpm; msg=bad?`つぎは ${L.cpm}字/分に 下げて、しっかり 読もう。`:"あと 少し。同じ 速さで もう一度。"; }
   rememberText(t); save(); finishSession("step"); addXp(20+ok*6); sfx(up?"levelup":"finish"); if(up) confetti(50); plTop().innerHTML=quitBtn;
-  plBody().innerHTML=`<div class="res">${ok===m?hanamaru():""}${nazoResult(t,guess,ok,m)}<p class="say">${UI(`${m}問中 ${ok}問 せいかい。${msg}`)}</p>${ladderHtml()}<div class="btns"><button class="big-btn" onclick="chooseNazo()">${UI("つぎの なぞ")}</button><button class="big-btn ghost" onclick="showScreen('screen-home')">ホームへ</button></div></div>`;
+  plBody().innerHTML=`<div class="res">${ok===m?hanamaru():""}${nazoResult(t,guess,ok,m)}<p class="say">${UI(`${m}問中 ${ok}問 せいかい。${msg}`)}</p>${free?"":`<div class="dots3">${UI(STAGES[L.n].n)}　${Array.from({length:STEP_GOAL},(_,k)=>`<i class="${k<L.ok?"ok":""}"></i>`).join("")}</div>`}${afterBtns("chooseNazo()","ほかの なぞ")}</div>`;
 }
-function ladderHtml(){ const L=stepState(); return `<ol class="ladder">${STAGES.map((s,i)=>`<li class="${i<L.n?"ok":i===L.n?"now":""}"><button onclick="startStep(${i})" ${i>L.n?"disabled":""}><b>${UI(s.n)}</b><small>${i<L.n?"クリア":i===L.n?Array.from({length:STEP_GOAL},(_,k)=>k<L.ok?"●":"○").join(""):UI("まだ")}</small></button></li>`).join("")}</ol>`; }
 Object.assign(window,{startStep});
 /* =====================================================
    事件ファイル：証言と 現場メモの ムジュンを 見つける
@@ -3446,15 +3392,10 @@ function startCase(i){
       $("cs-msg").innerHTML=CU(near?"その 証言は あやしい。合わない メモは どれ？":miss>=3?`ヒント：${c.w[who][0]}の 話を、メモと くらべよう。`:"その 2つは ムジュンしていない。ほかを さがそう。"); };
     const solved=()=>{ lockButtons(plBody()); if(tk!==playToken) return; document.querySelectorAll(".ev.on").forEach(e=>e.insertAdjacentHTML("beforeend",RED_O)); sfx("levelup"); if(!replay){ S.cases={n:i+1,day:isoToday()}; save(); }
       later(()=>{ if(!replay){ finishSession("case"); addXp(Math.max(20,50-miss*5)); } confetti(40); const nx=CASES[i+1];
-        plBody().innerHTML=`<div class="res">${miss===0?hanamaru():""}<p class="pl-ask">${CU(c.y)}</p><p class="case-in">${CU(c.e)}</p>${slotsHtml(i+1)}<p class="say">${nx?CU(`つぎの 事件「${nx.t}」`)+(replay?"":CU("　あした ひらきます")):CU("事件ファイル、ぜんぶ 解決！")}</p><div class="btns"><button class="big-btn" onclick="showScreen('screen-home')">ホームへ</button></div></div>`; window.scrollTo(0,0); },1100); };
+        plBody().innerHTML=`<div class="res">${miss===0?hanamaru():""}<p class="pl-ask">${CU(c.y)}</p><p class="case-in">${CU(c.e)}</p>${slotsHtml(i+1)}<p class="say">${nx?CU(`つぎの 事件「${nx.t}」`)+(replay?"":CU("　あした ひらきます")):CU("事件ファイル、ぜんぶ 解決！")}</p>${afterBtns(`startCase(${i})`,"もう一度 読む")}</div>`; window.scrollTo(0,0); },1100); };
   };
 }
 const slotsHtml=n=>`<div class="slots" aria-label="集めた文字">${CASES.slice(0,9).map((c,i)=>`<span class="${i<n?"got":""}">${i<n?c.k:"？"}</span>`).join("")}</div>`;
-function caseHome(){
-  const n=caseNo(), c=CASES[n];
-  return `<div class="case-home"><div><p class="case-ttl">${c?CU(`${n+1}. ${c.t}`):CU("ぜんぶ 解決しました")}</p><p class="case-lead">${c?CU(caseToday()?"つづきは あした ひらきます。":c.in):CU("カードの なぞは とけました。")}</p>${c&&!caseToday()?`<button class="big-btn violet" onclick="startCase(${n})">${CU(caseReady()?"調べる":"なぞと ゲームの あとに")}</button>`:""}</div><div>${slotsHtml(n)}${n?`<div class="case-old">${CASES.slice(0,n).map((x,i)=>`<button onclick="startCase(${i})">${CU(`${i+1}. ${x.t}`)}</button>`).join("")}</div>`:""}</div></div>`;
-}
-
 /* =====================================================
    なぞ：気になる問いを えらび、よそうしてから 読む → 謎ずかん
 ===================================================== */
@@ -3469,7 +3410,9 @@ function rollNazo(){ const pool=nazoPool(), old=S.plan.picks||[]; let c=shuffle(
   S.plan.picks=out.map(nazoKey); S.plan.lv=S.level; save(); }
 function nazoCards(){ if(!S.plan.picks||S.plan.lv!==S.level||S.plan.picks.some(k=>!nazoRaw(k))) rollNazo();
   return `<div class="nazo3">${S.plan.picks.map((k,i)=>`<button class="nazo n${i}" onclick="openNazo(${i})"><span>${nazoQ(textOf(nazoRaw(k)))}</span></button>`).join("")}</div>`; }
-window.openNazo=i=>{ const k=S.plan.picks[i]; sfx("tap"); startStep(null,nazoRaw(k)); };
+function todayNazo(){ if(!S.plan.picks||S.plan.lv!==S.level||S.plan.picks.some(k=>!nazoRaw(k))) rollNazo(); return nazoRaw(S.plan.picks[(S.plan.pi||0)%3]); }
+window.openNazo=i=>{ sfx("tap"); startStep(null,i==null?todayNazo():nazoRaw(S.plan.picks[i])); };
+window.otherNazo=()=>{ sfx("tap"); S.plan.pi=(S.plan.pi||0)+1; if(S.plan.pi>2){ S.plan.pi=0; rollNazo(); } save(); renderToday(); };
 window.moreNazo=()=>{ rollNazo(); sfx("tap"); const e=$("nazo-area"); if(e) e.innerHTML=nazoCards(); };
 function chooseNazo(){ openPlay(); plTop().innerHTML=quitBtn; ensureDaily(); rollNazo(); plBody().innerHTML=`<p class="pl-ask">${UI("どれが 気になる？")}</p><div id="nazo-area">${nazoCards()}</div><button class="link" onclick="moreNazo()">${UI("ほかの なぞを 見る")}</button>`; }
 /* パッと見て、答えを よそうする。当たりはずれは 読むまで ひみつ */
@@ -3487,12 +3430,137 @@ function nazoResult(t,guess,ok,m){ // 8割以上分かったら ずかんに入�
   return `<div class="solved"><p>${nazoQ(t)}</p><b>${deco(plainText(q.c[0]),t)}</b><small>${UI(guess===0?"よそう、当たり！":"よそうと ちがったね。")}　${UI(fresh?`謎ずかん ${zukanCount()} / ${nazoPool().length}`:good?"":"8わり 分かると ずかんに 入ります")}</small></div>`;
 }
 const zukanCount=()=>nazoPool().filter(t=>S.zukan[nazoKey(t)]).length;
-function startZukan(){
-  openPlay(); plTop().innerHTML=quitBtn; const pool=nazoPool(), gs=[...new Set(pool.map(t=>t.genre||"いろいろ"))];
-  plBody().style.justifyContent=""; plBody().innerHTML=`<div class="zukan"><p class="pl-ask">${UI("謎ずかん")}　${zukanCount()} / ${pool.length}</p>${gs.map(g=>{ const ts=pool.filter(t=>(t.genre||"いろいろ")===g), d=ts.filter(t=>S.zukan[nazoKey(t)]).length; return `<details ${d?"open":""}><summary>${UI(g)}<small>${d} / ${ts.length}</small></summary><div class="zk">${ts.map(t=>{ const x=textOf(t), got=S.zukan[nazoKey(t)], gold=got&&S.srs.some(s=>s.lv===S.level&&s.k===plainText(t.title)&&s.step>=2); return `<button class="${got?"got":""} ${gold?"gold":""}" data-k="${pool.indexOf(t)}"><span>${nazoQ(x)}</span>${got?`<b>${deco(plainText(t.quiz[nazoIdx(t)].c[0]),x)}</b>`:""}</button>`; }).join("")}</div></details>`; }).join("")}</div>`;
-  plBody().querySelectorAll(".zk button").forEach(b=>b.onclick=()=>{ sfx("tap"); startStep(null,pool[+b.dataset.k]); }); window.scrollTo(0,0);
+Object.assign(window,{startCase,chooseNazo});
+/* =====================================================
+   ホーム：開いたら「きょうやること」が1つだけ見える
+   ほかの機能は れんしゅう・ずかん・きろく のタブに置く
+===================================================== */
+let homeTab="today", pracSeg="shikake", zkSeg="nazo";
+const cLine="#b8c3ee", cMark="#ffd43b", cRed="#ff4a2e", cInk="#3346d3";
+const svg=(b)=>`<svg class="ic" viewBox="0 0 96 64" aria-hidden="true">${b}</svg>`;
+const br=(x,y,w,c,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h||8}" rx="${(h||8)/2}" fill="${c||cLine}"/>`;
+const four=(cs)=>[80,68,80,52].map((w,i)=>br(8,6+i*15,w,cs[i])).join("");
+const night=b=>`<rect width="96" height="64" rx="12" fill="#27306b"/>${b}`;
+const word=(x,y)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">語</text>`;
+const ICON={
+ dot:svg(br(8,6,80)+br(8,28,80)+br(8,50,80)+[[28,21],[28,43],[68,43]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3" fill="${cLine}"/>`).join("")+`<circle cx="68" cy="21" r="6" fill="${cRed}"/>`),
+ area:svg([0,1,2,3].map(i=>br(8,6+i*15,36)+br(52,6+i*15,36,i<2?cMark:cLine)).join("")),
+ vanish:svg([0,1].map(i=>`<rect x="9" y="${7+i*15}" width="${78-i*12}" height="6" rx="3" fill="none" stroke="${cLine}" stroke-width="1.6" stroke-dasharray="3 4"/>`).join("")+br(8,36,80,cInk)+br(8,51,52,cInk)),
+ chunk:svg(br(8,6,80)+br(8,21,22)+br(35,21,30,cMark)+br(70,21,18)+br(8,36,80)+br(8,51,52)),
+ line:svg(four([,cMark])), block:svg(four([,cMark,cMark])),
+ page:svg(`<rect x="26" y="3" width="44" height="58" rx="7" fill="${cMark}"/>`+[0,1,2,3].map(i=>br(34,13+i*11,i===3?16:28,"#fff",6)).join("")),
+ 1:svg(night(br(22,28,52,"#fff"))), 3:svg(night([0,1,2].map(i=>br(20,14+i*14,i===1?44:56,"#fff")).join(""))), 5:svg(night([0,1,2,3,4].map(i=>br(20,8+i*10.4,i%2?44:56,"#fff",6)).join(""))),
+ center:svg(night(word(48,41))), slide:svg(night(word(32,41)+`<path d="M86 32H58m9-9-9 9 9 9" fill="none" stroke="${cMark}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`)), rise:svg(night(word(34,41)+`<path d="M70 50V16m-10 10 10-10 10 10" fill="none" stroke="${cMark}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`)),
+ magire:svg(br(10,5,66)+br(10,20,58)+br(14,36,56,cInk)+`<rect x="5" y="30.5" width="76" height="19" rx="9.5" fill="none" stroke="${cRed}" stroke-width="3.5"/>`+br(10,55,66)),
+ tsunagi:svg(br(8,8,80)+`<rect x="8" y="23" width="44" height="19" rx="6" fill="${cMark}"/>`+br(58,29,30)+br(8,49,64)),
+ shiji:svg(`<rect x="8" y="6" width="34" height="16" rx="6" fill="${cMark}"/>`+br(48,10,40)+`<rect x="8" y="42" width="24" height="16" rx="6" fill="none" stroke="${cInk}" stroke-width="3"/>`+br(38,46,50)+`<path d="M20 38V27m-5 5 5-5 5 5" fill="none" stroke="${cInk}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`),
+ sagashi:svg(four([])+br(40,21,26,cMark)+`<circle cx="53" cy="25" r="18" fill="none" stroke="${cInk}" stroke-width="4"/><path d="m66 38 14 14" stroke="${cInk}" stroke-width="6" stroke-linecap="round"/>`),
+ eye:svg(`<path d="M10 32c20-26 56-26 76 0-20 26-56 26-76 0z" fill="none" stroke="${cInk}" stroke-width="4"/><circle cx="48" cy="32" r="10" fill="${cInk}"/>`),
+ schulte:svg([0,1,2].flatMap(r=>[0,1,2].map(c=>`<rect x="${20+c*20}" y="${3+r*20}" width="17" height="17" rx="4" fill="${r===1&&c===2?cMark:cLine}"/>`)).join("")),
+ photo:svg(`<rect x="14" y="14" width="68" height="44" rx="9" fill="${cLine}"/><rect x="36" y="6" width="24" height="12" rx="4" fill="${cLine}"/><circle cx="48" cy="36" r="13" fill="#fff"/><circle cx="48" cy="36" r="7" fill="${cInk}"/>`),
+ calc:svg(`<path d="M12 32h24M24 20v24M60 22l20 20M80 22 60 42" stroke="${cInk}" stroke-width="6" stroke-linecap="round"/>`),
+ anzan:svg(night(`<text x="48" y="42" text-anchor="middle" font-size="28" font-weight="800" fill="#fff">27</text>`)),
+ numline:svg(`<path d="M8 42h80M8 34v16M88 34v16" stroke="${cLine}" stroke-width="5" stroke-linecap="round"/><path d="M58 34 48 16h20z" fill="${cRed}"/>`)};
+/* 縦書きの1ページを、赤い点が進んでいく図。moving=trueのときだけ動く（最初の画面と使い方だけ） */
+function pageArt(moving){
+  let b=""; for(let c=0;c<6;c++) for(let r=0;r<2;r++){ const k=c*2+r, x=262-c*44, y=38+r*106, h=c===5&&r?54:96, now=k===4;
+    b+=`<rect class="sg" style="--k:${k}" x="${x}" y="${y}" width="16" height="${h}" rx="8" fill="${moving?"#d5dcf6":k<4?"#8f9ee6":now?cMark:"#d5dcf6"}"/><circle class="dt" style="--k:${k}" cx="${x-13}" cy="${y+h/2}" r="8" fill="${cRed}" opacity="${!moving&&now?1:0}"/>`; }
+  return `<svg class="page-art ${moving?"moving":""}" viewBox="0 0 320 280" aria-hidden="true"><rect x="8" y="8" width="304" height="264" rx="22" fill="#fff"/>${b}</svg>`;
 }
-Object.assign(window,{startCase,chooseNazo,startZukan});
+const DRILLS=[
+ {id:"dot",mode:"step",stage:1,name:"点の リズム",sub:"点を 追って 読む"},{id:"area",mode:"step",stage:3,name:"エリア読み",sub:"かたまりで 見る"},
+ {id:"vanish",mode:"pace",name:"きえていく",sub:"読んだ 行が 消える"},{id:"chunk",mode:"pace",name:"まとまり",sub:"ことばごとに 光る"},{id:"line",mode:"pace",name:"1行なぞり",sub:"1行ずつ 光る"},{id:"block",mode:"pace",name:"ブロック",sub:"2〜3行ずつ 光る"},{id:"page",mode:"pace",name:"ページフラッシュ",sub:"1ページを 数秒だけ"},
+ {id:"1",mode:"chunk",name:"1行フラッシュ",sub:"1行ずつ 出る"},{id:"3",mode:"chunk",name:"3行フラッシュ",sub:"3行ずつ 出る"},{id:"5",mode:"chunk",name:"5行フラッシュ",sub:"5行ずつ 出る"},
+ {id:"center",mode:"flash",name:"単語フラッシュ",sub:"まんなかに 出る"},{id:"slide",mode:"flash",name:"ながれる単語",sub:"横に 流れる"},{id:"rise",mode:"flash",name:"のぼる単語",sub:"下から 上がる"}];
+function startDrill(id){
+  const d=DRILLS.find(x=>x.id===id); sfx("tap");
+  if(d.mode==="step") return startStep(d.stage);
+  if(d.mode==="pace") S.pacePrefs.pattern=id; else if(d.mode==="chunk") S.chunkLines=+id; else S.flashStyle=id;
+  save(); showScreen("screen-"+d.mode); prepMode(d.mode); $("btn-"+d.mode+"-start").click();
+}
+window.homeSpeed=v=>{ const c=Math.max(100,Math.min(2000,S.paceCpm[S.level]+v)); S.paceCpm[S.level]=c; S.chunkCpm[S.level]=c; save(); sfx("tap"); $("spd-n").textContent=c; };
+
+/* ---------- タブ ---------- */
+function go(tab){ sfx("tap"); if(tab==="rec") return showScreen("screen-progress"); homeTab=tab; showScreen("screen-home"); }
+function markTab(){ const cur=currentScreen==="screen-progress"?"rec":currentScreen==="screen-home"?homeTab:"prac"; document.querySelectorAll("#tabs button").forEach(b=>{ if(b.dataset.t===cur) b.setAttribute("aria-current","page"); else b.removeAttribute("aria-current"); }); }
+const segHtml=(items,cur,fn)=>`<div class="seg2" role="tablist">${items.map(([k,n])=>`<button role="tab" aria-selected="${k===cur}" onclick="${fn}('${k}')">${UI(n)}</button>`).join("")}</div>`;
+window.setPrac=k=>{ pracSeg=k; sfx("tap"); renderPrac(); }; window.setZk=k=>{ zkSeg=k; sfx("tap"); renderZukan(); };
+const tile=(ic,name,sub,go)=>`<button class="tile" onclick="${go}"><span class="ti">${ICON[ic]||""}</span><b>${UI(name)}</b>${sub?`<small>${UI(sub)}</small>`:""}</button>`;
+
+/* ---------- きょう ---------- */
+const todayGame=()=>GAMES[dayGap("2026-01-01",isoToday())%GAMES.length];
+function planSteps(){ // どのしかけ・ゲームをやっても、その段は「できた」になる
+  const g=todayGame(), i=caseToday()?caseNo()-1:caseNo(), c=CASES[i];
+  const p=[{k:"drill",name:"なぞ",min:"3分",go:"openNazo()"},{k:"game",name:"ゲーム",min:"1分",go:`startGame('${g.id}')`},c?{k:"read",name:"じけん",min:"3分",go:`startCase(${i})`}:{k:"read",name:"読む",min:"3分",go:"startOne()"}];
+  if(srsDue().length||S.plan.done.includes("review")) p.push({k:"review",name:"ふくしゅう",min:"1分",go:"startReview()"});
+  return p;
+}
+const nextStep=()=>{ ensureDaily(); return planSteps().find(p=>!S.plan.done.includes(p.k)); };
+function heroOf(p){
+  if(!p){ const c=CASES[caseNo()]; return {kick:"きょうの ぶんは おわり",t:UI("はなまる！"),s:c?`あしたの じけんは「${c.t}」。`:"また あした、なぞを ときに きてね。",b:"もう1つ なぞを とく",go:"chooseNazo()",ghost:1,a:`<div class="hm">${hanamaru()}</div>`}; }
+  if(p.k==="drill"){ const t=textOf(todayNazo()); return {kick:"きょうの なぞ",t:nazoQ(t),s:"答えを よそうして、赤い点を 追って 読もう。",b:"読んで とく",go:p.go,link:`<button class="link" onclick="otherNazo()">${UI("ほかの なぞに する")}</button>`,a:pageArt()}; }
+  if(p.k==="game"){ const g=todayGame(); return {kick:"1分ゲーム",t:UI(g.name),s:g.ask,b:"はじめる",go:p.go,a:`<div class="big-ic">${ICON[g.id]}</div>`}; }
+  if(p.k==="review") return {kick:"ふくしゅう",t:UI("おぼえてるかな？"),s:"前に 読んだ 文章から、少しだけ 聞きます。",b:"はじめる",go:p.go,a:pageArt()};
+  const c=CASES[caseNo()]; if(!c) return {kick:"さいごに",t:UI("1本 読もう"),s:"自分の 速さで 読んで、思い出そう。",b:"はじめる",go:p.go,a:pageArt()};
+  return {kick:`じけんファイル ${caseNo()+1}`,t:CU(c.t),s:c.in,cu:1,b:"しらべる",go:p.go,a:slotsHtml(caseNo())};
+}
+function weekHtml(){
+  const t=isoToday(), [y,m,d]=t.split("-").map(Number), w=new Date(y,m-1,d).getDay();
+  return `<div class="week">${["日","月","火","水","木","金","土"].map((n,i)=>{ const iso=addDays(t,i-w), s=S.stamps[iso]; return `<span class="${i===w?"now":""}"><em>${n}</em><i class="${s>=3?"full":s?"some":""}" ${s?`aria-label="${s>=3?"はなまる":"れんしゅうした"}"`:""}>${s>=3?hanamaru():""}</i></span>`; }).join("")}</div>`;
+}
+function renderToday(){
+  const ps=planSteps(), done=S.plan.done, next=nextStep(), h=heroOf(next), L=stepState(), ms=measuresOf(), f=ms[0], l=ms[ms.length-1], len=plainText(h.t).length;
+  $("tab-today").innerHTML=`<div class="hero2"><div class="hero-t"><p class="kick">${UI(h.kick)}</p><h1 class="${len>24?"s":len>14?"m":""}">${h.t}</h1><p class="sub">${h.cu?CU(h.s):UI(h.s)}</p><button class="big-btn go ${h.ghost?"ghost":""}" onclick="${h.go}">${UI(h.b)}</button>${h.link||""}</div><div class="hero-a">${h.a}</div></div>
+  <ol class="path" aria-label="きょうの ながれ">${ps.map((p,i)=>{ const ok=done.includes(p.k); return `<li class="${ok?"ok":next&&p.k===next.k?"now":""}"><i>${ok?`<svg viewBox="0 0 24 24" aria-label="できた"><path d="m5 13 5 5 9-11" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`:i+1}</i><b>${UI(p.name)}</b><small>${ok?"できた":p.min}</small></li>`; }).join("")}<li class="goal ${next?"":"ok"}"><i>${hanamaru()}</i><b>はなまる</b></li></ol>
+  <div class="grow"><div><h3>${UI("読む 速さ")}</h3>${l?`<p class="n">${l.cpm}<small>${UI("字/分")}</small></p><p class="d">${ms.length>1?UI(`さいしょは ${f.cpm}字/分`):UI("ここが スタート")}</p>`:`<p class="d">${UI("まだ はかっていません")}</p>`}${testDue()?`<button class="mini" onclick="startTest()">${UI(l?"もう一度 はかる":"はかってみる")}（5分）</button>`:""}</div>
+  <div><h3>${UI("ひと目で 見る はば")}</h3><p class="n">${L.n+1}<small>/ ${STAGES.length} だん</small></p><div class="ticks">${STAGES.map((s,i)=>`<i class="${i<L.n?"ok":i===L.n?"now":""}"></i>`).join("")}</div><p class="d">${UI(STAGES[L.n].s)}</p></div>
+  <div><h3>${UI("今週")}</h3>${weekHtml()}</div></div>`;
+}
+/* ---------- れんしゅう ---------- */
+function ladderHtml(){ const L=stepState(); return `<ol class="ladder">${STAGES.map((s,i)=>`<li class="${i<L.n?"ok":i===L.n?"now":""}"><button onclick="startStep(${i})" ${i>L.n?"disabled":""}><i>${i+1}</i><b>${UI(s.n)}</b></button></li>`).join("")}</ol>`; }
+function renderPrac(){
+  const seg=[["shikake","しかけで 読む"],["game","ゲーム"],["long","じっくり 読む"],["math","算数"]].filter(x=>x[0]!=="math"||MODES.some(m=>["calc","anzan","numline"].includes(m.id)&&(!m.midOnly||S.level==="mid")));
+  if(!seg.some(x=>x[0]===pracSeg)) pracSeg="shikake";
+  const old=ids=>ids.map(i=>MODES.find(m=>m.id===i)).filter(m=>m&&(!m.midOnly||S.level==="mid")).map(m=>tile(m.id,plainText(m.name),"",`sfx('tap');showScreen('${m.screen}');prepMode('${m.id}')`)).join("");
+  const tiles=ms=>DRILLS.filter(d=>ms.includes(d.mode)).map(d=>tile(d.id,d.name,d.sub,`startDrill('${d.id}')`)).join("");
+  let b="";
+  if(pracSeg==="shikake") b=`<h2>${UI("ひと目で 見る はば")}</h2><p class="d">${UI("8わり 分かった 回が 3つで、つぎの だんへ。")}</p>${ladderHtml()}
+   <div class="h-row"><h2>${UI("文章を 追う")}</h2><div class="spd"><button onclick="homeSpeed(-50)" aria-label="ゆっくり">−</button><b id="spd-n">${S.paceCpm[S.level]}</b><span>${UI("字/分")}</span><button onclick="homeSpeed(50)" aria-label="はやく">＋</button></div></div><div class="tiles">${tiles(["step","pace"])}</div>
+   <h2>${UI("パッと 見る")}</h2><div class="tiles">${tiles(["chunk","flash"])}</div><h2>${UI("目の じゅんび運動")}</h2><div class="tiles">${old(["eye","schulte","photo"])}</div>`;
+  if(pracSeg==="game") b=`<div class="tiles big">${GAMES.map(g=>{ const r=S.game[g.id]; return tile(g.id,g.name,r&&r.best?`さいこう ${r.best}点`:g.skill,`startGame('${g.id}')`); }).join("")}</div>`;
+  if(pracSeg==="math") b=`<div class="tiles big">${old(["calc","anzan","numline"])}</div>`;
+  if(pracSeg==="long") b=`<div class="rows2"><button onclick="startCourse()"><b>じっくりコース</b><small>${UI("読む・思い出す・速く 読み直す　約10分")}</small></button><button onclick="startOne()"><b>${UI("1本 読む")}</b><small>${UI("自分の 速さで 読む　約3分")}</small></button><button onclick="startTest()"><b>${UI("実力テスト")}</b><small>${UI("自分の 速さを はかる　約5分")}</small></button></div>
+   <h2>${UI("名作の 原文")}</h2>${DOJO.filter(w=>w.lv.includes(S.level)).map(w=>`<div class="work2"><h3>${UI(w.title)}<small>${w.author}</small></h3><div>${w.parts.map((p,k)=>{ const d=S.dojo[w.id+"."+k]; return `<button class="${d?"done":""}" onclick="startDojo('${w.id}',${k})">${UI(p.name)}<small>${d?"クリア":p.chars+"字"}</small></button>`; }).join("")}</div></div>`).join("")}`;
+  $("tab-prac").innerHTML=segHtml(seg,pracSeg,"setPrac")+b;
+}
+/* ---------- ずかん ---------- */
+function renderZukan(){
+  let b=""; const pool=nazoPool(), have=zukanCount();
+  if(zkSeg==="nazo"){ const gs=[...new Set(pool.map(t=>t.genre||"いろいろ"))].map(g=>{ const ts=pool.filter(t=>(t.genre||"いろいろ")===g); return {g,ts,d:ts.filter(t=>S.zukan[nazoKey(t)]).length}; }).sort((a,b)=>b.d-a.d);
+    b=`<div class="zk-top"><p class="n">${have}<small>/ ${pool.length} の なぞを といた</small></p><div class="meter"><i style="width:${have/pool.length*100}%"></i></div></div><div class="zukan">${gs.map(({g,ts,d},i)=>`<details ${i===0?"open":""}><summary>${UI(g)}<small>${d} / ${ts.length}</small></summary><div class="zk">${ts.map(t=>{ const x=textOf(t), got=S.zukan[nazoKey(t)], gold=got&&S.srs.some(s=>s.lv===S.level&&s.k===plainText(t.title)&&s.step>=2); return `<button class="${got?"got":""} ${gold?"gold":""}" data-k="${pool.indexOf(t)}"><span>${nazoQ(x)}</span>${got?`<b>${deco(plainText(t.quiz[nazoIdx(t)].c[0]),x)}</b>`:""}</button>`; }).join("")}</div></details>`).join("")}</div>`; }
+  else { const n=caseNo(), lock=caseToday()?"あした ひらく":"なぞと ゲームの あとに ひらく";
+    b=`<div class="zk-top"><p class="n">${n}<small>/ ${CASES.length} かいけつ</small></p>${slotsHtml(n)}</div><div class="cases">${CASES.map((c,i)=>i<n?`<button onclick="startCase(${i})"><i>${i+1}</i><b>${CU(c.t)}</b><small>もう一度 読む</small></button>`:i===n?`<button class="now" onclick="startCase(${i})"><i>${i+1}</i><b>${CU(c.t)}</b><small>${caseReady()?"しらべる":lock}</small></button>`:`<div><i>${i+1}</i><b>？</b></div>`).join("")}</div>`; }
+  $("tab-zukan").innerHTML=segHtml([["nazo","なぞ"],["case","じけん"]],zkSeg,"setZk")+b;
+  $("tab-zukan").querySelectorAll(".zk button").forEach(x=>x.onclick=()=>{ sfx("tap"); startStep(null,pool[+x.dataset.k]); });
+}
+function renderHome(){
+  ensureDaily(); ["today","prac","zukan"].forEach(k=>$("tab-"+k).hidden=k!==homeTab); markTab();
+  ({today:renderToday,prac:renderPrac,zukan:renderZukan})[homeTab]();
+}
+/* ---------- 終わったあとのボタン：きょうの練習中は「つぎ」へ続く ---------- */
+function afterBtns(again, label){
+  const more=`<button class="big-btn ${homeTab==="today"?"ghost":""}" onclick="${again}">${UI(label||"もう1回")}</button>`, home=`<button class="big-btn ghost" onclick="showScreen('screen-home')">${homeTab==="today"?"ホームへ":"もどる"}</button>`;
+  if(homeTab!=="today") return `<div class="btns">${more}${home}</div>`;
+  const n=nextStep(); return `<div class="btns"><button class="big-btn" onclick="${n&&n.k!=="drill"?n.go:"showScreen('screen-home')"}">${n?UI(`つぎは ${n.name}`):"きょうは はなまる！"}</button>${n?home:more}</div>`;
+}
+/* はじめてのときだけ、やり方を1まい見せる */
+function coach(kind, next){
+  if(S.seen[kind]) return next(); const dot=kind==="dot", tk=playToken;
+  plBody().innerHTML=`<div class="coach"><div>${dot?pageArt(true):`<div class="big-ic">${ICON.area}</div>`}</div><div><h2>${UI(dot?"赤い点を 目で 追おう":"光った ところを ひと目で 見よう")}</h2><p>${UI(dot?"点の まわりの 字を、まとめて 見ます。声には 出しません。":"1字ずつ 読まずに、かたまりの まま 見ます。")}</p><p>${UI("速すぎたら「おそく」を おしてね。")}</p><button class="big-btn" id="co-go">${UI("やってみる")}</button></div></div>`;
+  $("co-go").onclick=()=>{ if(tk!==playToken) return; S.seen[kind]=1; save(); sfx("tap"); next(); };
+}
+Object.assign(window,{startDrill,startOne,go});
+
 
 /* ---------------- 初期化 ---------------- */
 function init(){
