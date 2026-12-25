@@ -575,10 +575,9 @@ button,input,select{font-family:inherit;}
 .week{display:flex; justify-content:space-between; margin-top:10px;} .week span{text-align:center;} .week em{display:block; font-style:normal; font-size:14px; font-weight:800; color:var(--ink-soft); margin-bottom:6px;} .week .now em{color:var(--ultra);} .week i{display:block; width:34px; height:34px; border-radius:50%; background:#eef1fb; position:relative;} .week .now i{box-shadow:inset 0 0 0 3px var(--ultra);} .week .some{background:#ffc9bf;} .week .full{background:none; box-shadow:none!important;} .week .hanamaru{width:40px; height:40px; position:absolute; left:-3px; top:-3px; margin:0;}
 /* れんしゅう・ずかん */
 .seg2{display:flex; gap:4px; background:var(--tint); padding:5px; border-radius:18px; margin:6px 0 8px; width:fit-content; max-width:100%;} .seg2 button{border:none; background:none; min-height:46px; padding:0 22px; border-radius:14px; font-size:16px; font-weight:800; color:var(--ink-soft); cursor:pointer; line-height:1.4;} .seg2 [aria-selected=true]{background:#fff; color:var(--ultra); box-shadow:0 1px 4px rgba(27,44,232,.14);}
-#screen-home h2{font-size:22px; font-weight:800; margin:34px 0 10px;} #screen-home h2+.d{margin:-6px 0 14px;} .h-row{display:flex; justify-content:space-between; align-items:flex-end; gap:12px; flex-wrap:wrap;}
+#screen-home h2{font-size:22px; font-weight:800; margin:34px 0 10px;} #screen-home h2+.d{margin:-6px 0 14px;}
 .tiles{display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:22px 16px;} .tiles.big{grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); margin-top:22px;} .tile{border:none; background:none; padding:0 0 6px; text-align:left; cursor:pointer; color:var(--ink); border-radius:20px;} .tile b,.tile small{display:block; padding:0 4px; line-height:1.6;} .tile b{font-size:17px; font-weight:800;} .tile small{font-size:14px; font-weight:700; color:var(--ink-soft);}
 .ladder{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(8,1fr); gap:8px;} .ladder button{width:100%; border:none; background:none; padding:4px 0; cursor:pointer; color:var(--ink);} .ladder i{display:flex; align-items:center; justify-content:center; width:52px; height:52px; margin:0 auto 6px; border-radius:50%; background:#e9edfb; color:#6d77a3; font-style:normal; font-weight:800; font-size:20px;} .ladder b{font-size:15px; font-weight:800;} .ladder .ok i{background:var(--ultra); color:#fff;} .ladder .now i{background:var(--marker); color:var(--ink);} .ladder button:disabled{cursor:default; color:var(--ink-soft);}
-.spd{display:flex; align-items:center; gap:8px; font-weight:800; font-size:15px; margin-bottom:10px;} .spd b{font-size:22px; min-width:2.4em; text-align:center;} .spd button{width:44px; height:44px; border:none; border-radius:14px; background:var(--tint); font-size:22px; font-weight:800; color:var(--ultra); cursor:pointer;}
 .rows2{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:22px;} .rows2 button,.cases>*{border:none; background:#f4f6fe; border-radius:20px; padding:18px 20px; text-align:left; color:var(--ink); cursor:pointer;} .rows2 button:hover,.cases button:hover{background:#e3e9ff;} .rows2 b,.rows2 small{display:block; line-height:1.7;} .rows2 b{font-size:19px; font-weight:800;} .rows2 small{font-size:14px; font-weight:700; color:var(--ink-soft);}
 .work2{display:grid; grid-template-columns:230px 1fr; gap:14px; align-items:center; padding:14px 0; border-top:2px solid #f0f3fd;} .work2 h3{margin:0; font-size:18px; font-weight:800;} .work2 h3 small{display:block; font-size:14px; color:var(--ink-soft);} .work2>div{display:flex; gap:8px; flex-wrap:wrap;} .work2 button{border:none; border-radius:14px; background:var(--tint); color:var(--ink); min-height:54px; padding:6px 18px; font-size:16px; font-weight:800; cursor:pointer;} .work2 button small{display:block; font-size:13px; color:var(--ink-soft);} .work2 .done{background:var(--marker);}
 .zk-top{margin:18px 0 20px;} .zk-top .slots{justify-content:flex-start;} .meter{height:12px; border-radius:6px; background:#e9edfb; overflow:hidden; max-width:520px; margin-top:6px;} .meter i{display:block; height:100%; border-radius:6px; background:var(--ultra);}
@@ -652,6 +651,17 @@ ruby{ruby-align:center;}
 .pv:is(.play,.tile:hover *).mv i{animation:pvX 2.4s linear infinite both;} .pv:is(.play,.tile:hover *).y i{animation-name:pvY;} .pv:is(.play,.tile:hover *).mv i+i{animation:none; opacity:0;}
 @media (prefers-reduced-motion:reduce){.pv *{animation:none!important;}}
 .tile{align-self:start;}
+/* 始める前の画面と、練習中の速さボタン */
+.speed-panel{gap:14px; margin:0;} .speed-panel .spd-btn,.runbar button{width:auto; min-width:92px; height:56px; padding:0 18px; border:none; border-radius:16px; background:var(--tint); color:var(--ultra); font-size:18px; font-weight:800; box-shadow:none; cursor:pointer;} .speed-panel .spd-btn:hover{background:#dfe6ff;} .speed-value{font-weight:800; min-width:120px; line-height:1.4;} .speed-value b{display:block; font-size:38px; color:var(--ink);}
+.setup .mode-sub,.setup .card,.setup #flash-style-seg,.setup .stage:not(.fs),.setup .read-pane:not(.fs),.screen:not(.setup) .su-pv{display:none!important;}
+.screen.setup.active{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); column-gap:clamp(28px,5vw,72px); row-gap:22px; align-content:start; max-width:1100px; margin:0 auto; padding-top:12px;} .setup>*{grid-column:2; min-width:0;} .setup>.back-btn,.setup>.mode-title{grid-column:1/-1; margin:0; justify-self:start; text-align:left;} .setup>.su-pv{grid-column:1; grid-row:3/span 4;} .setup .pv{margin:0; border-radius:24px;}
+.setup .mode-title{font-size:32px; font-weight:800;} .setup .mode-title small{display:block; font-size:17px; font-weight:700; color:var(--ink-soft);} .setup .seg{margin:0; flex-direction:column;} .setup .seg button{width:100%;} .seg button{border-color:var(--edge); border-radius:14px; font-weight:800;} .seg button.on{border-color:var(--ultra); background:var(--tint); color:var(--ultra);} .setup .big-btn{margin:0;} .setup #flash-quiz:empty,.setup #pace-quiz:empty{display:none;}
+.runbar{display:none;} .fs~.runbar{display:flex; align-items:center; gap:10px; position:fixed; z-index:96; left:50%; bottom:calc(22px + env(safe-area-inset-bottom)); transform:translateX(-50%); background:#fff; border-radius:22px; padding:8px; box-shadow:0 6px 26px rgba(16,20,46,.22);} .runbar b{min-width:6.2em; text-align:center; font-size:18px; font-weight:800; color:var(--ink); white-space:nowrap;} .read-pane.fs{padding-bottom:110px;}
+@media (max-width:900px){.screen.setup.active{grid-template-columns:1fr; row-gap:16px; padding-left:16px; padding-right:16px;} .setup>*,.setup>.su-pv{grid-column:1; grid-row:auto;} .setup .mode-title{font-size:26px;} .runbar button{min-width:80px; height:50px; font-size:16px;}}
+.pace-chunk{color:#9aa2c2;} .pace-chunk rt{color:#b3bad4;} .read-pane[data-p=vanish] .pace-chunk{color:var(--ink);} .read-pane[data-p=vanish] .pace-chunk rt{color:var(--ink-soft);}
+.run .seg,.run .mode-sub,.run .speed-panel,.run .small,.run:has(#flash-quiz:not(:empty),#pace-quiz:not(:empty),#calc-quiz:not(:empty)) :is(.stage,.read-pane):not(.fs){display:none!important;} .run.active{max-width:820px; margin:0 auto;}
+@media (max-width:900px){.screen.setup.active{row-gap:12px; padding-top:0;} .setup .pv{aspect-ratio:2/1;} .setup .seg{gap:6px;} .setup .seg button{min-height:44px; padding:6px 10px;} .setup>.mode-title{line-height:1.4;}}
+.run .mode-title small{display:none;}
 </style>
 </head>
 <body>
@@ -3530,9 +3540,20 @@ function startDrill(id){
   const d=DRILLS.find(x=>x.id===id); sfx("tap");
   if(d.mode==="step") return startStep(d.stage);
   if(d.mode==="pace") S.pacePrefs.pattern=id; else if(d.mode==="chunk") S.chunkLines=+id; else S.flashStyle=id;
-  save(); showScreen("screen-"+d.mode); prepMode(d.mode); $("btn-"+d.mode+"-start").click();
+  save(); showScreen("screen-"+d.mode); prepMode(d.mode);
 }
-window.homeSpeed=v=>{ const c=Math.max(100,Math.min(2000,S.paceCpm[S.level]+v)); S.paceCpm[S.level]=c; S.chunkCpm[S.level]=c; save(); sfx("tap"); $("spd-n").textContent=c; };
+/* 始める前の画面（見本・難しさ・速さ・スタート）と、練習中の速さボタン。速さは1まとまりごとに読み直されるので、途中で変えるとすぐ効く */
+const runLabel=m=>$("rb-"+m).textContent=$(m+"-speed-label").textContent.trim()+({pace:"字/分",chunk:"字/分"}[m]||"秒");
+for(const m of ["pace","chunk","flash","calc"]){
+  const sec=$("screen-"+m), dn=$(m+"-slower"), up=$(m+"-faster"); dn.innerHTML="おそく"; up.innerHTML="はやく";
+  sec.insertAdjacentHTML("beforeend",`<div class="runbar"><button type="button">おそく</button><b id="rb-${m}"></b><button type="button">はやく</button></div>`);
+  const [x,y]=sec.querySelectorAll(".runbar button"), n=m==="pace"||m==="chunk"?2:1; // 読む練習は1回で50字/分
+  x.onclick=()=>{ for(let k=0;k<n;k++) dn.click(); runLabel(m); }; y.onclick=()=>{ for(let k=0;k<n;k++) up.click(); runLabel(m); };
+  if(m!=="calc") sec.querySelector(".mode-title").insertAdjacentHTML("afterend",'<div class="su-pv"></div>');
+  $("btn-"+m+"-start").addEventListener("click",()=>{ sec.classList.remove("setup"); sec.classList.add("run"); runLabel(m); if(m==="pace") $("pace-pane").dataset.p=S.pacePrefs.pattern; });
+}
+{ const base=prepMode; prepMode=id=>{ base(id); $("screen-"+id).classList.remove("run"); const d=DRILLS.find(x=>x.mode===id&&x.id===String({pace:S.pacePrefs.pattern,chunk:S.chunkLines,flash:S.flashStyle}[id])); if(!d) return;
+  const sec=$("screen-"+id); sec.classList.add("setup"); sec.querySelector(".mode-title").innerHTML=`${UI(d.name)}<small>${UI(d.sub)}</small>`; sec.querySelector(".su-pv").innerHTML=PV[d.id].replace("pv ","pv play "); $("btn-"+id+"-start").textContent="スタート"; }; }
 
 /* ---------- タブ ---------- */
 function go(tab){ sfx("tap"); if(tab==="rec") return showScreen("screen-progress"); homeTab=tab; showScreen("screen-home"); }
@@ -3579,7 +3600,7 @@ function renderPrac(){
   const tiles=ms=>DRILLS.filter(d=>ms.includes(d.mode)).map(d=>tile(d.id,d.name,d.sub,`startDrill('${d.id}')`)).join("");
   let b="";
   if(pracSeg==="shikake") b=`<h2>${UI("ひと目で 見る はば")}</h2><p class="d">${UI("8わり 分かった 回が 3つで、つぎの だんへ。")}</p>${ladderHtml()}
-   <div class="h-row"><h2>${UI("文章を 追う")}</h2><div class="spd"><button onclick="homeSpeed(-50)" aria-label="ゆっくり">−</button><b id="spd-n">${S.paceCpm[S.level]}</b><span>${UI("字/分")}</span><button onclick="homeSpeed(50)" aria-label="はやく">＋</button></div></div><div class="tiles">${tiles(["step","pace"])}</div>
+   <h2>${UI("文章を 追う")}</h2><div class="tiles">${tiles(["step","pace"])}</div>
    <h2>${UI("パッと 見る")}</h2><div class="tiles">${tiles(["chunk","flash"])}</div><h2>${UI("目の じゅんび運動")}</h2><div class="tiles">${old(["eye","schulte","photo"])}</div>`;
   if(pracSeg==="game") b=`<div class="tiles big">${GAMES.map(g=>{ const r=S.game[g.id]; return tile(g.id,g.name,r&&r.best?`さいこう ${r.best}点`:g.skill,`startGame('${g.id}')`); }).join("")}</div>`;
   if(pracSeg==="math") b=`<div class="tiles big">${old(["calc","anzan","numline"])}</div>`;
