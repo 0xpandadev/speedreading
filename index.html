@@ -3661,10 +3661,10 @@ function planSteps(){ // どのしかけ・ゲームをやっても、その段�
   if(srsDue().length||S.plan.done.includes("review")) p.push({k:"review",name:"ふくしゅう",min:"1分",go:"startReview()"});
   return p;
 }
-const nextStep=()=>{ ensureDaily(); const d=S.plan.done, past=S.plan.skip||["drill","game","read"].some(k=>d.includes(k)); return planSteps().find(p=>!d.includes(p.k)&&!(p.k==="warm"&&past)); }; // じゅんび運動は とばしてもよい
+const nextStep=mid=>{ ensureDaily(); const d=S.plan.done, past=mid||S.plan.skip||["drill","game","read"].every(k=>d.includes(k)); return planSteps().find(p=>!d.includes(p.k)&&!(p.k==="warm"&&past)); }; // じゅんび運動は、とばすか 終えるまで いつも最初。mid=練習の とちゅう（じゅんびへは もどさない）
 function heroOf(p){
   if(!p){ const c=CASES[caseNo()]; return {kick:"きょうの ぶんは おわり",t:UI("はなまる！"),s:c?`あしたの じけんは「${c.t}」。`:"また あした、なぞを ときに きてね。",b:"もう1つ なぞを とく",go:"chooseNazo()",ghost:1,a:`<div class="hm">${hanamaru()}</div>`}; }
-  if(p.k==="warm") return {kick:"じゅんび運動　1分",t:UI("まずは 目と<br>ことばの じゅんび"),s:`このあとの なぞ：${nazoQ(textOf(todayNazo()))}`,b:"はじめる",go:p.go,link:`<button class="link" onclick="skipWarm()">${UI("とばして なぞへ")}</button>`,a:wuArt()};
+  if(p.k==="warm") return {kick:"じゅんび運動　1分",t:UI("まずは 目と<br>ことばの じゅんび"),s:S.plan.done.includes("drill")?"かるく ならしてから、つづきを しよう。":`このあとの なぞ：${nazoQ(textOf(todayNazo()))}`,b:"はじめる",go:p.go,link:`<button class="link" onclick="skipWarm()">${UI(`とばして ${(nextStep(true)||{name:"なぞ"}).name}へ`)}</button>`,a:wuArt()};
   if(p.k==="drill"){ const t=textOf(todayNazo()); return {kick:"きょうの なぞ",t:nazoQ(t),s:"答えを よそうして、赤い点を 追って 読もう。",b:"読んで とく",go:p.go,link:`<button class="link" onclick="otherNazo()">${UI("ほかの なぞに する")}</button>`,a:pageArt()}; }
   if(p.k==="game"){ const g=todayGame(); return {kick:"1分ゲーム",t:UI(g.name),s:g.ask,b:"はじめる",go:p.go,a:PV[g.id]}; }
   if(p.k==="review") return {kick:"ふくしゅう",t:UI("おぼえてるかな？"),s:"前に 読んだ 文章から、少しだけ 聞きます。",b:"はじめる",go:p.go,a:pageArt()};
@@ -3677,7 +3677,7 @@ function weekHtml(){
 }
 function renderToday(){
   const ps=planSteps(), done=S.plan.done, next=nextStep(), h=heroOf(next), L=stepState(), ms=measuresOf(), f=ms[0], l=ms[ms.length-1], len=plainText(h.t).length;
-  $("tab-today").innerHTML=`<div class="hero2"><div class="hero-t"><p class="kick">${UI(h.kick)}</p><h1 class="${len>24?"s":len>14?"m":""}">${h.t}</h1><p class="sub">${h.cu?CU(h.s):UI(h.s)}</p><button class="big-btn go ${h.ghost?"ghost":""}" onclick="${h.go}">${UI(h.b)}</button>${h.link||""}</div><div class="hero-a">${h.a}</div></div>
+  $("tab-today").innerHTML=`<div class="hero2"><div class="hero-t"><p class="kick">${UI(h.kick)}</p><h1 class="${len>24?"s":len>14?"m":""}">${h.t}</h1><p class="sub">${h.cu?CU(h.s):UI(h.s)}</p><button class="big-btn go ${h.ghost?"ghost":""}" onclick="${h.go}">${UI(h.b)}</button>${h.link||""}${next&&next.k==="warm"?"":`<button class="link" onclick="startWarm()">${UI(done.includes("warm")?"じゅんび運動を もう一度":"じゅんび運動を する")}</button>`}</div><div class="hero-a">${h.a}</div></div>
   <ol class="path" aria-label="きょうの ながれ">${ps.map((p,i)=>{ const ok=done.includes(p.k); return `<li class="${ok?"ok":next&&p.k===next.k?"now":""}"><i>${ok?`<svg viewBox="0 0 24 24" aria-label="できた"><path d="m5 13 5 5 9-11" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`:i+1}</i><b>${UI(p.name)}</b><small>${ok?"できた":p.min}</small></li>`; }).join("")}<li class="goal ${next?"":"ok"}"><i>${hanamaru()}</i><b>はなまる</b></li></ol>
   <div class="grow"><div><h3>${UI("読む 速さ")}</h3>${l?`<p class="n">${l.cpm}<small>${UI("字/分")}</small></p><p class="d">${ms.length>1?UI(`さいしょは ${f.cpm}字/分`):UI("ここが スタート")}</p>`:`<p class="d">${UI("まだ はかっていません")}</p>`}${testDue()?`<button class="mini" onclick="startTest()">${UI(l?"もう一度 はかる":"はかってみる")}（5分）</button>`:""}</div>
   <div><h3>${UI("ひと目で 見る はば")}</h3><p class="n">${L.n+1}<small>/ ${STAGES.length} だん</small></p><div class="ticks">${STAGES.map((s,i)=>`<i class="${i<L.n?"ok":i===L.n?"now":""}"></i>`).join("")}</div><p class="d">${UI(STAGES[L.n].s)}</p></div>
@@ -3718,7 +3718,7 @@ function renderHome(){
 function afterBtns(again, label){
   const more=`<button class="big-btn ${homeTab==="today"?"ghost":""}" onclick="${again}">${UI(label||"もう1回")}</button>`, home=`<button class="big-btn ghost" onclick="showScreen('screen-home')">${homeTab==="today"?"ホームへ":"もどる"}</button>`;
   if(homeTab!=="today") return `<div class="btns">${more}${home}</div>`;
-  const n=nextStep(); return `<div class="btns"><button class="big-btn" onclick="${n&&n.k!=="drill"?n.go:"showScreen('screen-home')"}">${n?UI(`つぎは ${n.name}`):"きょうは はなまる！"}</button>${n?home:more}</div>`;
+  const n=nextStep(true); return `<div class="btns"><button class="big-btn" onclick="${n&&n.k!=="drill"?n.go:"showScreen('screen-home')"}">${n?UI(`つぎは ${n.name}`):"きょうは はなまる！"}</button>${n?home:more}</div>`;
 }
 /* はじめてのときだけ、やり方を1まい見せる */
 function coach(kind, next){
@@ -4507,13 +4507,13 @@ function wuLike(x,ng){ // まぎらわしい ことば2つ：同じ長さで、�
 }
 const wuSteps=ref=>["目","ことば"].concat(ref.length?["おさらい"]:[]);
 function startWarm(){
-  sfx("tap"); openPlay("#fff"); const tk=playToken, t=todayNazo(), ref=wuRef(), names=wuSteps(ref), ws=shuffle(wuWords(t,5)); if(ref.length) kPre(ref);
+  sfx("tap"); ensureDaily(); if(S.plan.done.includes("drill")){ rollNazo(); S.plan.pi=0; save(); } openPlay("#fff"); const tk=playToken, t=todayNazo(), ref=wuRef(), names=wuSteps(ref), ws=shuffle(wuWords(t,5)); if(ref.length) kPre(ref);
   const bar=i=>{ stepBar(names,i); $("pl-top").insertAdjacentHTML("beforeend",`<button class="kn-skip" onclick="skipWarm()">とばす</button>`); };
   bar(0); wuDoEye(wuEye(),()=>{ if(tk!==playToken) return; bar(1); wuDoWords(ws,()=>{ if(tk!==playToken) return; if(!ref.length) return end(); bar(2); wuDoCards(ref,end); }); });
   const end=()=>{ if(tk!==playToken) return; finishSession("warm"); addXp(15); sfx("finish"); plTop().innerHTML=quitBtn;
     plBody().innerHTML=`<div class="res wu-end"><p class="kick">${UI("じゅんび できた！")}</p><p class="pl-ask">${nazoQ(textOf(t))}</p>${ws.length?`<p class="say">${UI("いまの ことばが、この なぞの 文章に 出てきます。")}</p><ul class="wu-ws">${ws.map(x=>`<li>${x.h}</li>`).join("")}</ul>`:""}<div class="btns"><button class="big-btn" onclick="openNazo()">${UI("読んで とく")}</button><button class="big-btn ghost" onclick="showScreen('screen-home')">ホームへ</button></div></div>`; window.scrollTo(0,0); };
 }
-function skipWarm(){ ensureDaily(); S.plan.skip=true; save(); openNazo(); }
+function skipWarm(){ ensureDaily(); S.plan.skip=true; save(); const n=nextStep(true); if(!n||n.k==="drill") return openNazo(); new Function(n.go)(); }
 /* ---------- 1. 目 ---------- */
 function wuDoEye(e,next){ ({star:wuStar,num:wuNum,odd:wuOdd})[e.k](UI(e.ask),next); }
 function wuStar(ask,next){ // 読むときと 同じ向きに 点が進む（縦書きなら 上→下、右→左）
