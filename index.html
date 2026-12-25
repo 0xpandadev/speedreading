@@ -717,6 +717,17 @@ ruby{ruby-align:center;}
 @media (max-width:900px){ .sheet.tate:has(~.rdbar){height:54vh;} .sheet.yoko:has(~.rdbar){max-height:54vh;} }
 .kc p,.kq-ask,.kqz .chip,.kend li,.kl p,.kl b,.kl small,.kf-msg,.kt{word-break:keep-all; overflow-wrap:anywhere;}
 @media (max-width:900px){ #rdbar{flex-wrap:nowrap; gap:4px;} #rdbar button{flex:0 0 auto; padding:0 8px; font-size:14px; white-space:nowrap;} #rdbar b{flex:0 0 auto; min-width:0; font-size:14px;} #rdbar .x span{display:none;} }
+/* じゅんび運動 */
+.wu-f{position:relative; width:min(100%,820px); height:min(50vh,440px); margin:0 auto 22px; background:var(--tint); border-radius:28px;} .wu-f u{position:absolute; width:12px; height:12px; margin:-6px; border-radius:50%; background:#b9c5f2;}
+.wu-f i{position:absolute; width:46px; height:46px; margin:-23px; border-radius:50%; background:var(--red); display:grid; place-content:center; font-style:normal; font-size:26px; line-height:1;} .wu-f i.st{width:62px; height:62px; margin:-31px; background:var(--marker); color:var(--ink); font-size:36px;} .wu-f.off{height:min(24vh,200px); opacity:.45;}
+.wu-g{display:grid; gap:14px; justify-content:center; margin:0 auto 18px;} .wu-g.n9{grid-template-columns:repeat(3,min(27vw,128px));} .wu-g.n12{grid-template-columns:repeat(4,min(21vw,128px));} .wu-g button{aspect-ratio:1; border:2px solid var(--edge,#d5ddf6); border-radius:22px; background:#fff; color:var(--ink); font-family:inherit; font-weight:800; font-size:clamp(34px,5vw,56px); cursor:pointer; padding:0;} .wu-g button.ok{background:var(--marker); border-color:var(--marker); color:var(--ink);} .wu-g button.ng{animation:shake .3s;}
+.wu-w{width:min(100%,820px); height:min(34vh,280px); margin:0 auto 22px; background:var(--tint); border-radius:28px; display:grid; place-content:center; text-align:center;} .wu-w i{width:16px; height:16px; border-radius:50%; background:var(--red);} .wu-w b{font-size:clamp(46px,8vw,96px); font-weight:800; line-height:1.4; white-space:nowrap;} .wu-w b.l{font-size:clamp(34px,6vw,76px);} .wu-w b rt{font-size:.32em;} .wu-w em{font-style:normal; font-weight:800; font-size:64px; color:#b9c5f2;} .wu-q{min-height:104px;}
+.wu-ch{width:min(100%,820px); margin:0 auto;} .wu-ch .chip{background:#fff; box-shadow:inset 0 0 0 2px var(--edge,#d5ddf6); border-radius:18px; min-height:96px; white-space:nowrap; font-weight:800;} .wu-ch .chip small{font-size:.6em; margin-left:.2em;} .wu-ch .chip.good{box-shadow:inset 0 0 0 4px var(--red);} .wu-ch .aka{display:none;}
+.wu-end .pl-ask{margin:0 auto 18px; max-width:22em; font-size:clamp(24px,2.8vw,38px);} .wu-end .kick{font-size:20px;} .wu-end .say{margin-bottom:12px;} .wu-ws{list-style:none; margin:0 auto 26px; padding:0; display:flex; flex-wrap:wrap; justify-content:center; gap:10px;} .wu-ws li{background:var(--tint); border-radius:14px; padding:8px 18px; font-weight:800; font-size:22px;}
+.wu-a{display:grid; grid-template-columns:repeat(2,1fr); gap:14px; width:100%; max-width:430px;} .wu-a.n3{grid-template-columns:repeat(3,1fr); gap:10px;} .wu-a figure{margin:0; text-align:center;} .wu-a figure>div{height:auto; aspect-ratio:1; background:#fff; border-radius:22px; overflow:hidden; display:grid; place-content:center; container-type:inline-size;} .wu-a figure>.kv{display:block;} .wu-a figcaption{margin-top:8px; font-weight:800; font-size:17px;}
+.wu-a u{text-decoration:none;} .wu-a .a-st{display:grid; grid-template-columns:repeat(3,26cqw); grid-auto-rows:26cqw; place-items:center;} .a-st u{width:6cqw; height:6cqw; border-radius:50%; background:#b9c5f2;} .a-st u.on{width:24cqw; height:24cqw; background:var(--marker); display:grid; place-content:center; font-size:14cqw; line-height:1;} .wu-a .a-n{display:grid; grid-template-columns:repeat(3,25cqw); grid-auto-rows:25cqw; gap:4cqw;} .a-n u{display:grid; place-content:center; background:#eef2ff; border-radius:5cqw; font-weight:800; font-size:14cqw;} .a-n:not(.o) u:nth-child(2){background:var(--marker);} .wu-a .w b{font-weight:800; white-space:nowrap; font-size:calc(82cqw/max(var(--n),3));}
+@media (max-width:900px){ .wu-f{height:44vh;} .wu-w{height:27vh;} .wu-g{gap:8px;} .wu-g.n12{grid-template-columns:repeat(4,minmax(0,20vw));} .wu-ch{gap:8px; grid-template-columns:repeat(3,minmax(0,1fr));} .wu-ch.long{grid-template-columns:1fr;} .wu-ch.long .chip{min-height:58px;} .wu-q:has(.long){min-height:190px;} .wu-ch .chip{min-height:78px; padding:8px 2px; font-size:clamp(15px,4.6vw,22px);} .wu-a,.wu-a.n3{max-width:300px; margin:0 auto;} .wu-a.n2{max-width:230px;} .wu-a figure>div{border-radius:16px;} .wu-a figcaption{font-size:14px; margin-top:4px;} .wu-ws li{font-size:18px; padding:6px 14px;} .path small{white-space:nowrap;} }
+.pl-ask:has(+ .wu-f,+ .wu-g,+ .wu-w){word-break:keep-all; overflow-wrap:anywhere; text-wrap:balance;} @media (max-width:900px){.pl-ask:has(+ .wu-f,+ .wu-g,+ .wu-w){font-size:22px; margin-bottom:16px;}}
 </style>
 </head>
 <body>
@@ -1604,7 +1615,7 @@ const DEFAULT_STATE = () => ({
  daily:{day:"", quests:[], counts:{}, claimed:[]},
  fontScale:0,
  measure:[], reads:[], srs:[], game:{}, dojo:{}, chars:0, plan:null, stamps:{}, ladder:{}, seen:{}, zukan:{}, cases:{n:0,day:null}, tate:true, big:false,
- know:{}, knowMs:{}, knowDeck:null, readPace:{on:false,cpm:{}}
+ know:{}, knowMs:{}, knowDeck:null, readPace:{on:false,cpm:{}}, wuMs:{}
 });
 let S = DEFAULT_STATE();
 try{
@@ -1875,12 +1886,12 @@ function touchStreak(){
 }
 
 /* ---------------- きょうの練習 ---------------- */
-const PLAN_KIND={step:"drill",pace:"drill",chunk:"drill",flash:"drill",game:"game",one:"read",case:"read",course:"read",dojo:"read",test:"read",review:"review"};
+const PLAN_KIND={step:"drill",pace:"drill",chunk:"drill",flash:"drill",game:"game",one:"read",case:"read",course:"read",dojo:"read",test:"read",review:"review",warm:"warm"};
 function ensureDaily(){ const t=todayStr(); if(!S.plan||S.plan.day!==t){ S.plan={day:t,done:[]}; save(); } }
 function questEvent(mode){
   ensureDaily(); const k=PLAN_KIND[mode], p=S.plan;
   if(k&&!p.done.includes(k)){ p.done.push(k); const main=["drill","game","read"].filter(x=>p.done.includes(x)).length;
-    if(main===3&&k!=="review") setTimeout(()=>{ toast("きょうの れんしゅう、はなまる！ +50 XP"); addXp(50); sfx("badge"); confetti(50); },700); }
+    if(main===3&&["drill","game","read"].includes(k)) setTimeout(()=>{ toast("きょうの れんしゅう、はなまる！ +50 XP"); addXp(50); sfx("badge"); confetti(50); },700); }
   const m=["drill","game","read"].filter(x=>p.done.includes(x)).length; S.stamps[p.day]=Math.max(S.stamps[p.day]||0,m,1); save();
 }
 
@@ -3646,13 +3657,14 @@ const tile=(ic,name,sub,go)=>`<button class="tile" onclick="${go}">${PV[ic]||""}
 const todayGame=()=>GAMES[dayGap("2026-01-01",isoToday())%GAMES.length];
 function planSteps(){ // どのしかけ・ゲームをやっても、その段は「できた」になる
   const g=todayGame(), i=caseToday()?caseNo()-1:caseNo(), c=CASES[i];
-  const p=[{k:"drill",name:"なぞ",min:"3分",go:"openNazo()"},{k:"game",name:"ゲーム",min:"1分",go:`startGame('${g.id}')`},c?{k:"read",name:"じけん",min:"3分",go:`startCase(${i})`}:{k:"read",name:"読む",min:"3分",go:"startOne()"}];
+  const p=[{k:"warm",name:"じゅんび",min:"1分",go:"startWarm()"},{k:"drill",name:"なぞ",min:"3分",go:"openNazo()"},{k:"game",name:"ゲーム",min:"1分",go:`startGame('${g.id}')`},c?{k:"read",name:"じけん",min:"3分",go:`startCase(${i})`}:{k:"read",name:"読む",min:"3分",go:"startOne()"}];
   if(srsDue().length||S.plan.done.includes("review")) p.push({k:"review",name:"ふくしゅう",min:"1分",go:"startReview()"});
   return p;
 }
-const nextStep=()=>{ ensureDaily(); return planSteps().find(p=>!S.plan.done.includes(p.k)); };
+const nextStep=()=>{ ensureDaily(); const d=S.plan.done, past=S.plan.skip||["drill","game","read"].some(k=>d.includes(k)); return planSteps().find(p=>!d.includes(p.k)&&!(p.k==="warm"&&past)); }; // じゅんび運動は とばしてもよい
 function heroOf(p){
   if(!p){ const c=CASES[caseNo()]; return {kick:"きょうの ぶんは おわり",t:UI("はなまる！"),s:c?`あしたの じけんは「${c.t}」。`:"また あした、なぞを ときに きてね。",b:"もう1つ なぞを とく",go:"chooseNazo()",ghost:1,a:`<div class="hm">${hanamaru()}</div>`}; }
+  if(p.k==="warm") return {kick:"じゅんび運動　1分",t:UI("まずは 目と<br>ことばの じゅんび"),s:`このあとの なぞ：${nazoQ(textOf(todayNazo()))}`,b:"はじめる",go:p.go,link:`<button class="link" onclick="skipWarm()">${UI("とばして なぞへ")}</button>`,a:wuArt()};
   if(p.k==="drill"){ const t=textOf(todayNazo()); return {kick:"きょうの なぞ",t:nazoQ(t),s:"答えを よそうして、赤い点を 追って 読もう。",b:"読んで とく",go:p.go,link:`<button class="link" onclick="otherNazo()">${UI("ほかの なぞに する")}</button>`,a:pageArt()}; }
   if(p.k==="game"){ const g=todayGame(); return {kick:"1分ゲーム",t:UI(g.name),s:g.ask,b:"はじめる",go:p.go,a:PV[g.id]}; }
   if(p.k==="review") return {kick:"ふくしゅう",t:UI("おぼえてるかな？"),s:"前に 読んだ 文章から、少しだけ 聞きます。",b:"はじめる",go:p.go,a:pageArt()};
@@ -4463,6 +4475,86 @@ function kEnd(set,first,id){
 function openCred(){ sfx("tap"); openPlay("#fff"); plTop().innerHTML=`<button class="pl-quit" onclick="go('know')">もどる</button>`; const nm=s=>s.replace(/</g,"&lt;");
   plBody().innerHTML=`<div class="kcr"><h2>写真・地図・データの 出典</h2><ul><li>地形の色：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル（色別標高図）</a>／国土地理院。平野・山脈の 範囲と 湖は、この 標高データから 作成</li><li>海岸線・県境：地球地図日本（国土地理院）を 加工</li><li>川：© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors（ODbL）</li><li>月：NASA's Scientific Visualization Studio「Moon Phase and Libration, 2026」</li><li>星の 位置と 明るさ：<a href="https://github.com/ofrohn/d3-celestial" target="_blank" rel="noopener">d3-celestial</a>（BSD-3-Clause, © Olaf Frohn）</li><li>実験の 色：つぎの 写真の 色を 測って 作図。BTB液 GregorTrefalt（CC BY-SA 4.0）、ムラサキキャベツ液 Supermartl・Haltopu（CC BY-SA 3.0）、フェノールフタレイン液 Ben Mills、銅 Mauro Cateb（CC BY-SA 3.0）、酸化銅 Adam Rędzikowski（CC BY-SA 3.0）</li></ul><h2>写真（ウィキメディア・コモンズ）</h2><p>大きさを 小さくし、一部は 切りぬいて います。写真は、それぞれの ライセンスの とおりに 使えます。</p><ul>${K_CRED.map(([id,f,by,li])=>`<li><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f.replace(/ /g,"_"))}" target="_blank" rel="noopener">${nm(f)}</a>　${nm(by)}　${K_LIC[li]?`<a href="https://creativecommons.org/licenses/${K_LIC[li]}/" target="_blank" rel="noopener">${li}</a>`:li}</li>`).join("")}</ul></div>`; window.scrollTo(0,0); }
 Object.assign(window,{startKnow,openDeck,openCred});
+/* =====================================================
+   じゅんび運動（約1分）：目 → ことば → おさらい → なぞへ
+   ・目　　　：日がわり（点を追って★を数える／1〜9さがし／ちがう字さがし）
+   ・ことば　：このあと読む なぞの文章に 出てくることばを パッと見る。答えに入っていることばは出さない
+   ・おさらい：ちしきの ふくしゅう日が来たカードを 2まいまで（なければ出さない）
+===================================================== */
+const WU_EYE=[{k:"star",ask:"赤い点を 目で 追って、★の 数を 数えよう。"},{k:"num",ask:"1から 9まで、じゅんに 見つけて おそう。"},{k:"odd",ask:"1つだけ ちがう 字を おそう。"}];
+const WU_ODD={low:["さち","ぬめ","はほ","ねれ","るろ","シツ","ソン","きさ"],mid:["待持","問間","牛午","鳥烏","記紀","住往","休体","右石","大犬"],adult:["微徴","網綱","斉斎","遣遺","候侯","惜借","粟栗"]};
+const wuEye=()=>WU_EYE[dayGap("2026-01-01",isoToday())%WU_EYE.length], wuRef=()=>kDue(K_ALL).sort((a,b)=>S.know[a.id][1]<S.know[b.id][1]?-1:1).slice(0,2);
+/* その学年の文章に出てくる ことばの一覧（ことば → 表示のしかたと、いくつの文章に出るか） */
+const WU_V={}, WU_NG="ひらく つつく かわく あびる はねかえり どうか なんねん ちゃん 見にいく このおふだ このうた どちら ふたつ ひとつ ものと わたし わたしたち じぶん ほとんど かわり いちぶ りょう なかまだ おはなしだ ぶつからず みなさん みんな それ これ あれ いつ だれ なに どこ すぐ とく もし まる どう そこ ここ あと まえ なか うえ した もう まだ また よう そう ほう とき ころ うち ほか じつ もの こと ため いま むかし そば ひとり なに どの この その いち ちかごろ なん つぎ さい とお よく かれ ぼく きみ とおる たとえる たび いく せいだ だれか ぶつかりあう".split(" ");
+function wuTokens(t){
+  const h=textOf(t).html, m=new Map(), add=(w,x)=>{ if(!m.has(w)) m.set(w,x); };
+  if(S.level==="low"){ // ひらがなが多いので、わかち書きの まとまりから 助詞を取って ものの名前にする
+    h.replace(/<(?!\/?(ruby|rt)\b)[^>]*>/g," ").split(/[\s　、。「」『』！？!?…・（）―—〜~]+/).forEach(x=>{ let w=plainText(x), y=x; if(/[0-9０-９A-Za-z一二三四五六七八九十百千]/.test(w)) return;
+      const p=(w.match(/^(.{2,}?)(では|には|とは|からは|までは|[はがをにへのもとで])$/)||[])[2]; if(!p||!y.endsWith(p)||/もの$/.test(w)&&!/どもの$/.test(w)) return; w=w.slice(0,-p.length); y=y.slice(0,-p.length);
+      if(w.length<2||w.length>8||/[のてでっなをがはにへ]$|そう$|みたい$|こと$|とき$|ため$|から$|まで$|だけ$|ころ$|ほど$|くらい$|ぐらい$/.test(w)||(p==="で"&&/ん$/.test(w))||(/よう$/.test(w)&&!/たいよう$/.test(w))||/(る|す|った|ました|です|ません|など|ほう|まま|ころま)$/.test(w)&&!/(ほたる|ボタル|あひる|さる|よる|はる|かえる|りす|からす)$/.test(w)||WU_NG.includes(w)) return; add(w,y); }); return m; }
+  for(const x of h.matchAll(/<ruby>([一-鿿々]{2,5})<rt>([^<]+)<\/rt><\/ruby>([けみりきちえくめげれぎびいうるむぶっつたば]?)/g)) if(!x[3]&&!/^[一二三四五六七八九十百千万億何]/.test(x[1])) add(x[1],x[0]);
+  for(const x of plainText(h).matchAll(/[ァ-ヴー]+/g)) if(x[0].length>=3&&x[0].length<=9) add(x[0],x[0]);
+  return m;
+}
+function wuVocab(){ if(WU_V[S.level]) return WU_V[S.level]; const v=new Map(); for(const t of nazoPool()) for(const [w,h] of wuTokens(t)){ const e=v.get(w); if(e) e.n++; else v.set(w,{w,h,n:1}); } return WU_V[S.level]=v; }
+function wuWords(t,n){ // ほかの文章に あまり出ない、この文章らしい ことばから
+  const v=wuVocab(), q=t.quiz[nazoIdx(t)], ans=plainText(q.c[0]).replace(/\s/g,""), src=plainText(t.html), hit=w=>ans.includes(w)||(S.level==="low"&&ans.includes(w.replace(/[はがをにへのもとでや]$/,"")));
+  return [...wuTokens(t)].filter(([w])=>!hit(w)).map(([w,h])=>({w,h,s:(w.length<3&&S.level==="low"?0:9)+(src.split(w).length-1)/(v.get(w)||{n:1}).n})).sort((a,b)=>b.s-a.s||b.w.length-a.w.length).filter((x,i,L)=>!L.slice(0,i).some(y=>x.w.includes(y.w)||y.w.includes(x.w))).slice(0,n);
+}
+function wuLike(x,ng){ // まぎらわしい ことば2つ：同じ長さで、同じ字をふくむものから
+  const cs=[...wuVocab().values()].filter(y=>y.w!==x.w&&!ng.includes(y.w)&&!y.w.includes(x.w)&&!x.w.includes(y.w)), near=y=>(y.w.length===x.w.length?5:Math.abs(y.w.length-x.w.length)===1?1:-9)+(S.level==="low"?(y.w[0]===x.w[0]?2:0)+(y.w.slice(-1)===x.w.slice(-1)?1:0):[...x.w].some(c=>y.w.includes(c))?3:0);
+  return shuffle(cs).map(y=>[near(y),y]).sort((a,b)=>b[0]-a[0]).slice(0,2).map(p=>p[1]);
+}
+const wuSteps=ref=>["目","ことば"].concat(ref.length?["おさらい"]:[]);
+function startWarm(){
+  sfx("tap"); openPlay("#fff"); const tk=playToken, t=todayNazo(), ref=wuRef(), names=wuSteps(ref), ws=shuffle(wuWords(t,5)); if(ref.length) kPre(ref);
+  const bar=i=>{ stepBar(names,i); $("pl-top").insertAdjacentHTML("beforeend",`<button class="kn-skip" onclick="skipWarm()">とばす</button>`); };
+  bar(0); wuDoEye(wuEye(),()=>{ if(tk!==playToken) return; bar(1); wuDoWords(ws,()=>{ if(tk!==playToken) return; if(!ref.length) return end(); bar(2); wuDoCards(ref,end); }); });
+  const end=()=>{ if(tk!==playToken) return; finishSession("warm"); addXp(15); sfx("finish"); plTop().innerHTML=quitBtn;
+    plBody().innerHTML=`<div class="res wu-end"><p class="kick">${UI("じゅんび できた！")}</p><p class="pl-ask">${nazoQ(textOf(t))}</p>${ws.length?`<p class="say">${UI("いまの ことばが、この なぞの 文章に 出てきます。")}</p><ul class="wu-ws">${ws.map(x=>`<li>${x.h}</li>`).join("")}</ul>`:""}<div class="btns"><button class="big-btn" onclick="openNazo()">${UI("読んで とく")}</button><button class="big-btn ghost" onclick="showScreen('screen-home')">ホームへ</button></div></div>`; window.scrollTo(0,0); };
+}
+function skipWarm(){ ensureDaily(); S.plan.skip=true; save(); openNazo(); }
+/* ---------- 1. 目 ---------- */
+function wuDoEye(e,next){ ({star:wuStar,num:wuNum,odd:wuOdd})[e.k](UI(e.ask),next); }
+function wuStar(ask,next){ // 読むときと 同じ向きに 点が進む（縦書きなら 上→下、右→左）
+  const tk=playToken, C=6, R=3, N=C*R, at=k=>S.tate?[(C-1-Math.floor(k/R)+.5)/C*100,(k%R+.5)/R*100]:[(k%C+.5)/C*100,(Math.floor(k/C)+.5)/R*100], n=3+Math.floor(Math.random()*4), st=new Set(shuffle([...Array(N-2)].map((_,i)=>i+1)).slice(0,n)), ms={low:560,mid:440,adult:360}[S.level];
+  plBody().innerHTML=`<p class="pl-ask">${ask}</p><div class="wu-f" id="wu-f">${[...Array(N)].map((_,k)=>`<u style="left:${at(k)[0]}%;top:${at(k)[1]}%"></u>`).join("")}<i id="wu-d" style="left:${at(0)[0]}%;top:${at(0)[1]}%"></i></div><div id="wu-q"></div>`;
+  let k=0; const d=$("wu-d"), tick=()=>{ if(tk!==playToken) return; if(k>=N){ d.remove(); return q(); } const [x,y]=at(k); d.style.left=x+"%"; d.style.top=y+"%"; const on=st.has(k); d.className=on?"st":""; d.textContent=on?"★":""; beatSound(on); k++; later(tick,ms); };
+  const q=()=>{ const lo=Math.max(1,n-Math.floor(Math.random()*3)), cs=[lo,lo+1,lo+2]; plBody().querySelector(".pl-ask").innerHTML=UI("★は なんかい 出た？"); $("wu-f").classList.add("off"); $("wu-q").innerHTML=`<div class="chips wu-ch">${cs.map(c=>`<button class="chip">${c}<small>かい</small></button>`).join("")}</div>`; wuPick($("wu-q"),cs.indexOf(n),()=>next()); };
+  later(tick,1700);
+}
+function wuNum(ask,next){
+  const tk=playToken; let want=1; plBody().innerHTML=`<p class="pl-ask">${ask}</p><div class="wu-g n9">${shuffle([1,2,3,4,5,6,7,8,9]).map(n=>`<button data-n="${n}">${n}</button>`).join("")}</div>`;
+  plBody().querySelectorAll(".wu-g button").forEach(b=>b.onclick=()=>{ if(tk!==playToken) return; if(+b.dataset.n!==want){ sfx("wrong"); b.classList.remove("ng"); void b.offsetWidth; b.classList.add("ng"); return; } b.classList.add("ok"); b.disabled=true; want++; if(want>9){ sfx("correct"); later(next,600); } else beatSound(true); });
+}
+function wuOdd(ask,next){
+  const tk=playToken, ps=pick(WU_ODD[S.level],3); let r=0; const go=()=>{ if(tk!==playToken) return; const p=ps[r++]; if(!p) return next(); const [a,b]=shuffle([...p]), at=Math.floor(Math.random()*12);
+    plBody().innerHTML=`<p class="pl-ask">${ask}</p><div class="wu-g n12">${[...Array(12)].map((_,k)=>`<button data-k="${k}">${k===at?b:a}</button>`).join("")}</div><p class="pl-note">${r} / ${ps.length}</p>`;
+    plBody().querySelectorAll(".wu-g button").forEach(e=>e.onclick=()=>{ if(+e.dataset.k!==at){ sfx("wrong"); e.classList.remove("ng"); void e.offsetWidth; e.classList.add("ng"); return; } lockButtons(e.parentNode); e.classList.add("ok"); sfx("correct"); later(go,520); }); }; go();
+}
+/* 3つから えらぶ。まちがえても 正しい方を見せて、そのまま進む */
+function wuPick(root,ok,next){ const bs=[...root.querySelectorAll(".chip")]; bs.forEach((b,i)=>b.onclick=()=>{ lockButtons(root); bs[ok].classList.add("good"); bs[ok].insertAdjacentHTML("beforeend",RED_O); if(i===ok) sfx("correct"); else { sfx("wrong"); b.classList.add("bad"); } later(()=>next(i===ok),i===ok?620:1300); }); }
+/* ---------- 2. ことば ---------- */
+function wuDoWords(ws,next){
+  const tk=playToken, lim={low:[1000,450,1400],mid:[500,170,900],adult:[300,110,600]}[S.level]; let ms=S.wuMs[S.level]||lim[0], i=0; const ng=ws.map(x=>x.w);
+  const go=()=>{ if(tk!==playToken) return; if(i>=ws.length){ S.wuMs[S.level]=Math.round(ms); save(); return next(); } const x=ws[i++];
+    plBody().innerHTML=`<p class="pl-ask">${UI("パッと 出た ことばは どれ？")}</p><div class="wu-w" id="wu-w"><i></i></div><div class="wu-q" id="wu-q"></div><p class="pl-note">${i} / ${ws.length}</p>`;
+    later(()=>{ if(tk!==playToken) return; $("wu-w").innerHTML=`<b class="${x.w.length>5?"l":""}">${S.level==="low"?x.h:x.w}</b>`; later(()=>{ if(tk!==playToken) return; $("wu-w").innerHTML="<em>？</em>"; const cs=shuffle([x,...wuLike(x,ng)]);
+      $("wu-q").innerHTML=`<div class="chips wu-ch ${cs.some(c=>c.w.length>5)?"long":""}">${cs.map(c=>`<button class="chip">${c.h}</button>`).join("")}</div>`; wuPick($("wu-q"),cs.indexOf(x),ok=>{ ms=Math.max(lim[1],Math.min(lim[2],ms*(ok?.88:1.3))); go(); }); },ms); },i===1?1500:750); };
+  go();
+}
+/* ---------- 3. おさらい（ちしきカード） ---------- */
+function wuDoCards(cs,next){
+  const tk=playToken; let i=0; const go=()=>{ if(tk!==playToken) return; const c=cs[i++]; if(!c) return next(); const as=kChoices(c);
+    plBody().innerHTML=`<div class="kqz"><div id="kq-c">${kCard(c,false)}</div><div><p class="kq-ask">${KU(c.ask)}</p><div class="chips col">${as.map(a=>`<button class="chip">${kTxt(a)}</button>`).join("")}</div></div></div>`;
+    const root=plBody().querySelector(".chips"); wuPick(root,as.indexOf(c.a),()=>go()); root.addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b||root.dataset.d) return; root.dataset.d=1; kScore(c,!b.classList.contains("bad")); $("kq-c").innerHTML=kCard(c,true); }); }; go();
+}
+/* ホームの見本：きょう やることを そのまま小さく見せる */
+function wuArt(){
+  const e=wuEye().k, w=(wuWords(todayNazo(),1)[0]||{w:"さくら",h:"さくら"}), ref=wuRef(), eye={star:`<span class="a-st">${[...Array(9)].map((_,k)=>`<u class="${k===4?"on":""}">${k===4?"★":""}</u>`).join("")}</span>`,num:`<span class="a-n">${[5,1,8,3,6,9,7,4,2].map(n=>`<u>${n}</u>`).join("")}</span>`,odd:`<span class="a-n o">${[...Array(9)].map((_,k)=>`<u>${k===5?WU_ODD[S.level][0][1]:WU_ODD[S.level][0][0]}</u>`).join("")}</span>`}[e];
+  return `<div class="wu-a n${ref.length?3:2}"><figure><div>${eye}</div><figcaption>目</figcaption></figure><figure><div class="w"><b style="--n:${w.w.length}">${w.w}</b></div><figcaption>ことば</figcaption></figure>${ref.length?`<figure><div class="kv ${kDark(ref[0])?"dk":""}">${KV(ref[0],false)}</div><figcaption>おさらい</figcaption></figure>`:""}</div>`;
+}
+Object.assign(window,{startWarm,skipWarm});
 
 /* ---------------- 初期化 ---------------- */
 function init(){
