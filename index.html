@@ -830,6 +830,22 @@ ruby{ruby-align:center;}
 #st-who{margin-bottom:18px;} #st-who .pl-quit{margin-bottom:14px;} #st-who .pl-note{text-align:left; margin:0; font-size:14px;}
 @media (min-width:901px){.hud-row{gap:16px;} #tabs{margin-left:4px; gap:0;} #tabs button{padding:0 11px; gap:6px;} .pl-chip{margin-left:auto;} .pl-chip+.hud-avatar+.hud-mid+.hud-right{margin-left:0;}} @media (max-width:1199px){.hud-logo{display:none;}}
 @media (max-width:900px){.who h2{margin-bottom:14px;} .who-g{grid-template-columns:1fr 1fr; gap:10px;} .who-c{padding:14px 8px 12px; border-radius:22px;} .who-c .ava{font-size:30px; margin-bottom:4px;} .who-c b{font-size:19px;} .who-c small{font-size:13px;} .who-s{gap:7px;} .who-s button{width:44px; height:44px;} .pl-chip b{max-width:8.2em;}}
+
+/* まぎれこみ */
+.mg-sub{margin:-12px 0 18px; text-align:center; font-weight:700; font-size:clamp(15px,1.5vw,19px); line-height:1.9;}
+.mg-k{background:#ffe100; border-radius:4px; box-shadow:0 0 0 2px #ffe100;}
+.sline:disabled{color:var(--ink); cursor:default;} .sline.good{padding-right:72px; scroll-margin-top:20px;}
+.mg-why{position:sticky; bottom:0; z-index:3; display:flex; align-items:center; justify-content:space-between; gap:12px 28px; margin-top:14px; padding:14px 22px; background:#fff; border:3px solid var(--ink); border-radius:18px;}
+.mg-why b{font-size:20px; line-height:1.8;} .mg-why dl{display:grid; grid-template-columns:auto 1fr; gap:0 18px; margin:2px 0 0; font-weight:700; font-size:17px; line-height:2;} .mg-why dt{color:var(--ink-soft);} .mg-why dd{margin:0;} .mg-why .big-btn{width:auto; min-width:150px; margin:0; flex:none;}
+.mg-how{width:100%; max-width:980px; margin:0 auto; background:#fff; border-radius:28px; padding:clamp(18px,3vw,40px);} .mg-how h2{margin:0 0 14px; font-size:clamp(24px,2.8vw,36px); line-height:1.6;}
+.mg-2{display:grid; grid-template-columns:1fr 1fr; gap:20px 36px; align-items:center;} .mg-how ol{margin:0; padding-left:1.5em; font-weight:700; font-size:18px; line-height:2;} .mg-how li{margin-bottom:8px;} .mg-how li::marker{font-weight:800; color:var(--ultra);}
+.mg-ex{background:#ffe100; border-radius:18px; padding:10px 14px 14px;} .mg-ex p{margin:0 0 4px; font-weight:800;} .mg-ex div{display:flex; justify-content:space-between; align-items:center; gap:10px; background:#fff; border-radius:8px; padding:6px 14px; margin-top:6px; font-weight:700; font-size:17px; line-height:1.9;} .mg-ex em{font-style:normal; font-size:14px; color:var(--ink-soft); white-space:nowrap;} .mg-ex .odd{box-shadow:0 0 0 4px var(--red);} .mg-ex .odd em{color:var(--red); font-weight:800;}
+.mg-for{margin:20px 0; padding:14px 18px; background:var(--tint); border-radius:14px; font-weight:700; font-size:17px; line-height:2;} .mg-for b{display:block; color:var(--ultra);} .mg-how .big-btn{max-width:360px; margin:0 auto;}
+.mg-l{display:block; margin:18px auto 0; padding:10px 16px; border:none; background:none; color:var(--ultra); font-weight:800; font-size:16px; text-decoration:underline; cursor:pointer;}
+@media (max-width:900px){.mg-2{grid-template-columns:1fr;} .mg-why{flex-direction:column; align-items:stretch; padding:12px 16px; margin-left:-6px; margin-right:-6px;} .mg-why b{font-size:18px;} .mg-why dl{font-size:15px; line-height:1.9; gap:0 12px;} .mg-why{gap:8px;} .mg-how .big-btn{position:sticky; bottom:12px;} .mg-ex div{padding:5px 10px; font-size:15px;} .mg-ex em{font-size:13px;} .mg-why .big-btn{width:100%;} .mg-how ol,.mg-for{font-size:16px;}}
+.mg-how ol,.mg-for,.mg-ex,.mg-sub,.mg-why dd,.mg-why dt,.mg-why b{word-break:keep-all; overflow-wrap:anywhere;}
+.pl-body:has(.mg-ls){justify-content:flex-start; padding-top:clamp(8px,4vh,48px);}
+.pl-ask:has(+ .mg-sub){word-break:keep-all; overflow-wrap:anywhere; text-wrap:balance;}
 </style>
 </head>
 <body>
@@ -3272,7 +3288,7 @@ function pickReadable(avoid){
    1分ゲーム
 ===================================================== */
 const GAMES = [
- {id:"magire", name:"まぎれこみ", skill:"文のつながりを読む", ask:"なかまはずれの文は どれ？", field:"#ffe100",
+ {id:"magire", name:"まぎれこみ", skill:"文のつながりを読む", ask:"1つだけ 関係ない 文を さがせ！", field:"#ffe100",
   demo:`<span>さくらが さいた。</span><br><span>花びらが まう。</span><br><span class="d-odd">エンジンを かける。</span><br><span>春の 風が ふく。</span>`},
  {id:"tsunagi", name:"つなぎことば", skill:"接続語をえらぶ", ask:"□に 入る ことばは？", field:"#ff7a63",
   demo:`<span>雨が ふってきた。</span><br><span class="d-slot"><em>？</em><em>でも</em></span><span>、</span><br><span>かさが ない。</span>`},
@@ -3282,6 +3298,7 @@ const GAMES = [
   demo:`<span class="d-ref">「みつばち」は？</span><br><span>白い ばらの 花に</span><br><span class="d-to">みつばち</span><span>が 朝から</span><br><span>あつまっていた。</span>`}];
 let G=null;
 function startGame(id){
+  if(id==="magire"&&!S.seen.magire) return mgHow();
   const g=GAMES.find(x=>x.id===id); const tk=openPlay(g.field);
   S.game[id]=S.game[id]||{tier:0,best:0,plays:0};
   G={g, id, tk, d:S.game[id].tier, score:0, ok:0, ng:0, run:0, left:60000, seen:new Set(), busy:true};
@@ -3299,7 +3316,7 @@ function answer(ok, wait){
   if(ok){ G.ok++; G.run++; G.score+=10+G.d*5; sfx("correct"); if(G.run%3===0) G.d=Math.min(5,G.d+1); }
   else { G.ng++; G.run=0; G.d=Math.max(0,G.d-1); sfx("wrong"); }
   $("pl-score").textContent=G.score;
-  later(nextRound, wait||(ok?650:1700));
+  if(wait!==0) later(nextRound, wait||(ok?650:1700)); // 0 は「つぎへ」を おすまで まつ
 }
 function endGame(){
   G.over=true; const r=S.game[G.id], old=r.best, isBest=G.score>old&&G.score>0;
@@ -3308,25 +3325,7 @@ function endGame(){
   finishSession("game"); addXp(xp); sfx("finish"); if(isBest) confetti(50);
   plBody().innerHTML=`<div class="res">${acc>=.8&&G.ok>=3?hanamaru():""}<div class="num">${G.score}<small> 点</small></div>
    <p class="say">${UI(`せいかい ${G.ok}、まちがい ${G.ng}。`)}${isBest?UI("自分の さいこう記録です！"):UI(`さいこう記録は ${r.best}点。`)}<br>${UI(acc<.6?"いそがず、さいごまで 読んでから えらぼう。":`つぎは むずかしさ ${G.d+1} から はじまります。`)}</p>
-   ${afterBtns(`startGame('${id}')`)}</div>`;
-}
-function rMagire(){
-  const n=Math.min(4+G.d,9), pool=TEXTS[S.level]; let a,b,run,odd;
-  for(let k=0;k<200;k++){
-    a=pick(pool,1)[0]; if(a.genre==="詩") continue;
-    const ss=splitHtml(a.html).filter(s=>{const l=plainText(s).trim().length; return l>=6&&l<=(S.level==="low"?40:62);}); if(ss.length<Math.min(n-1,5)) continue;
-    const m=Math.min(n-1,ss.length), st=Math.floor(Math.random()*(ss.length-m+1)); run=ss.slice(st,st+m);
-    b=pick(pool,1)[0]; if(b===a||b.genre==="詩"||(G.d>=3?b.genre!==a.genre:b.genre===a.genre)) continue;
-    const all=plainText(a.html), end=s=>/(です|ます|した|せん|しょう)。/.test(s);
-    odd=pick(splitHtml(b.html).filter(s=>{const p=plainText(s).trim(), w=wordsOf(p); return p.length>=10&&p.length<=(S.level==="low"?40:62)&&!/[「」]/.test(p)&&w.length>=(S.level==="low"?0:2)&&!w.some(x=>all.includes(x))&&!/^(これ|それ|その|この|だから|しかし|でも|そして|また)/.test(p)&&end(p)===end(plainText(run[0]));}),1)[0];
-    if(odd&&!G.seen.has(a.title)) break; odd=null;
-  }
-  if(!odd) { G.seen.clear(); return later(nextRound,50); }
-  G.seen.add(a.title);
-  const pos=1+Math.floor(Math.random()*(run.length-1||1)), lines=run.map(s=>({h:autoRuby(s)})); lines.splice(pos,0,{h:autoRuby(odd),odd:true});
-  plBody().innerHTML=`<p class="pl-ask">${UI(G.g.ask)}</p><div>${lines.map((l,i)=>`<button class="sline" data-i="${i}">${l.h}</button>`).join("")}</div>`;
-  plBody().querySelectorAll(".sline").forEach(el=>el.onclick=()=>{ if(G.busy) return; const ok=!!lines[+el.dataset.i].odd;
-    if(!ok) el.classList.add("bad"); const t=plBody().querySelectorAll(".sline")[pos]; t.classList.add("good"); t.insertAdjacentHTML("beforeend",RED_O); answer(ok); });
+   ${afterBtns(`startGame('${id}')`)}${id==="magire"?`<button class="mg-l" onclick="mgHow()">${UI("やりかたを 見る")}</button>`:""}</div>`;
 }
 function fromBank(bank){ // 今のむずかしさに近い問題を、くり返しなしで
   const L=S.level==="low"?[0]:S.level==="mid"?(G.d<2?[0,1]:[1]):(G.d<2?[1]:[1,2]);
@@ -3521,6 +3520,73 @@ function drawChart(){
   if(T.length){ ctx.setLineDash([7,6]); ctx.strokeStyle="#ff4a2e"; ctx.lineWidth=2; ctx.beginPath(); ctx.moveTo(56,Y(T[0].cpm)); ctx.lineTo(W-20,Y(T[0].cpm)); ctx.stroke(); ctx.setLineDash([]); }
   ctx.strokeStyle="#7d88c9"; ctx.lineWidth=2; R.forEach(r=>{ ctx.beginPath(); ctx.arc(X(r.d),Y(r.cpm),5,0,7); ctx.stroke(); });
   ctx.strokeStyle=ctx.fillStyle="#1b2ce8"; ctx.lineWidth=4; ctx.beginPath(); T.forEach((t,i)=>i?ctx.lineTo(X(t.d),Y(t.cpm)):ctx.moveTo(X(t.d),Y(t.cpm))); ctx.stroke(); T.forEach(t=>{ ctx.beginPath(); ctx.arc(X(t.d),Y(t.cpm),8,0,7); ctx.fill(); });
+}
+
+/* =====================================================
+   まぎれこみ：1つの文章の つづいた文の中に、べつの文章の文が 1つだけ入る
+   ・のこりの文は、同じことばで つながっているものだけを使う
+   ・物語どうしは まぜない（つながって読めてしまうことが あるため）
+   ・こたえたあと、かならず 理由を見せる
+===================================================== */
+const MG_STORY=["物語","小説","名作"], MG_SKIP=[undefined,"詩","随筆"];
+const MG_STOP=new Set("自分 人間 場合 部分 一つ 二つ 三つ 必要 今日 最初 本当 問題 理由 意味 結果 方法 研究 実際 時代 現在 以上 以下 同時 日本 世界 社会 大切 重要 存在 可能 関係 変化 状態 全体 程度 自然 一人 二人 です ます ました ません ある いる する なる こと もの とき その この それ これ ため よう ところ いま ひと みんな たくさん とても だから でも ある日 じぶん なかま おおきな 大きな ちいさな 小さな 見える いいます なります あります います します できます なりました いました しました ありません でした という いう 言う みたい そこ ここ".split(" "));
+const MG_HEAD=/^(これ|それ|あれ|その|この|あの|こう|そう|ここ|そこ|どちら|どれ|だが|だから|だけど|しかし|けれど|けど|でも|そして|また|つまり|すると|ところ|たとえば|例えば|なぜなら|ただ|一方|いっぽう|さらに|次に|つぎ|まず|第[一二三]|[一二三]つ目|最後|さいご|しばらく|やがて|とちゅう|そうする|なお|もっと|もう|ほか|いずれ|両方|二つ|三つ|とくに|特に|逆に|むしろ|同じ|おなじ|ゆえに|したがって|よって|そのため|おかげ|こんな|そんな|なか|ある)/;
+const mgCut=p=>[["「","」"],["『","』"],["（","）"]].some(([a,b])=>p.split(a).length!==p.split(b).length); // かっこの とちゅうで切れた文は使わない
+const MG_C=new Map();
+const mgLow=()=>S.level==="low", mgWord=()=>mgLow()?"お話":"文章";
+function mgInfo(t){ // 文に分けて、くり返し出てくる「話の中心のことば」を取り出す
+  if(MG_C.has(t)) return MG_C.get(t);
+  const p=plainText(t.html), ti=plainText(t.title).replace(/（.*?）/g,""), ss=splitHtml(t.html).map(h=>({h,p:plainText(h).trim()}));
+  const cut=s=>s.split(/[\s、。「」『』！？…]+/).map(w=>w.replace(/(には|では|とは|から|まで|だけ|は|が|を|に|で|と|も|の|へ|や)$/,"")).filter(w=>w.length>=2);
+  const ws=new Set(mgLow()?[...cut(p),...cut(ti)]:[...wordsOf(p),...wordsOf(ti),...(ti.match(/(?<![一-鿿々])[一-鿿](?=[はがのをにとへもで・、]|$)/g)||[])]);
+  const th=[...ws].filter(w=>!MG_STOP.has(w)&&!/^[一二三四五六七八九十百千万億年月日人]+$/.test(w)).map(w=>({w,n:ss.filter(s=>s.p.includes(w)).length,ti:ti.includes(w)})).filter(x=>x.n>=(x.ti?2:3));
+  const o={p,ti,ss,th,kan:new Set(ti.match(/[一-鿿]/g)||[])}; MG_C.set(t,o); return o;
+}
+function mgMake(d, seen){
+  const max=mgLow()?40:62, pool=TEXTS[S.level].filter(t=>!MG_SKIP.includes(t.genre)), story=t=>MG_STORY.includes(t.genre), end=s=>/(です|ます|した|せん|しょう)。$/.test(s);
+  for(let k=0;k<400;k++){
+    const m=Math.max(3,Math.min(3+d,mgLow()?5:8)-Math.floor(k/120)), a=pick(pool,1)[0], A=mgInfo(a); if(seen.has(a.title)&&k<250) continue;
+    const win=[]; for(let i=0;i+m<=A.ss.length;i++){ const r=A.ss.slice(i,i+m); if(MG_HEAD.test(r[0].p)||r.some(s=>s.p.length<6||s.p.length>max||mgCut(s.p))) continue;
+      const t=A.th.map(x=>({w:x.w,n:r.filter(s=>s.p.includes(x.w)).length})).filter(x=>x.n>=Math.max(2,Math.ceil(m*.5))).sort((x,y)=>y.n-x.n||y.w.length-x.w.length)[0]; if(t) win.push({r,t}); }
+    if(!win.length) continue;
+    const b=pick(pool,1)[0], B=mgInfo(b); if(a===b||a.genre===b.genre||(story(a)&&story(b))||(d<2&&k<200&&story(a)===story(b))) continue;
+    if([...A.kan].some(c=>B.kan.has(c))||A.th.some(x=>B.p.includes(x.w)&&(x.ti||x.n>3))||B.th.some(x=>A.p.includes(x.w)&&(x.ti||x.n>3))) continue;
+    const w=pick(win,1)[0], odd=pick(B.ss.filter(({p})=>p.length>=10&&p.length<=max&&!/[「」『』（）]/.test(p)&&!MG_HEAD.test(p)&&B.th.some(x=>p.includes(x.w))&&!A.th.some(x=>p.includes(x.w))&&!wordsOf(p).some(x=>!MG_STOP.has(x)&&A.p.includes(x))&&end(p)===end(w.r[0].p)),1)[0];
+    if(!odd) continue;
+    const key=B.th.filter(x=>odd.p.includes(x.w)).sort((x,y)=>y.ti-x.ti||y.n-x.n)[0].w;
+    return {a,b,run:w.r,odd,word:w.t.w,key,pos:1+Math.floor(Math.random()*(m-1))};
+  }
+  return null;
+}
+/* ---- 画面 ---- */
+const mgTitle=t=>`「${deco(plainText(t.title),t)}」`;
+function mgMark(el, w){ // ふりがなを よけて、つながりの ことばに 色をつける
+  const ns=[], tw=document.createTreeWalker(el,NodeFilter.SHOW_TEXT); while(tw.nextNode()) if(!tw.currentNode.parentElement.closest("rt,rp,svg")) ns.push(tw.currentNode);
+  const all=ns.map(n=>n.data).join(""), hit=[]; for(let i=all.indexOf(w);i>=0;i=all.indexOf(w,i+w.length)) hit.push([i,i+w.length]);
+  let at=0; ns.forEach(n=>{ const s=at, e=at+n.data.length; at=e; const hs=hit.filter(([a,b])=>a<e&&b>s); if(!hs.length) return;
+    const rb=n.parentElement.closest("ruby"); if(rb){ rb.classList.add("mg-k"); return; }
+    const f=document.createDocumentFragment(); let c=s; hs.forEach(([a,b])=>{ const x=Math.max(a,s), y=Math.min(b,e); f.append(n.data.slice(c-s,x-s)); const k=document.createElement("span"); k.className="mg-k"; k.textContent=n.data.slice(x-s,y-s); f.append(k); c=y; }); f.append(n.data.slice(c-s)); n.replaceWith(f); });
+}
+function mgHow(){ // やりかた：ルールと 例と、何のための 練習か
+  const w=mgWord(), tk=openPlay(GAMES[0].field), ex=[["さくらが さいた。",0],["花びらが まう。",0],["エンジンを かける。",1],["春の 風が ふく。",0]];
+  plTop().innerHTML=quitBtn;
+  plBody().innerHTML=`<div class="mg-how"><h2>${UI("まぎれこみの やりかた")}</h2><div class="mg-2"><ol>${[`1つの ${w}から、つづいた 文を ならべて あります。`,"その 中に、話に 関係ない 文が 1つだけ まざって います。","その 1つを 見つけて おします。"].map(x=>`<li>${UI(x)}</li>`).join("")}</ol>
+   <div class="mg-ex"><p>${UI("れい")}</p>${ex.map(([t,o])=>`<div class="${o?"odd":""}"><span>${UI(t)}</span><em>${UI(o?"関係ない 文":"春の 話")}</em></div>`).join("")}</div></div>
+   <p class="mg-for"><b>${UI("何の ため？")}</b>${UI("文と 文の つながりを 考えながら 読む 練習です。国語の テストの「ぬけた 文を もとに もどす」「文を ならべかえる」問題と 同じ 力を 使います。")}</p>
+   <button class="big-btn" id="mg-go">はじめる</button></div>`; window.scrollTo(0,0);
+  $("mg-go").onclick=()=>{ if(tk!==playToken) return; S.seen.magire=1; save(); sfx("tap"); startGame("magire"); };
+}
+function rMagire(){
+  let q=mgMake(G.d,G.seen); if(!q){ G.seen.clear(); return later(nextRound,50); }
+  G.seen.add(q.a.title); if(G.seen.size>14) G.seen.clear();
+  const w=mgWord(), n=q.run.length, lines=q.run.map(s=>({h:autoRuby(s.h)})); lines.splice(q.pos,0,{h:autoRuby(q.odd.h),odd:true});
+  plBody().innerHTML=`<p class="pl-ask">${UI(G.g.ask)}</p><p class="mg-sub">${UI(`（ほかの ${n}つは、同じ ${w}の つながった 文です）`)}</p><div class="mg-ls">${lines.map((l,i)=>`<button class="sline" data-i="${i}">${l.h}</button>`).join("")}</div>`;
+  const bs=[...plBody().querySelectorAll(".sline")]; window.scrollTo(0,0);
+  bs.forEach((el,i)=>el.onclick=()=>{ if(G.busy) return; const ok=i===q.pos, t=bs[q.pos], tk=playToken;
+    if(!ok) el.classList.add("bad"); t.classList.add("good"); t.insertAdjacentHTML("beforeend",RED_O); bs.forEach((b,k)=>{ b.disabled=true; if(k!==q.pos) mgMark(b,q.word); }); answer(ok,0);
+    plBody().insertAdjacentHTML("beforeend",`<div class="mg-why" role="status"><div><b>${UI(ok?"せいかい！":"関係ないのは、○の 文でした。")}</b><dl><dt>${UI("○の 文")}</dt><dd>${mgTitle(q.b)}</dd><dt>${UI(`つながる ${n}つ`)}</dt><dd>${mgTitle(q.a)}</dd><dt>${UI("手がかり")}</dt><dd><span class="mg-k">${deco(q.word,q.a)}</span>${UI("が くり返し 出て くる")}</dd></dl></div><button class="big-btn" id="mg-n">つぎへ</button></div>`);
+    t.style.scrollMarginBottom=plBody().querySelector(".mg-why").offsetHeight+14+"px"; t.scrollIntoView({block:"nearest"}); // ○の文が 説明の箱に かくれないように
+    const b=$("mg-n"); b.onclick=()=>{ if(tk!==playToken||!G||G.over) return; b.onclick=null; sfx("tap"); nextRound(); }; b.focus({preventScroll:true}); });
 }
 /* =====================================================
    速読ステップ：点のリズム → エリア → ページ
